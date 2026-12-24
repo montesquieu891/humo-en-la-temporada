@@ -1,0 +1,55 @@
+destino,serie,mes,ocupacion_uf_pct,unidades_noche_disponibles,unidades_noche_ocupadas,afluencia,unidad_afluencia,cobertura,fuente
+Puerto Patriada,El Hoyo,2025-01,,,,15813,vehiculos,acceso reserva,el_hoyo_2025
+Puerto Patriada,El Hoyo,2025-02,,,,5992,vehiculos,acceso reserva,el_hoyo_2025
+Puerto Patriada,El Hoyo,2025-03,,,,2453,vehiculos,acceso reserva,el_hoyo_2025
+Puerto Patriada,El Hoyo,2025-04,,,,689,vehiculos,acceso reserva,el_hoyo_2025
+Puerto Patriada,El Hoyo,2026-01,,,,7879,vehiculos,acceso reserva,el_hoyo_2026
+Puerto Patriada,El Hoyo,2026-02,,,,5018,vehiculos,acceso reserva,el_hoyo_2026
+Puerto Patriada,El Hoyo,2026-03,,,,657,vehiculos,acceso reserva,el_hoyo_2026
+Puerto Patriada,El Hoyo,2026-04,,,,316,vehiculos,acceso reserva,el_hoyo_2026
+Los Alerces,Yvera,2025-04,,,,1347,visitas,portadas sin conciliar; provisional,https://www.yvera.tur.ar/sinta/informe/documentos/descarga/6837332a157a5981994198.pdf
+Los Alerces,Yvera,2026-04,,,,1076,visitas,portadas sin conciliar; provisional,https://tableros.yvera.tur.ar/areas_protegidas.html
+Bariloche,Tablero municipal,2024-01,63.537,276583.00,175732.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-02,58.729,239304.00,140541.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-03,53.264,215737.00,114910.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-04,42.131,190875.00,80417.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-05,36.037,163117.00,58783.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-06,47.920,209793.00,100532.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-07,67.277,287903.62,193693.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-08,63.981,298073.91,190712.04,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-09,55.760,282697.00,157633.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-10,52.267,268009.00,140081.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-11,44.773,238320.00,106703.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2024-12,57.766,271715.00,156958.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-01,67.779,295682.00,200410.00,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-02,58.266,252157.16,146922.66,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-03,51.335,228827.06,117469.14,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-04,43.234,204750.24,88521.55,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-05,39.496,167351.98,66096.82,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-06,51.936,205950,106963,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-07,69.056,297705.58,205583.17,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-08,63.471,297163.19,188611.62,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-09,58.595,260668.06,152738.48,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-10,55.011,250824.61,137980.36,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-11,49.959,195141.93,97490.20,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2025-12,57.715,242828,140148.91,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2026-01,66.022,282007,186187,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2026-02,56.367,194936,109880,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2026-03,51.414,224037,115187,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2026-04,47.083,189510,89227,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2026-05,44.110,163091,71939,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2026-06,51.615,222000,114586,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2026-07,72.644,303707,220626,,,7 estratos,bariloche
+Bariloche,Tablero municipal,2026-08,69.837,300204,209653,,,7 estratos,bariloche
+San Martín de los Andes,EOH,2024-01,74.1,44764,33190,,,EOH,https://www.indec.gob.ar/uploads/informesdeprensa/eoh_03_24B5B87440EF.pdf
+San Martín de los Andes,EOH,2024-02,66.7,42456,28339,,,EOH,https://www.indec.gob.ar/uploads/informesdeprensa/eoh_04_248D627D9751.pdf
+San Martín de los Andes,EOH,2025-01,71.8,45582,32714,,,EOH,https://www.indec.gob.ar/uploads/informesdeprensa/eoh_03_2594ED34AA44.pdf
+San Martín de los Andes,EOH,2025-02,54.8,41860,22951,,,EOH,https://www.indec.gob.ar/uploads/informesdeprensa/eoh_04_251AEA767F0D.pdf
+Villa La Angostura,EOH,2025-01,67.6,32736,22116,,,EOH,https://www.indec.gob.ar/uploads/informesdeprensa/eoh_03_2594ED34AA44.pdf
+Villa La Angostura,EOH,2025-02,56.4,29736,16780,,,EOH,https://www.indec.gob.ar/uploads/informesdeprensa/eoh_04_251AEA767F0D.pdf
+San Martín de los Andes,EOH,2026-01,67.8,44399,30123,,,ocupadas con CV superior a 20%,eoh_enero
+San Martín de los Andes,EOH,2026-02,62.9,39676,24956,,,ocupadas con CV superior a 20%,eoh_febrero
+San Martín de los Andes,EOH,2026-03,39.5,34839,13745,,,provisional,eoh_marzo
+Villa La Angostura,EOH,2026-01,55.2,33542,18529,,,provisional,eoh_enero
+Villa La Angostura,EOH,2026-02,60.7,25704,15600,,,provisional,eoh_febrero
+Villa La Angostura,EOH,2026-03,39.3,28056,11018,,,provisional,eoh_marzo

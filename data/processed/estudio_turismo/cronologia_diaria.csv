@@ -1,0 +1,350 @@
+fecha,destino,tipo,alcance,estado,fuente,detecciones,distancia_min_km,eventos
+2024-01-22,Puerto Patriada,cierre,Acceso a Puerto Patriada,informado,https://www.elchubut.com.ar/comarca-andina/2024-1-22-21-20-0-cerraron-el-acceso-a-puerto-patriada-de-forma-preventiva,,,
+2024-01-25,Los Alerces,incendio,Arroyo Centinela,fecha_inicio,https://www.argentina.gob.ar/node/415781,,,
+2024-01-26,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,32.99,64
+2024-01-26,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,24.12,64
+2024-01-26,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,31.67,64
+2024-01-26,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,8.58,64
+2024-01-27,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,54,33.55,64
+2024-01-27,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,54,21.17,64
+2024-01-27,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,54,28.91,64
+2024-01-27,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,54,6.99,64
+2024-01-28,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,48,33.21,64
+2024-01-28,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,48,21.94,64
+2024-01-28,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,48,29.22,64
+2024-01-28,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,48,6.32,64
+2024-01-29,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,124,31.67,64
+2024-01-29,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,124,18.4,64
+2024-01-29,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,124,26.89,64
+2024-01-29,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,124,5.21,64
+2024-01-30,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,136,31.26,64
+2024-01-30,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,136,16.25,64
+2024-01-30,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,136,26.1,64
+2024-01-30,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,136,4.87,64
+2024-01-31,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,36.81,64
+2024-01-31,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,21.79,64
+2024-01-31,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,27.31,64
+2024-01-31,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,4.81,64
+2024-02-01,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,18,32.88,64
+2024-02-01,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,18,17.5,64
+2024-02-01,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,18,26.13,64
+2024-02-01,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,18,4.65,64
+2024-02-02,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,33.19,64
+2024-02-02,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,19.19,64
+2024-02-02,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,26.09,64
+2024-02-02,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,4.57,64
+2024-02-03,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,31,32.42,64
+2024-02-03,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,32,17.09,64
+2024-02-03,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,32,26.1,64
+2024-02-03,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,32,4.55,64
+2024-02-04,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,55,30.72,64
+2024-02-04,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,60,17.63,64
+2024-02-04,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,60,25.35,64
+2024-02-04,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,60,4.43,64
+2024-02-05,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,23,32.13,64
+2024-02-05,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,102,8.67,64
+2024-02-05,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,102,17.42,64
+2024-02-05,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,102,3.97,64
+2024-02-06,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,6,32.32,64
+2024-02-06,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,6,26.81,64
+2024-02-06,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,6,33.31,64
+2024-02-06,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,6,9.64,64
+2024-02-07,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,2,10.82,64
+2024-02-07,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,2,23.38,64
+2024-02-07,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,2,9.03,64
+2024-05-01,Los Alerces,cobertura_conteo,Mayo 2024: Centro e Intendencia reportaron; Norte y Sur sin registros,referencia_mensual,https://www.yvera.gob.ar/sinta/informe/documentos/descarga/668fd9f95945b631468563.pdf,,,
+2025-01-15,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,44,30.29,5
+2025-01-15,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,44,28.71,5
+2025-01-15,Epuyén,incendio,Guardia de Epuyén,fecha_inicio,https://www.argentina.gob.ar/sites/default/files/2024/09/reporte_diario_08-03-2025.pdf,,,
+2025-01-15,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,44,10.4,5
+2025-01-16,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,67,27.72,5
+2025-01-16,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,67,28.9,5
+2025-01-16,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,67,10.89,5
+2025-01-17,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,21,29.66,5
+2025-01-17,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,21,30.93,5
+2025-01-17,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,21,12.15,5
+2025-01-18,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,25.95,5
+2025-01-18,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,30.7,5
+2025-01-18,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,12.02,5
+2025-01-19,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,25,25.87,5
+2025-01-19,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,25,34.63,5
+2025-01-19,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,25,15.85,5
+2025-01-21,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,24,25.25,5
+2025-01-21,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,24,34.65,5
+2025-01-21,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,24,15.83,5
+2025-01-22,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,35,24.36,5
+2025-01-22,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,35,35.18,5
+2025-01-22,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,35,16.09,5
+2025-01-25,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,24.4,5
+2025-01-25,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,37.53,5
+2025-01-25,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,18.12,5
+2025-01-26,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,24.03,5
+2025-01-26,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,36.55,5
+2025-01-26,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,17.93,5
+2025-01-27,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,3,24.73,5
+2025-01-27,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,3,36.17,5
+2025-01-27,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,3,17.77,5
+2025-01-29,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,24.85,5
+2025-01-29,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,37.14,5
+2025-01-29,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,17.81,5
+2025-01-30,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,25.24,5
+2025-01-30,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,37.26,5
+2025-01-30,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,18.36,5
+2025-01-31,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,9.01,15
+2025-01-31,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,29.36,15
+2025-02-01,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,39,8.87,15
+2025-02-01,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,39,29.22,15
+2025-02-02,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,9.26,15
+2025-02-02,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,29.55,15
+2025-02-03,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,15,8.41,15
+2025-02-03,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,15,28.62,15
+2025-02-04,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,9.64,15
+2025-02-04,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,29.52,15
+2025-02-05,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,17,10.28,15
+2025-02-05,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,17,30.19,15
+2025-02-06,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,38,8.72,15
+2025-02-06,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,38,28.56,15
+2025-02-07,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,45,7.52,15
+2025-02-07,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,45,27.46,15
+2025-02-08,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,37,4.63,15
+2025-02-08,Junín de los Andes,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,72,37.46,79
+2025-02-08,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,37,24.62,15
+2025-02-09,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,83,5.03,15
+2025-02-09,Junín de los Andes,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,37.48,79
+2025-02-09,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,83,25.11,15
+2025-02-10,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,4,4.58,15
+2025-02-10,Junín de los Andes,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,37.42,79
+2025-02-10,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,4,24.92,15
+2025-02-12,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,12.53,15
+2025-02-12,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,31.94,15
+2025-02-16,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,24,16.49,25
+2025-02-16,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,24,11.95,25
+2025-02-16,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,24,29.96,25
+2025-02-17,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,51,15.99,25
+2025-02-17,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,51,12.82,25
+2025-02-17,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,51,30.98,25
+2025-02-18,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,5,15.22,25
+2025-02-18,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,5,18.96,25
+2025-02-18,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,5,33.31,25
+2025-02-19,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,10,14.32,25
+2025-02-19,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,10,19.45,25
+2025-02-19,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,10,32.85,25
+2025-02-20,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,43,15.31,25|26
+2025-02-20,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,43,17.96,25|26
+2025-02-20,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,43,1.95,25|26
+2025-02-21,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,17,23.32,26
+2025-02-21,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,17,22.03,26
+2025-02-21,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,17,1.51,26
+2025-02-22,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,24,15.55,25|26
+2025-02-22,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,24,17.32,25|26
+2025-02-22,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,24,2.44,25|26
+2025-02-23,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,92,14.34,25|26
+2025-02-23,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,92,18.65,25|26
+2025-02-23,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,92,2.5,25|26
+2025-02-24,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,51,15.14,25|26
+2025-02-24,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,51,18.01,25|26
+2025-02-24,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,51,2.83,25|26
+2025-02-25,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,63,14.58,25|26
+2025-02-25,Los Alerces,incendio,Operativo en Los Alerces y Boquete Nahuelpán,fecha_publicacion,https://www.argentina.gob.ar/node/457878,,,
+2025-02-25,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,63,17.26,25|26
+2025-02-25,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,63,2.59,25|26
+2025-02-26,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,31,14.64,25|26
+2025-02-26,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,31,17.37,25|26
+2025-02-26,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,31,2.26,25|26
+2025-02-27,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,25.87,26
+2025-02-27,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,20.81,26
+2025-02-27,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,2.93,26
+2025-02-28,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,4,25.64,26
+2025-02-28,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,4,20.9,26
+2025-02-28,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,4,2.94,26
+2025-03-01,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,27.3,26
+2025-03-01,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,25.63,26
+2025-03-01,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,4.49,26
+2025-12-03,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,20,36.05,29
+2025-12-04,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,40,34.52,29
+2025-12-05,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,80,33.0,29
+2025-12-06,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,80,31.01,29
+2025-12-07,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,5,39.4,29
+2025-12-07,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,104,31.02,29
+2025-12-08,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,39.25,29
+2025-12-08,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,79,30.25,29
+2025-12-09,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,46,36.22,29
+2025-12-09,Los Alerces,incendio,Puerto Café en Lago Menéndez,fecha_deteccion,https://www.argentina.gob.ar/noticias/declaran-extinguido-el-incendio-en-el-parque-nacional-los-alerces,,,
+2025-12-09,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,91,27.3,29
+2025-12-10,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,54,36.4,29
+2025-12-10,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,94,27.03,29
+2025-12-11,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,17,37.17,29
+2025-12-11,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,67,29.55,29
+2026-01-04,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,32.44,31
+2026-01-05,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,2,18.3,33
+2026-01-05,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,2,1.68,33
+2026-01-06,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,180,36.15,31|33
+2026-01-06,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,319,15.88,33
+2026-01-06,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,319,0.25,33
+2026-01-06,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,162,26.34,31
+2026-01-07,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,610,23.72,31|33
+2026-01-07,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,287,13.64,33
+2026-01-07,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,149,35.6,31
+2026-01-07,Los Alerces,evacuacion,Lago Menéndez y operativo en Portada Norte,fecha_publicacion,https://www.argentina.gob.ar/node/489288,,,
+2026-01-07,Puerto Patriada,cierre,Ruta A33 y evacuación del paraje,fecha_publicacion,https://www.argentina.gob.ar/node/489288,,,
+2026-01-07,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,287,0.98,33
+2026-01-07,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,412,20.11,31
+2026-01-08,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,380,20.23,31|33
+2026-01-08,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,98,14.29,33
+2026-01-08,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,211,32.14,31
+2026-01-08,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,98,1.42,33
+2026-01-08,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,331,18.5,31
+2026-01-09,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,397,19.11,31|33
+2026-01-09,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,238,13.88,33
+2026-01-09,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,142,32.27,31
+2026-01-09,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,238,0.95,33
+2026-01-09,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,265,17.38,31
+2026-01-10,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,685,17.77,31|33
+2026-01-10,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,701,13.91,33
+2026-01-10,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,35.11,31
+2026-01-10,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,704,1.45,33
+2026-01-10,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,2,39.26,31
+2026-01-10,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,75,15.36,31
+2026-01-11,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,328,18.06,31|33
+2026-01-11,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,221,18.39,33
+2026-01-11,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,95,28.9,31
+2026-01-11,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,221,1.72,33
+2026-01-11,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,21,38.82,31
+2026-01-11,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,140,14.94,31
+2026-01-12,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,35,19.14,31|33
+2026-01-12,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,5,28.18,33
+2026-01-12,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,16,29.13,31
+2026-01-12,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,5,8.01,33
+2026-01-12,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,38.8,31
+2026-01-12,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,30,15.73,31
+2026-01-13,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,218,18.21,31|33
+2026-01-13,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,39,19.77,33
+2026-01-13,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,96,26.6,31
+2026-01-13,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,39,2.1,33
+2026-01-13,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,36,37.15,31
+2026-01-13,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,183,13.27,31
+2026-01-14,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,144,18.06,31|33
+2026-01-14,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,46,18.62,33
+2026-01-14,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,40,26.95,31
+2026-01-14,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,46,2.63,33
+2026-01-14,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,15,37.12,31
+2026-01-14,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,100,13.24,31
+2026-01-15,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,2,18.42,31
+2026-01-15,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,2,32.08,31
+2026-01-16,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,18.28,31
+2026-01-16,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,5,30.8,31
+2026-01-16,Puerto Patriada,reapertura,Inicio de reapertura turística,anunciada_por_intendente,https://www.adnsur.com.ar/turismo/tras-los-incendios--vuelven-a-reactivar-el-turismo-en-puerto-patriada---cuando-abren-los-campings-_a696a8d9f48685d2597377bd7,,,
+2026-01-16,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,37.0,31
+2026-01-16,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,13.23,31
+2026-01-17,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,39,17.19,31|37
+2026-01-17,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,20,31.23,31
+2026-01-17,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,36.34,31
+2026-01-17,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,39,12.63,31|37
+2026-01-18,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,75,17.37,31|37|39
+2026-01-18,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,10,28.01,39
+2026-01-18,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,40,30.73,31
+2026-01-18,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,10,7.94,39
+2026-01-18,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,5,37.2,31
+2026-01-18,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,65,13.48,31|37
+2026-01-19,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,172,18.12,31|37|39|40|41
+2026-01-19,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,55,28.06,39
+2026-01-19,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,77,30.75,31
+2026-01-19,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,55,8.0,39
+2026-01-19,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,34,36.1,31
+2026-01-19,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,118,12.35,31|37|40|41
+2026-01-20,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,165,18.13,31|37|39|40|41
+2026-01-20,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,73,29.37,39
+2026-01-20,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,41,30.11,31
+2026-01-20,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,73,8.98,39
+2026-01-20,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,17,36.07,31
+2026-01-20,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,94,12.31,31|37|40|41
+2026-01-21,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,317,15.75,31|37|39|40|41
+2026-01-21,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,113,29.46,39
+2026-01-21,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,102,29.0,31|40
+2026-01-21,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,113,9.33,39
+2026-01-21,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,55,34.74,31
+2026-01-21,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,206,10.78,31|37|40|41
+2026-01-22,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,174,18.44,31|37|39|40|41
+2026-01-22,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,117,32.01,39
+2026-01-22,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,1,39.25,40
+2026-01-22,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,164,11.55,39
+2026-01-22,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,10,19.04,31|37|40|41
+2026-01-23,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,83,14.11,31|37|39|40
+2026-01-23,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,25,32.26,39
+2026-01-23,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,17,30.44,31|40
+2026-01-23,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,36,11.8,39
+2026-01-23,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,4,35.52,31
+2026-01-23,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,54,11.48,31|37|40
+2026-01-24,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,429,8.41,31|37|39|40|41
+2026-01-24,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,32,32.32,39
+2026-01-24,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,114,28.79,31|40
+2026-01-24,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,74,11.88,39
+2026-01-24,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,35.28,31
+2026-01-24,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,366,11.23,31|37|40|41
+2026-01-25,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,639,7.6,31|37|39|40|41
+2026-01-25,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,50,31.99,39
+2026-01-25,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,286,26.89,31|40
+2026-01-25,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,153,11.57,39
+2026-01-25,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,103,34.14,31
+2026-01-25,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,496,10.48,31|37|40|41
+2026-01-26,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,279,4.42,31|37|39|40|41
+2026-01-26,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,4,39.22,39
+2026-01-26,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,90,25.55,31|40
+2026-01-26,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,180,18.86,39
+2026-01-26,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,3,34.97,31
+2026-01-26,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,100,10.95,31|37|40|41
+2026-01-27,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,296,4.64,31|37|39|40|41
+2026-01-27,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,11,31.51,39
+2026-01-27,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,145,26.36,31|40
+2026-01-27,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,78,11.12,39
+2026-01-27,Trevelin,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,4,37.07,31
+2026-01-27,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,204,13.02,31|37|40|41
+2026-01-29,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,177,4.32,31|37|39|41
+2026-01-29,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,26,31.15,39
+2026-01-29,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,111,25.22,31
+2026-01-29,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,37,10.71,39
+2026-01-29,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,137,21.99,31|37|41
+2026-01-30,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,147,4.9,31|37|39|41
+2026-01-30,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,20,30.71,39
+2026-01-30,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,83,26.56,31
+2026-01-30,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,28,10.31,39
+2026-01-30,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,119,21.88,31|37|41
+2026-01-31,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,128,3.67,31|37|39|41
+2026-01-31,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,27,30.37,39
+2026-01-31,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,54,25.36,31
+2026-01-31,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,27,10.0,39
+2026-01-31,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,99,22.08,31|37|41
+2026-02-01,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,439,6.31,31|37|39|41
+2026-02-01,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,49,30.29,39
+2026-02-01,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,317,24.76,31
+2026-02-01,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,62,9.91,39
+2026-02-01,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,375,21.4,31|37|41
+2026-02-02,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,320,3.21,31|37|39|41
+2026-02-02,El Bolsón,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,27,29.43,39
+2026-02-02,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,84,25.83,31
+2026-02-02,Puerto Patriada,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,144,9.29,39
+2026-02-02,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,137,22.06,31|37|41
+2026-02-04,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,6,5.23,31|41
+2026-02-04,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,3,27.47,31
+2026-02-04,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,4,31.26,31
+2026-02-05,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,12,12.9,31|41
+2026-02-05,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,10,26.48,31
+2026-02-05,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,10,29.37,31
+2026-02-06,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,12.91,31
+2026-02-06,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,26.38,31
+2026-02-06,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,7,29.68,31
+2026-02-07,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,21,13.01,31|41
+2026-02-07,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,17,26.86,31
+2026-02-07,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,20,29.89,31|41
+2026-02-08,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,22,12.66,31|41
+2026-02-08,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,18,29.19,31
+2026-02-08,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,18,29.86,31
+2026-02-09,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,21,13.04,31
+2026-02-09,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,21,26.67,31
+2026-02-09,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,21,29.18,31
+2026-02-10,Cholila,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,9,12.8,31
+2026-02-10,Esquel,detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,9,26.86,31
+2026-02-10,Villa Futalaufquen (PN Los Alerces),detecciones_firms,Centro de referencia; radio 40 km,detecciones_registradas,data/processed/firms_alerces/detecciones_eventos50.csv,9,29.48,31
+2026-02-14,Los Alerces,reapertura,Ruta 71 y etapa de reapertura de servicios zona Norte,fecha_anunciada,https://www.argentina.gob.ar/node/492439,,,
+2026-02-24,Los Alerces,incendio,Nuevos focos y restricciones de usos en sectores del embalse y Río Grande,fecha_publicacion,https://www.argentina.gob.ar/noticias/se-combaten-nuevos-focos-de-origen-intencional-en-el-parque-nacional-los-alerces,,,
+2026-04-13,Los Alerces,extincion,Incendio Puerto Café,fecha_publicacion,https://www.argentina.gob.ar/noticias/declaran-extinguido-el-incendio-en-el-parque-nacional-los-alerces,,,

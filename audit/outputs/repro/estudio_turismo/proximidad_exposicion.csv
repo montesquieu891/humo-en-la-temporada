@@ -1,0 +1,21 @@
+destino,mes,incendio,grupos_firms,ventana_desde,ventana_hasta,distancia_min_km,dias_con_foco_a_15km,dias_con_foco_a_40km,dias_con_otro_grupo_a_40km,detecciones_del_grupo_en_ventana,fuente_firms
+Esquel,2026-01,Los Alerces,31|40,2026-01-01,2026-01-31,25.22,0,23,0,3521,data/processed/firms_alerces/detecciones_eventos50.csv
+Esquel,2026-01,Puerto Patriada,33,2026-01-01,2026-01-31,73.81,0,0,23,1959,data/processed/firms_alerces/detecciones_eventos50.csv
+Esquel,2026-02,Los Alerces,31|40,2026-02-01,2026-02-10,24.76,0,9,0,525,data/processed/firms_alerces/detecciones_eventos50.csv
+Esquel,2026-02,Puerto Patriada,33,2026-02-01,2026-02-10,,0,0,9,0,data/processed/firms_alerces/detecciones_eventos50.csv
+Bariloche,2026-01,Los Alerces,31|40,2026-01-01,2026-01-31,157.35,0,0,0,3521,data/processed/firms_alerces/detecciones_eventos50.csv
+Bariloche,2026-01,Puerto Patriada,33,2026-01-01,2026-01-31,107.09,0,0,0,1959,data/processed/firms_alerces/detecciones_eventos50.csv
+Bariloche,2026-02,Los Alerces,31|40,2026-02-01,2026-02-10,157.03,0,0,0,525,data/processed/firms_alerces/detecciones_eventos50.csv
+Bariloche,2026-02,Puerto Patriada,33,2026-02-01,2026-02-10,,0,0,0,0,data/processed/firms_alerces/detecciones_eventos50.csv
+Villa La Angostura,2026-01,Los Alerces,31|40,2026-01-01,2026-01-31,197.93,0,0,0,3521,data/processed/firms_alerces/detecciones_eventos50.csv
+Villa La Angostura,2026-01,Puerto Patriada,33,2026-01-01,2026-01-31,147.62,0,0,0,1959,data/processed/firms_alerces/detecciones_eventos50.csv
+Villa La Angostura,2026-02,Los Alerces,31|40,2026-02-01,2026-02-10,198.61,0,0,0,525,data/processed/firms_alerces/detecciones_eventos50.csv
+Villa La Angostura,2026-02,Puerto Patriada,33,2026-02-01,2026-02-10,,0,0,0,0,data/processed/firms_alerces/detecciones_eventos50.csv
+San Martín de los Andes,2026-01,Los Alerces,31|40,2026-01-01,2026-01-31,265.17,0,0,0,3521,data/processed/firms_alerces/detecciones_eventos50.csv
+San Martín de los Andes,2026-01,Puerto Patriada,33,2026-01-01,2026-01-31,214.71,0,0,0,1959,data/processed/firms_alerces/detecciones_eventos50.csv
+San Martín de los Andes,2026-02,Los Alerces,31|40,2026-02-01,2026-02-10,265.16,0,0,0,525,data/processed/firms_alerces/detecciones_eventos50.csv
+San Martín de los Andes,2026-02,Puerto Patriada,33,2026-02-01,2026-02-10,,0,0,0,0,data/processed/firms_alerces/detecciones_eventos50.csv
+Puerto Patriada,2026-01,Los Alerces,31|40,2026-01-01,2026-01-31,43.55,0,0,23,3521,data/processed/firms_alerces/detecciones_eventos50.csv
+Puerto Patriada,2026-01,Puerto Patriada,33,2026-01-01,2026-01-31,0.25,10,10,13,1959,data/processed/firms_alerces/detecciones_eventos50.csv
+Puerto Patriada,2026-02,Los Alerces,31|40,2026-02-01,2026-02-10,44.42,0,0,2,525,data/processed/firms_alerces/detecciones_eventos50.csv
+Puerto Patriada,2026-02,Puerto Patriada,33,2026-02-01,2026-02-10,,0,0,2,0,data/processed/firms_alerces/detecciones_eventos50.csv

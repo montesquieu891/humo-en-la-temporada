@@ -1,0 +1,203 @@
+{
+  "regla_minima": "24 meses previos y enero a abril de 2026; comparabilidad y exposición verificadas",
+  "candidatos": [
+    {
+      "destino": "Villa La Angostura",
+      "meses_previos_2024_2025": 2,
+      "meses_enero_abril_2026": 3,
+      "dias_con_detecciones_en_extracto": 0,
+      "cobertura_suficiente": false,
+      "elegibilidad": "pendiente de cobertura y comparabilidad"
+    },
+    {
+      "destino": "San Martín de los Andes",
+      "meses_previos_2024_2025": 4,
+      "meses_enero_abril_2026": 3,
+      "dias_con_detecciones_en_extracto": 0,
+      "cobertura_suficiente": false,
+      "elegibilidad": "pendiente de cobertura y comparabilidad"
+    },
+    {
+      "destino": "Bariloche",
+      "meses_previos_2024_2025": 24,
+      "meses_enero_abril_2026": 4,
+      "dias_con_detecciones_en_extracto": 0,
+      "cobertura_suficiente": true,
+      "elegibilidad": "contexto regional"
+    },
+    {
+      "destino": "Corcovado",
+      "meses_previos_2024_2025": 0,
+      "meses_enero_abril_2026": 0,
+      "dias_con_detecciones_en_extracto": 0,
+      "cobertura_suficiente": false,
+      "elegibilidad": "pendiente de cobertura y comparabilidad"
+    },
+    {
+      "destino": "Junín de los Andes",
+      "meses_previos_2024_2025": 0,
+      "meses_enero_abril_2026": 0,
+      "dias_con_detecciones_en_extracto": 0,
+      "cobertura_suficiente": false,
+      "elegibilidad": "pendiente de cobertura y comparabilidad"
+    }
+  ],
+  "candidatos_con_cobertura_minima": [
+    "Bariloche"
+  ],
+  "control_sintetico": "no estimado: falta un grupo con cobertura, medición y exposición comparables",
+  "diagnostico_regional_previo": [
+    {
+      "mes": "2025-01",
+      "cambio_esquel_pp": "5",
+      "cambio_bariloche_pp": "4.242",
+      "diferencia_cambios_pp": "0.758"
+    },
+    {
+      "mes": "2025-02",
+      "cambio_esquel_pp": "2",
+      "cambio_bariloche_pp": "-0.463",
+      "diferencia_cambios_pp": "2.463"
+    },
+    {
+      "mes": "2025-03",
+      "cambio_esquel_pp": "8",
+      "cambio_bariloche_pp": "-1.929",
+      "diferencia_cambios_pp": "9.929"
+    },
+    {
+      "mes": "2025-04",
+      "cambio_esquel_pp": "7",
+      "cambio_bariloche_pp": "1.103",
+      "diferencia_cambios_pp": "5.897"
+    }
+  ],
+  "contraste_exploratorio_plazas_puerto_madryn": [
+    {
+      "mes": "2025-01",
+      "cambio_esquel_pp": "1",
+      "cambio_madryn_pp": "10",
+      "diferencia_cambios_pp": "-9"
+    },
+    {
+      "mes": "2025-02",
+      "cambio_esquel_pp": "-5",
+      "cambio_madryn_pp": "4",
+      "diferencia_cambios_pp": "-9"
+    },
+    {
+      "mes": "2025-03",
+      "cambio_esquel_pp": "5",
+      "cambio_madryn_pp": "0",
+      "diferencia_cambios_pp": "5"
+    },
+    {
+      "mes": "2025-04",
+      "cambio_esquel_pp": "7",
+      "cambio_madryn_pp": "1",
+      "diferencia_cambios_pp": "6"
+    },
+    {
+      "mes": "2026-01",
+      "cambio_esquel_pp": "-10",
+      "cambio_madryn_pp": "-8",
+      "diferencia_cambios_pp": "-2"
+    },
+    {
+      "mes": "2026-02",
+      "cambio_esquel_pp": "1",
+      "cambio_madryn_pp": "-3",
+      "diferencia_cambios_pp": "4"
+    },
+    {
+      "mes": "2026-03",
+      "cambio_esquel_pp": "-10",
+      "cambio_madryn_pp": "-4",
+      "diferencia_cambios_pp": "-6"
+    },
+    {
+      "mes": "2026-04",
+      "cambio_esquel_pp": "-10",
+      "cambio_madryn_pp": "2",
+      "diferencia_cambios_pp": "-12"
+    }
+  ],
+  "validacion_temporal_mediana": [
+    {
+      "mes": "2024-01",
+      "referencia_pct": "86",
+      "observado_pct": "55",
+      "error_absoluto_pp": "31",
+      "ultimo_anio_pct": "77",
+      "error_ultimo_anio_pp": "22"
+    },
+    {
+      "mes": "2024-02",
+      "referencia_pct": "71",
+      "observado_pct": "41",
+      "error_absoluto_pp": "30",
+      "ultimo_anio_pct": "61",
+      "error_ultimo_anio_pp": "20"
+    },
+    {
+      "mes": "2024-03",
+      "referencia_pct": "52.5",
+      "observado_pct": "30",
+      "error_absoluto_pp": "22.5",
+      "ultimo_anio_pct": "47",
+      "error_ultimo_anio_pp": "17"
+    },
+    {
+      "mes": "2024-04",
+      "referencia_pct": "45.5",
+      "observado_pct": "25",
+      "error_absoluto_pp": "20.5",
+      "ultimo_anio_pct": "41",
+      "error_ultimo_anio_pp": "16"
+    },
+    {
+      "mes": "2025-01",
+      "referencia_pct": "77",
+      "observado_pct": "60",
+      "error_absoluto_pp": "17",
+      "ultimo_anio_pct": "55",
+      "error_ultimo_anio_pp": "5"
+    },
+    {
+      "mes": "2025-02",
+      "referencia_pct": "61",
+      "observado_pct": "43",
+      "error_absoluto_pp": "18",
+      "ultimo_anio_pct": "41",
+      "error_ultimo_anio_pp": "2"
+    },
+    {
+      "mes": "2025-03",
+      "referencia_pct": "47",
+      "observado_pct": "38",
+      "error_absoluto_pp": "9",
+      "ultimo_anio_pct": "30",
+      "error_ultimo_anio_pp": "8"
+    },
+    {
+      "mes": "2025-04",
+      "referencia_pct": "41",
+      "observado_pct": "32",
+      "error_absoluto_pp": "9",
+      "ultimo_anio_pct": "25",
+      "error_ultimo_anio_pp": "7"
+    }
+  ],
+  "mae_mediana_pp": "19.625",
+  "mae_ultimo_anio_pp": "12.125",
+  "filas_panel": 180,
+  "cronologia_por_tipo": {
+    "cierre": 2,
+    "incendio": 5,
+    "detecciones_firms": 337,
+    "cobertura_conteo": 1,
+    "evacuacion": 1,
+    "reapertura": 2,
+    "extincion": 1
+  }
+}

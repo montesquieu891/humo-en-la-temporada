@@ -1,0 +1,288 @@
+{
+  "integrity_zero_overwrites": true,
+  "firms_and_make": {
+    "firms_fase1": {
+      "crudo_rows": 12843,
+      "limpio_rows": 12089,
+      "ref_det_rows": 12089,
+      "events_total": 61,
+      "ref_events_total": 61,
+      "noise_points": 79,
+      "events_ge50": 20,
+      "det_ge50": 11512,
+      "ref_det_ge50": 11512,
+      "celda_dia_rows": 1669,
+      "ref_celda_dia_rows": 1669,
+      "exact_match_counts": true,
+      "confidence_raw": {
+        "n": 10782,
+        "h": 1307,
+        "l": 754
+      },
+      "daynight_clean": {
+        "N": 6998,
+        "D": 5091
+      },
+      "type_raw": {
+        "0": 12688,
+        "3": 155
+      }
+    },
+    "firms_alerces": {
+      "clean_detections_all_sp": 16382,
+      "events_ge50_all_sp": 22,
+      "det_ge50_all_sp": 15478,
+      "episodios_apilados_rows": 30,
+      "exact_match_apilado": true,
+      "exact_match_comp": true,
+      "ep2025_dates": [
+        "2025-02-16",
+        "2025-03-01"
+      ]
+    },
+    "make_equirectangular_audit": {
+      "max_error_km_on_real_firms": NaN,
+      "p95_error_km_on_real_firms": NaN,
+      "false_positives_at_40km": 0,
+      "false_negatives_at_40km": 799,
+      "blueprint_booking_modules": 3,
+      "blueprint_firms_modules": 4
+    }
+  },
+  "booking": {
+    "alojamientos_repro_match": true,
+    "alojamientos_rows": 834,
+    "precio_ref_null_pct": 35.49,
+    "reviews_raw_rows": 2231,
+    "reviews_sentinel_1999": 10,
+    "lag_checkout_to_review_days": {
+      "median": 2.7,
+      "p90": 27.54,
+      "p95": 31.76
+    },
+    "reviews_dataset_rows": 1789,
+    "reviews_dataset_match": true,
+    "reviews_clean_rows": 1481,
+    "reviews_clean_match": true,
+    "menciona_humo_count": 1,
+    "panel_rows": 464,
+    "panel_match": true,
+    "panel_alojamientos": 29,
+    "cobertura_estados": {
+      "completo": 30,
+      "truncado_falla_actor": 8,
+      "sin_reviews": 3,
+      "truncado_tope": 1
+    },
+    "missing_from_panel_despite_completo": [
+      "https://www.booking.com/hotel/ar/hosteria-lp-grupo.es.html"
+    ],
+    "panel_stacked_rows": 305,
+    "panel_stacked_match": true,
+    "panel_zero_pct": 34.27,
+    "panel_mean_reviews": 2.642,
+    "panel_var_reviews": 18.403,
+    "panel_overdispersion_ratio": 6.965,
+    "did_baseline_max_beta_diff": 0.0,
+    "did_robustez_max_beta_diff": 0.0,
+    "fe_preliminar_vol_diff": 4.163336342344337e-17,
+    "fe_preliminar_nota_diff": 6.938893903907228e-17,
+    "fe_vol_n_obs": 228,
+    "fe_nota_n_obs": 186
+  },
+  "alerces_maps": {
+    "repro_max_beta_diff": 2.7439986047261833e-13,
+    "principal_repro": {
+      "beta": -0.1717839915157846,
+      "ee": 0.22056460179198234,
+      "p_crv1_una_cola": 0.21803771095684255,
+      "p_permutacion": 0.5666666666666667,
+      "p_tendencias_previas": 2.471497350818005e-32,
+      "superado": false,
+      "fichas": 75
+    },
+    "principal_ref": {
+      "beta": -0.17178399151578472,
+      "ee": 0.22056460177321274,
+      "p_crv1_una_cola": 0.218037710937319,
+      "p_permutacion": 0.5666666666666667,
+      "p_tendencias_previas": 2.4715611219370996e-32,
+      "superado": false,
+      "fichas": 75
+    },
+    "principal_exact_match": false,
+    "catalogo_rows": 314,
+    "muestra_rows": 151,
+    "completitud_estados": {
+      "completa": 85,
+      "no_empezada": 7,
+      "sin_senal": 5,
+      "truncada_corte": 3
+    },
+    "elig_total": 75,
+    "elig_by_exposicion": {
+      "media": 51,
+      "comparacion": 18,
+      "alta": 6
+    },
+    "elig_by_zona": {
+      "trevelin": 27,
+      "villa_la_angostura": 18,
+      "esquel": 17,
+      "pn_los_alerces": 13
+    },
+    "elig_by_rubro_x_expo": {
+      "alta": {
+        "alojamiento": 2,
+        "atractivo": 1,
+        "camping": 3,
+        "excursiones": 0,
+        "gastronomia": 0
+      },
+      "comparacion": {
+        "alojamiento": 8,
+        "atractivo": 2,
+        "camping": 1,
+        "excursiones": 6,
+        "gastronomia": 1
+      },
+      "media": {
+        "alojamiento": 29,
+        "atractivo": 4,
+        "camping": 3,
+        "excursiones": 6,
+        "gastronomia": 9
+      }
+    },
+    "excluded_large_fichas": 51,
+    "excluded_large_min_reviews": 357,
+    "excluded_large_share_of_muestra_total_reviews_pct": 71.18,
+    "weekly_panel_rows": 5400,
+    "weekly_panel_zero_pct": 73.13,
+    "weekly_panel_mean": 0.507,
+    "weekly_panel_var": 1.491,
+    "weekly_panel_overdispersion": 2.943,
+    "seasonality_monthly_counts": {
+      "alta": {
+        "2024-08": 1,
+        "2024-09": 1,
+        "2024-10": 11,
+        "2024-11": 20,
+        "2024-12": 13,
+        "2025-01": 34,
+        "2025-02": 68,
+        "2025-03": 17,
+        "2025-04": 8,
+        "2025-05": 3,
+        "2025-06": 2,
+        "2025-07": 2,
+        "2025-08": 3,
+        "2025-09": 6,
+        "2025-10": 15,
+        "2025-11": 18,
+        "2025-12": 21,
+        "2026-01": 73,
+        "2026-02": 40,
+        "2026-03": 19,
+        "2026-04": 3,
+        "2026-05": 0,
+        "2026-06": 1,
+        "2026-07": 3,
+        "2026-08": 1,
+        "2026-09": 1,
+        "2026-10": 8,
+        "2026-11": 8
+      },
+      "comparacion": {
+        "2024-08": 12,
+        "2024-09": 38,
+        "2024-10": 40,
+        "2024-11": 46,
+        "2024-12": 53,
+        "2025-01": 156,
+        "2025-02": 105,
+        "2025-03": 80,
+        "2025-04": 33,
+        "2025-05": 15,
+        "2025-06": 20,
+        "2025-07": 31,
+        "2025-08": 37,
+        "2025-09": 27,
+        "2025-10": 26,
+        "2025-11": 45,
+        "2025-12": 48,
+        "2026-01": 129,
+        "2026-02": 103,
+        "2026-03": 50,
+        "2026-04": 26,
+        "2026-05": 15,
+        "2026-06": 21,
+        "2026-07": 40,
+        "2026-08": 40,
+        "2026-09": 36,
+        "2026-10": 24,
+        "2026-11": 4
+      },
+      "media": {
+        "2024-08": 20,
+        "2024-09": 43,
+        "2024-10": 207,
+        "2024-11": 135,
+        "2024-12": 80,
+        "2025-01": 233,
+        "2025-02": 180,
+        "2025-03": 124,
+        "2025-04": 54,
+        "2025-05": 22,
+        "2025-06": 28,
+        "2025-07": 50,
+        "2025-08": 48,
+        "2025-09": 27,
+        "2025-10": 185,
+        "2025-11": 132,
+        "2025-12": 79,
+        "2026-01": 244,
+        "2026-02": 122,
+        "2026-03": 86,
+        "2026-04": 45,
+        "2026-05": 43,
+        "2026-06": 22,
+        "2026-07": 43,
+        "2026-08": 38,
+        "2026-09": 48,
+        "2026-10": 161,
+        "2026-11": 30
+      }
+    }
+  },
+  "fuentes_abiertas": {
+    "parques_cep_reproduced": true,
+    "oede_reproduced_live": true,
+    "oede_error": null,
+    "rows_compared": 10,
+    "max_beta_diff": 8.326672684688674e-17
+  },
+  "fase4_untracked": {
+    "brecha_ingresos_match": true,
+    "estudio_turismo_matches": {
+      "cobertura_portadas.csv": true,
+      "cronologia_diaria.csv": true,
+      "descomposicion_bariloche.csv": true,
+      "escenarios_ingresos.csv": true,
+      "panel_mensual.csv": true,
+      "prueba_referencias_esquel.csv": true,
+      "sensibilidad_oferta.csv": true,
+      "diagnostico.json": true
+    },
+    "proximidad_turismo_matches": {
+      "el_hoyo_escenarios_cierre.csv": true,
+      "el_hoyo_recaudacion_a_valor_2025.csv": true,
+      "el_hoyo_referencias_alojamiento.csv": true,
+      "el_hoyo_sensibilidad_calendario.csv": true,
+      "proximidad_actividad.csv": true,
+      "proximidad_auditoria_febrero.csv": true,
+      "proximidad_exposicion.csv": true,
+      "proximidad_pendientes.csv": true
+    }
+  }
+}

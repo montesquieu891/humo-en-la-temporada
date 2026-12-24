@@ -1,0 +1,31 @@
+mes,incendio,ciudad_excluida,ciudades_con_datos,pendiente_pp_por_100km,interpretacion
+2026-01,Los Alerces,,4,3.86,asociación descriptiva
+2026-01,Los Alerces,Esquel,3,-0.61,asociación descriptiva
+2026-01,Los Alerces,Bariloche,3,3.97,asociación descriptiva
+2026-01,Los Alerces,Villa La Angostura,3,4.79,asociación descriptiva
+2026-01,Los Alerces,San Martín de los Andes,3,3.61,asociación descriptiva
+2026-01,Puerto Patriada,,4,4.7,asociación descriptiva
+2026-01,Puerto Patriada,Esquel,3,-0.62,asociación descriptiva
+2026-01,Puerto Patriada,Bariloche,3,7.74,asociación descriptiva
+2026-01,Puerto Patriada,Villa La Angostura,3,5.38,asociación descriptiva
+2026-01,Puerto Patriada,San Martín de los Andes,3,2.46,asociación descriptiva
+2026-01,Más cercano de los dos,,4,4.48,asociación descriptiva
+2026-01,Más cercano de los dos,Esquel,3,-0.62,asociación descriptiva
+2026-01,Más cercano de los dos,Bariloche,3,5.36,asociación descriptiva
+2026-01,Más cercano de los dos,Villa La Angostura,3,5.4,asociación descriptiva
+2026-01,Más cercano de los dos,San Martín de los Andes,3,4.16,asociación descriptiva
+2026-02,Los Alerces,,4,5.49,asociación descriptiva
+2026-02,Los Alerces,Esquel,3,8.92,asociación descriptiva
+2026-02,Los Alerces,Bariloche,3,5.43,asociación descriptiva
+2026-02,Los Alerces,Villa La Angostura,3,5.34,asociación descriptiva
+2026-02,Los Alerces,San Martín de los Andes,3,4.62,asociación descriptiva
+2026-02,Puerto Patriada,,0,,datos insuficientes
+2026-02,Puerto Patriada,Esquel,0,,datos insuficientes
+2026-02,Puerto Patriada,Bariloche,0,,datos insuficientes
+2026-02,Puerto Patriada,Villa La Angostura,0,,datos insuficientes
+2026-02,Puerto Patriada,San Martín de los Andes,0,,datos insuficientes
+2026-02,Más cercano de los dos,,4,5.49,asociación descriptiva
+2026-02,Más cercano de los dos,Esquel,3,8.92,asociación descriptiva
+2026-02,Más cercano de los dos,Bariloche,3,5.43,asociación descriptiva
+2026-02,Más cercano de los dos,Villa La Angostura,3,5.34,asociación descriptiva
+2026-02,Más cercano de los dos,San Martín de los Andes,3,4.62,asociación descriptiva

@@ -1,0 +1,5 @@
+mes,referencia,ocupacion_observada_pct,ocupacion_referencia_pct,noches_ocupadas_estimadas_por_100_uf,noches_esperadas_por_100_uf,brecha_noches_por_100_uf,unidades_noche_disponibles,noches_ocupadas_estimadas_ciudad,noches_esperadas_ciudad,brecha_noches_ciudad,tarifa_ref_ars_mes,tarifa_observada_ars_mes,tarifa_esperada_ars_mes,brecha_ars_mes_por_100_uf,brecha_ars_mes_ciudad,mes_base,brecha_ars_base_por_100_uf,brecha_ars_base_ciudad,fuente_ocupacion,fuente_capacidad,fuente_tarifa
+2026-01,2024-2025,45,57.5,1395,1782.5,387.5,,,,,,,,,,,,,https://www.esquel.tur.ar/extras/estadisticas-e-indicadores/blog/,,
+2026-01,2022-2025,45,68.5,1395,2123.5,728.5,,,,,,,,,,,,,https://www.esquel.tur.ar/extras/estadisticas-e-indicadores/blog/,,
+2026-02,2024-2025,38,42,1064,1176,112,,,,,,,,,,,,,https://www.esquel.tur.ar/extras/estadisticas-e-indicadores/blog/,,
+2026-02,2022-2025,38,52,1064,1456,392,,,,,,,,,,,,,https://www.esquel.tur.ar/extras/estadisticas-e-indicadores/blog/,,

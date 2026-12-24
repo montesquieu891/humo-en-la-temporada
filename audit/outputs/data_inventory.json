@@ -1,0 +1,3523 @@
+{
+  "counts_by_git_status": {
+    "tracked_public": 86,
+    "gitignored_raw_excl_env": 155,
+    "untracked_local": 49
+  },
+  "tabular_inventory": [
+    {
+      "path": "data/processed/alerces_maps_cobertura_ventanas_2026.csv",
+      "status": "untracked_local",
+      "bytes": 1357,
+      "ext": ".csv",
+      "rows": 15,
+      "cols": 8,
+      "columns": [
+        "place_id",
+        "nombre",
+        "resenas_disponibles",
+        "primera_fecha_publicacion",
+        "publicaciones_2025_01_07_a_02_13",
+        "publicaciones_2026_01_07_a_02_13",
+        "publicaciones_2025_02_14_a_02_23",
+        "publicaciones_2026_02_14_a_02_23"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/alojamientos.csv",
+      "status": "tracked_public",
+      "bytes": 172157,
+      "ext": ".csv",
+      "rows": 834,
+      "cols": 16,
+      "columns": [
+        "aloj_id",
+        "nombre",
+        "tipo",
+        "precio_ref",
+        "moneda",
+        "rating",
+        "n_reviews_total",
+        "lat",
+        "lng",
+        "localidad",
+        "dist_2025_km",
+        "banda_2025",
+        "cerca_2025",
+        "dist_2026_km",
+        "banda_2026",
+        "cerca_2026"
+      ],
+      "null_pct_global": 4.44,
+      "null_pct_by_col": {
+        "precio_ref": 35.49,
+        "moneda": 35.49
+      },
+      "geo_bbox": {
+        "lat_min": -43.1805,
+        "lat_max": -40.7211,
+        "lon_min": -71.7286,
+        "lon_max": -71.1568
+      }
+    },
+    {
+      "path": "data/processed/analisis_secundario.csv",
+      "status": "tracked_public",
+      "bytes": 1319,
+      "ext": ".csv",
+      "rows": 8,
+      "cols": 10,
+      "columns": [
+        "outcome",
+        "especificacion",
+        "variable",
+        "coef",
+        "ic95_lo",
+        "ic95_hi",
+        "efecto_pct",
+        "efecto_pct_lo",
+        "efecto_pct_hi",
+        "n"
+      ],
+      "null_pct_global": 11.25,
+      "null_pct_by_col": {
+        "efecto_pct": 37.5,
+        "efecto_pct_lo": 37.5,
+        "efecto_pct_hi": 37.5
+      }
+    },
+    {
+      "path": "data/processed/apify_gastos.csv",
+      "status": "tracked_public",
+      "bytes": 11687,
+      "ext": ".csv",
+      "rows": 51,
+      "cols": 11,
+      "columns": [
+        "fecha_utc",
+        "cuenta",
+        "actor",
+        "etiqueta",
+        "run_id",
+        "status",
+        "items",
+        "usd_estimado",
+        "usd",
+        "usage_total_usd",
+        "eventos"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_fecha_utc": [
+        "2026-11-07 00:10",
+        "2026-11-07 17:21"
+      ]
+    },
+    {
+      "path": "data/processed/brecha_ingresos_esquel_2026.csv",
+      "status": "untracked_local",
+      "bytes": 971,
+      "ext": ".csv",
+      "rows": 4,
+      "cols": 22,
+      "columns": [
+        "mes",
+        "referencia",
+        "ocupacion_observada_pct",
+        "ocupacion_referencia_pct",
+        "noches_ocupadas_estimadas_por_100_uf",
+        "noches_esperadas_por_100_uf",
+        "brecha_noches_por_100_uf",
+        "unidades_noche_disponibles",
+        "noches_ocupadas_estimadas_ciudad",
+        "noches_esperadas_ciudad",
+        "brecha_noches_ciudad",
+        "tarifa_ref_ars_mes",
+        "tarifa_observada_ars_mes",
+        "tarifa_esperada_ars_mes",
+        "brecha_ars_mes_por_100_uf",
+        "brecha_ars_mes_ciudad",
+        "mes_base",
+        "brecha_ars_base_por_100_uf",
+        "brecha_ars_base_ciudad",
+        "fuente_ocupacion",
+        "fuente_capacidad",
+        "fuente_tarifa"
+      ],
+      "null_pct_global": 63.64,
+      "null_pct_by_col": {
+        "unidades_noche_disponibles": 100.0,
+        "noches_ocupadas_estimadas_ciudad": 100.0,
+        "noches_esperadas_ciudad": 100.0,
+        "brecha_noches_ciudad": 100.0,
+        "tarifa_ref_ars_mes": 100.0,
+        "tarifa_observada_ars_mes": 100.0,
+        "tarifa_esperada_ars_mes": 100.0,
+        "brecha_ars_mes_por_100_uf": 100.0,
+        "brecha_ars_mes_ciudad": 100.0,
+        "mes_base": 100.0,
+        "brecha_ars_base_por_100_uf": 100.0,
+        "brecha_ars_base_ciudad": 100.0,
+        "fuente_capacidad": 100.0,
+        "fuente_tarifa": 100.0
+      },
+      "time_mes": [
+        "2026-01",
+        "2026-02"
+      ]
+    },
+    {
+      "path": "data/processed/did_baseline.csv",
+      "status": "tracked_public",
+      "bytes": 697,
+      "ext": ".csv",
+      "rows": 6,
+      "cols": 8,
+      "columns": [
+        "outcome",
+        "temporada",
+        "beta",
+        "ic95_lo",
+        "ic95_hi",
+        "pct_contrafactual",
+        "n_cerca",
+        "n_lejos"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/did_baseline_robustez.csv",
+      "status": "tracked_public",
+      "bytes": 559,
+      "ext": ".csv",
+      "rows": 4,
+      "cols": 8,
+      "columns": [
+        "variante",
+        "outcome",
+        "beta",
+        "ic95_lo",
+        "ic95_hi",
+        "pct_contrafactual",
+        "n_cerca",
+        "n_lejos"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/esquel_escenarios_escala_ciudad.csv",
+      "status": "untracked_local",
+      "bytes": 5147,
+      "ext": ".csv",
+      "rows": 16,
+      "cols": 13,
+      "columns": [
+        "mes",
+        "anio_oferta_usada_como_supuesto",
+        "unidades_ofrecidas_diarias_supuesto",
+        "referencia_ocupacion",
+        "producto_tarifa_referencia",
+        "tarifa_ars_mes",
+        "noches_a_tasa_observada_supuesto",
+        "noches_a_tasa_referencia_supuesto",
+        "brecha_noches_supuesto",
+        "brecha_ars_febrero_2026_supuesto",
+        "fuente_oferta_historica",
+        "fuente_tarifa",
+        "fuente_ipc"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2026-01",
+        "2026-02"
+      ]
+    },
+    {
+      "path": "data/processed/esquel_escenarios_tarifa_bahia_rosales.csv",
+      "status": "untracked_local",
+      "bytes": 3175,
+      "ext": ".csv",
+      "rows": 8,
+      "cols": 26,
+      "columns": [
+        "producto_referencia",
+        "mes",
+        "referencia",
+        "ocupacion_observada_pct",
+        "ocupacion_referencia_pct",
+        "noches_ocupadas_estimadas_por_100_uf",
+        "noches_esperadas_por_100_uf",
+        "brecha_noches_por_100_uf",
+        "unidades_noche_disponibles",
+        "noches_ocupadas_estimadas_ciudad",
+        "noches_esperadas_ciudad",
+        "brecha_noches_ciudad",
+        "tarifa_ref_ars_mes",
+        "tarifa_observada_ars_mes",
+        "tarifa_esperada_ars_mes",
+        "brecha_ars_mes_por_100_uf",
+        "brecha_ars_mes_ciudad",
+        "mes_base",
+        "brecha_ars_base_por_100_uf",
+        "brecha_ars_base_ciudad",
+        "fuente_ocupacion",
+        "fuente_capacidad",
+        "fuente_tarifa",
+        "ipc_patagonia_mes",
+        "ipc_patagonia_base",
+        "fuente_ipc"
+      ],
+      "null_pct_global": 34.62,
+      "null_pct_by_col": {
+        "unidades_noche_disponibles": 100.0,
+        "noches_ocupadas_estimadas_ciudad": 100.0,
+        "noches_esperadas_ciudad": 100.0,
+        "brecha_noches_ciudad": 100.0,
+        "tarifa_observada_ars_mes": 100.0,
+        "tarifa_esperada_ars_mes": 100.0,
+        "brecha_ars_mes_ciudad": 100.0,
+        "brecha_ars_base_ciudad": 100.0,
+        "fuente_capacidad": 100.0
+      },
+      "time_mes": [
+        "2026-01",
+        "2026-02"
+      ]
+    },
+    {
+      "path": "data/processed/esquel_ocupacion_historica.csv",
+      "status": "untracked_local",
+      "bytes": 1636,
+      "ext": ".csv",
+      "rows": 78,
+      "cols": 4,
+      "columns": [
+        "mes",
+        "ocupacion_uf_pct",
+        "ocupacion_plazas_pct",
+        "turistas_estimados"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2019-01",
+        "2026-06"
+      ]
+    },
+    {
+      "path": "data/processed/esquel_ocupacion_mensual_2025_2026.csv",
+      "status": "untracked_local",
+      "bytes": 405,
+      "ext": ".csv",
+      "rows": 18,
+      "cols": 4,
+      "columns": [
+        "mes",
+        "ocupacion_uf_pct",
+        "ocupacion_plazas_pct",
+        "turistas_estimados"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2025-01",
+        "2026-06"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/cobertura_portadas.csv",
+      "status": "untracked_local",
+      "bytes": 4623,
+      "ext": ".csv",
+      "rows": 52,
+      "cols": 4,
+      "columns": [
+        "mes",
+        "portada",
+        "cobertura",
+        "fuente"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2024-01",
+        "2026-04"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/cronologia_diaria.csv",
+      "status": "untracked_local",
+      "bytes": 59746,
+      "ext": ".csv",
+      "rows": 349,
+      "cols": 9,
+      "columns": [
+        "fecha",
+        "destino",
+        "tipo",
+        "alcance",
+        "estado",
+        "fuente",
+        "detecciones",
+        "distancia_min_km",
+        "eventos"
+      ],
+      "null_pct_global": 1.15,
+      "null_pct_by_col": {
+        "detecciones": 3.44,
+        "distancia_min_km": 3.44,
+        "eventos": 3.44
+      },
+      "time_fecha": [
+        "2024-01-22",
+        "2026-04-13"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/descomposicion_bariloche.csv",
+      "status": "untracked_local",
+      "bytes": 585,
+      "ext": ".csv",
+      "rows": 4,
+      "cols": 7,
+      "columns": [
+        "mes",
+        "noches_ocupadas_2025",
+        "noches_ocupadas_2026",
+        "brecha_total_noches",
+        "componente_oferta_noches",
+        "componente_ocupacion_noches",
+        "fuente"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2026-01",
+        "2026-04"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/diagnostico.json",
+      "status": "untracked_local",
+      "bytes": 5447,
+      "ext": ".json",
+      "keys": [
+        "regla_minima",
+        "candidatos",
+        "candidatos_con_cobertura_minima",
+        "control_sintetico",
+        "diagnostico_regional_previo",
+        "contraste_exploratorio_plazas_puerto_madryn",
+        "validacion_temporal_mediana",
+        "mae_mediana_pp",
+        "mae_ultimo_anio_pp",
+        "filas_panel",
+        "cronologia_por_tipo"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/el_hoyo_escenarios_cierre.csv",
+      "status": "untracked_local",
+      "bytes": 840,
+      "ext": ".csv",
+      "rows": 3,
+      "cols": 9,
+      "columns": [
+        "inicio_supuesto_2026",
+        "ultimo_dia_supuesto_2026",
+        "vehiculos_2025_en_fechas_de_cierre_supuesto",
+        "vehiculos_2025_fuera_de_fechas_de_cierre_supuesto",
+        "vehiculos_2026_enero_completo",
+        "brecha_interanual_enero",
+        "brecha_restante_bajo_el_supuesto",
+        "fuente_2025",
+        "fuente_2026"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/estudio_turismo/el_hoyo_recaudacion_a_valor_2025.csv",
+      "status": "untracked_local",
+      "bytes": 1065,
+      "ext": ".csv",
+      "rows": 4,
+      "cols": 10,
+      "columns": [
+        "mes",
+        "vehiculos_2025",
+        "vehiculos_2026",
+        "brecha_vehiculos",
+        "recaudacion_observada_2025_ars",
+        "recaudacion_observada_2026_ars",
+        "recaudacion_efectiva_por_vehiculo_2025_ars",
+        "brecha_volumen_valorada_ars_del_mismo_mes_de_2025",
+        "fuente_recaudacion_2025",
+        "fuente_vehiculos"
+      ],
+      "null_pct_global": 10.0,
+      "null_pct_by_col": {
+        "recaudacion_observada_2026_ars": 100.0
+      },
+      "time_mes": [
+        "2026-01",
+        "2026-04"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/el_hoyo_referencias_alojamiento.csv",
+      "status": "untracked_local",
+      "bytes": 868,
+      "ext": ".csv",
+      "rows": 6,
+      "cols": 9,
+      "columns": [
+        "mes",
+        "referencia_desde",
+        "referencia_hasta",
+        "temporadas",
+        "mediana_ocupacion_plazas_pct",
+        "mediana_pernoctes",
+        "ocupacion_observada_2026_pct",
+        "pernoctes_observados_2026",
+        "fuente"
+      ],
+      "null_pct_global": 22.22,
+      "null_pct_by_col": {
+        "ocupacion_observada_2026_pct": 100.0,
+        "pernoctes_observados_2026": 100.0
+      },
+      "time_mes": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/el_hoyo_sensibilidad_calendario.csv",
+      "status": "untracked_local",
+      "bytes": 1633,
+      "ext": ".csv",
+      "rows": 6,
+      "cols": 10,
+      "columns": [
+        "referencia",
+        "inicio_supuesto",
+        "ultimo_dia_supuesto",
+        "vehiculos_referencia_mes",
+        "vehiculos_referencia_en_cierre",
+        "vehiculos_referencia_fuera_de_cierre",
+        "vehiculos_observados_mes",
+        "brecha_fuera_de_cierre_supuesto",
+        "fuente_2025",
+        "fuente_2026"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/estudio_turismo/escenarios_ingresos.csv",
+      "status": "untracked_local",
+      "bytes": 11295,
+      "ext": ".csv",
+      "rows": 24,
+      "cols": 25,
+      "columns": [
+        "anio_oferta_supuesta",
+        "tipo_tarifa",
+        "fuente_ipc",
+        "mes",
+        "referencia",
+        "ocupacion_observada_pct",
+        "ocupacion_referencia_pct",
+        "noches_ocupadas_estimadas_por_100_uf",
+        "noches_esperadas_por_100_uf",
+        "brecha_noches_por_100_uf",
+        "unidades_noche_disponibles",
+        "noches_ocupadas_estimadas_ciudad",
+        "noches_esperadas_ciudad",
+        "brecha_noches_ciudad",
+        "tarifa_ref_ars_mes",
+        "tarifa_observada_ars_mes",
+        "tarifa_esperada_ars_mes",
+        "brecha_ars_mes_por_100_uf",
+        "brecha_ars_mes_ciudad",
+        "mes_base",
+        "brecha_ars_base_por_100_uf",
+        "brecha_ars_base_ciudad",
+        "fuente_ocupacion",
+        "fuente_capacidad",
+        "fuente_tarifa"
+      ],
+      "null_pct_global": 8.0,
+      "null_pct_by_col": {
+        "tarifa_observada_ars_mes": 100.0,
+        "tarifa_esperada_ars_mes": 100.0
+      },
+      "time_mes": [
+        "2026-01",
+        "2026-02"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/panel_mensual.csv",
+      "status": "untracked_local",
+      "bytes": 34791,
+      "ext": ".csv",
+      "rows": 180,
+      "cols": 14,
+      "columns": [
+        "destino",
+        "serie",
+        "mes",
+        "ocupacion_uf_pct",
+        "unidades_noche_disponibles",
+        "unidades_noche_ocupadas",
+        "afluencia",
+        "unidad_afluencia",
+        "cobertura",
+        "fuente",
+        "unidades_disponibles_diarias",
+        "turistas_estimados",
+        "fuente_oferta",
+        "ocupacion_plazas_pct"
+      ],
+      "null_pct_global": 44.05,
+      "null_pct_by_col": {
+        "ocupacion_uf_pct": 25.56,
+        "unidades_noche_disponibles": 75.56,
+        "unidades_noche_ocupadas": 75.56,
+        "afluencia": 94.44,
+        "unidad_afluencia": 94.44,
+        "unidades_disponibles_diarias": 80.0,
+        "turistas_estimados": 56.67,
+        "fuente_oferta": 80.0,
+        "ocupacion_plazas_pct": 34.44
+      },
+      "time_mes": [
+        "2016-01",
+        "2026-08"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/proximidad_actividad.csv",
+      "status": "untracked_local",
+      "bytes": 4147,
+      "ext": ".csv",
+      "rows": 12,
+      "cols": 14,
+      "columns": [
+        "destino",
+        "mes",
+        "indicador",
+        "unidad_variacion",
+        "observado_2026",
+        "observado_2025",
+        "variacion_vs_2025",
+        "referencia_mediana",
+        "variacion_vs_mediana",
+        "anios_mediana",
+        "serie",
+        "cobertura",
+        "fuente_2026",
+        "fuentes_referencia"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2026-01",
+        "2026-04"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/proximidad_auditoria_febrero.csv",
+      "status": "untracked_local",
+      "bytes": 766,
+      "ext": ".csv",
+      "rows": 10,
+      "cols": 7,
+      "columns": [
+        "destino",
+        "fecha_local",
+        "grupo_firms",
+        "grupo_con_al_menos_50_detecciones",
+        "detecciones_a_40km",
+        "distancia_min_km",
+        "fuente"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/estudio_turismo/proximidad_exposicion.csv",
+      "status": "untracked_local",
+      "bytes": 2902,
+      "ext": ".csv",
+      "rows": 20,
+      "cols": 12,
+      "columns": [
+        "destino",
+        "mes",
+        "incendio",
+        "grupos_firms",
+        "ventana_desde",
+        "ventana_hasta",
+        "distancia_min_km",
+        "dias_con_foco_a_15km",
+        "dias_con_foco_a_40km",
+        "dias_con_otro_grupo_a_40km",
+        "detecciones_del_grupo_en_ventana",
+        "fuente_firms"
+      ],
+      "null_pct_global": 2.08,
+      "null_pct_by_col": {
+        "distancia_min_km": 25.0
+      },
+      "time_mes": [
+        "2026-01",
+        "2026-02"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/proximidad_pendientes.csv",
+      "status": "untracked_local",
+      "bytes": 2140,
+      "ext": ".csv",
+      "rows": 30,
+      "cols": 6,
+      "columns": [
+        "mes",
+        "incendio",
+        "ciudad_excluida",
+        "ciudades_con_datos",
+        "pendiente_pp_por_100km",
+        "interpretacion"
+      ],
+      "null_pct_global": 6.11,
+      "null_pct_by_col": {
+        "ciudad_excluida": 20.0,
+        "pendiente_pp_por_100km": 16.67
+      },
+      "time_mes": [
+        "2026-01",
+        "2026-02"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/prueba_referencias_esquel.csv",
+      "status": "untracked_local",
+      "bytes": 8592,
+      "ext": ".csv",
+      "rows": 60,
+      "cols": 10,
+      "columns": [
+        "mes",
+        "periodo",
+        "metodo",
+        "primer_anio_bloque",
+        "ocupacion_observada_pct",
+        "ocupacion_referencia_pct",
+        "brecha_pp",
+        "brecha_noches_por_100_uf",
+        "error_absoluto_pp",
+        "fuente"
+      ],
+      "null_pct_global": 2.0,
+      "null_pct_by_col": {
+        "error_absoluto_pp": 20.0
+      },
+      "time_mes": [
+        "2018-01",
+        "2026-04"
+      ]
+    },
+    {
+      "path": "data/processed/estudio_turismo/sensibilidad_oferta.csv",
+      "status": "untracked_local",
+      "bytes": 7488,
+      "ext": ".csv",
+      "rows": 24,
+      "cols": 15,
+      "columns": [
+        "mes",
+        "anio_oferta_historica",
+        "tarifa_nominal_ars",
+        "variacion_oferta_supuesta_2026_pct",
+        "oferta_referencia_unidades_noche",
+        "oferta_2026_supuesta_unidades_noche",
+        "noches_referencia",
+        "noches_2026_estimadas",
+        "brecha_por_ocupacion_noches",
+        "brecha_por_oferta_noches",
+        "brecha_total_noches",
+        "brecha_ars_febrero_2026",
+        "fuente_oferta_historica",
+        "fuente_tarifa",
+        "fuente_ipc"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2026-01",
+        "2026-02"
+      ]
+    },
+    {
+      "path": "data/processed/fe_preliminar.csv",
+      "status": "tracked_public",
+      "bytes": 236,
+      "ext": ".csv",
+      "rows": 2,
+      "cols": 7,
+      "columns": [
+        "outcome",
+        "modelo",
+        "coef",
+        "ic95_lo",
+        "ic95_hi",
+        "efecto_pct",
+        "n"
+      ],
+      "null_pct_global": 7.14,
+      "null_pct_by_col": {
+        "efecto_pct": 50.0
+      }
+    },
+    {
+      "path": "data/processed/firms_2024/firms_detecciones.csv",
+      "status": "tracked_public",
+      "bytes": 80946,
+      "ext": ".csv",
+      "rows": 782,
+      "cols": 17,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type",
+        "fecha_hora_utc",
+        "evento"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2023-11-09",
+        "2024-04-17"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.399,
+        "lat_max": -40.8487,
+        "lon_min": -72.137,
+        "lon_max": -70.8069
+      }
+    },
+    {
+      "path": "data/processed/firms_2024/firms_detecciones_eventos50.csv",
+      "status": "tracked_public",
+      "bytes": 65922,
+      "ext": ".csv",
+      "rows": 637,
+      "cols": 17,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type",
+        "fecha_hora_utc",
+        "evento"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2024-01-26",
+        "2024-02-07"
+      ],
+      "geo_bbox": {
+        "lat_min": -42.9305,
+        "lat_max": -42.775,
+        "lon_min": -71.6258,
+        "lon_max": -71.4253
+      }
+    },
+    {
+      "path": "data/processed/firms_2024/firms_eventos.csv",
+      "status": "tracked_public",
+      "bytes": 930,
+      "ext": ".csv",
+      "rows": 8,
+      "cols": 9,
+      "columns": [
+        "evento",
+        "inicio",
+        "fin",
+        "detecciones",
+        "frp_total_mw",
+        "frp_max_mw",
+        "lat_centro",
+        "lon_centro",
+        "dias"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/firms_alerces/detecciones_eventos50.csv",
+      "status": "tracked_public",
+      "bytes": 1684573,
+      "ext": ".csv",
+      "rows": 15478,
+      "cols": 18,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type",
+        "fecha_hora_utc",
+        "evento",
+        "evento50"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2024-01-26",
+        "2026-02-10"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.0837,
+        "lat_max": -39.478,
+        "lon_min": -71.9955,
+        "lon_max": -71.0319
+      }
+    },
+    {
+      "path": "data/processed/firms_alerces/episodios_apilados.csv",
+      "status": "tracked_public",
+      "bytes": 2791,
+      "ext": ".csv",
+      "rows": 30,
+      "cols": 12,
+      "columns": [
+        "temporada",
+        "episodio_inicio",
+        "episodio_fin",
+        "dias_episodio",
+        "detecciones_episodio",
+        "localidad",
+        "rol",
+        "dist_min_episodio_km",
+        "nivel",
+        "limpia_40km_ventana",
+        "dist_min_ventana_km",
+        "otros_episodios_en_analisis"
+      ],
+      "null_pct_global": 7.5,
+      "null_pct_by_col": {
+        "otros_episodios_en_analisis": 90.0
+      }
+    },
+    {
+      "path": "data/processed/firms_alerces/episodios_por_localidad.csv",
+      "status": "tracked_public",
+      "bytes": 2995,
+      "ext": ".csv",
+      "rows": 41,
+      "cols": 10,
+      "columns": [
+        "localidad",
+        "rol",
+        "radio_km",
+        "inicio",
+        "fin",
+        "dias",
+        "dias_con_foco",
+        "detecciones",
+        "dist_min_km",
+        "eventos"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/firms_alerces/eventos50.csv",
+      "status": "tracked_public",
+      "bytes": 1242,
+      "ext": ".csv",
+      "rows": 22,
+      "cols": 7,
+      "columns": [
+        "evento",
+        "inicio",
+        "fin",
+        "detecciones",
+        "frp_total_mw",
+        "lat_centro",
+        "lon_centro"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/firms_alerces/verificacion_comparacion.csv",
+      "status": "tracked_public",
+      "bytes": 636,
+      "ext": ".csv",
+      "rows": 10,
+      "cols": 5,
+      "columns": [
+        "localidad",
+        "rol",
+        "dist_min_km_ventana",
+        "limpia_40km",
+        "episodios_40km_en_ventana_analisis"
+      ],
+      "null_pct_global": 8.0,
+      "null_pct_by_col": {
+        "episodios_40km_en_ventana_analisis": 40.0
+      }
+    },
+    {
+      "path": "data/processed/firms_celda_dia.csv",
+      "status": "tracked_public",
+      "bytes": 110771,
+      "ext": ".csv",
+      "rows": 1669,
+      "cols": 9,
+      "columns": [
+        "evento",
+        "acq_date",
+        "celda_lat",
+        "celda_lon",
+        "detecciones",
+        "frp_total_mw",
+        "frp_max_mw",
+        "bright_ti4_max",
+        "share_noche"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2024-12-26",
+        "2026-02-10"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.075,
+        "lat_max": -41.375,
+        "lon_min": -72.0,
+        "lon_max": -71.15
+      }
+    },
+    {
+      "path": "data/processed/firms_detecciones.csv",
+      "status": "tracked_public",
+      "bytes": 1254348,
+      "ext": ".csv",
+      "rows": 12089,
+      "cols": 17,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type",
+        "fecha_hora_utc",
+        "evento"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2024-12-02",
+        "2026-03-03"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.194,
+        "lat_max": -41.0963,
+        "lon_min": -71.9955,
+        "lon_max": -70.9468
+      }
+    },
+    {
+      "path": "data/processed/firms_detecciones_eventos50.csv",
+      "status": "tracked_public",
+      "bytes": 1194340,
+      "ext": ".csv",
+      "rows": 11512,
+      "cols": 17,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type",
+        "fecha_hora_utc",
+        "evento"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2024-12-26",
+        "2026-02-10"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.0837,
+        "lat_max": -41.378,
+        "lon_min": -71.9955,
+        "lon_max": -71.142
+      }
+    },
+    {
+      "path": "data/processed/firms_eventos.csv",
+      "status": "tracked_public",
+      "bytes": 6806,
+      "ext": ".csv",
+      "rows": 61,
+      "cols": 9,
+      "columns": [
+        "evento",
+        "inicio",
+        "fin",
+        "detecciones",
+        "frp_total_mw",
+        "frp_max_mw",
+        "lat_centro",
+        "lon_centro",
+        "dias"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/fuentes_abiertas/resultados.csv",
+      "status": "tracked_public",
+      "bytes": 1682,
+      "ext": ".csv",
+      "rows": 10,
+      "cols": 11,
+      "columns": [
+        "analisis",
+        "tratada",
+        "meses",
+        "beta",
+        "efecto_pct",
+        "p_permutacion",
+        "n_placebos",
+        "previos_media",
+        "previos_ok",
+        "unidades",
+        "nota"
+      ],
+      "null_pct_global": 16.36,
+      "null_pct_by_col": {
+        "tratada": 10.0,
+        "meses": 10.0,
+        "beta": 10.0,
+        "efecto_pct": 10.0,
+        "p_permutacion": 10.0,
+        "n_placebos": 10.0,
+        "previos_media": 10.0,
+        "previos_ok": 10.0,
+        "unidades": 10.0,
+        "nota": 90.0
+      }
+    },
+    {
+      "path": "data/processed/maps_catalogo.csv",
+      "status": "tracked_public",
+      "bytes": 109207,
+      "ext": ".csv",
+      "rows": 314,
+      "cols": 18,
+      "columns": [
+        "place_id",
+        "nombre",
+        "zona_busqueda",
+        "categoria",
+        "categorias",
+        "lat",
+        "lng",
+        "rating",
+        "n_resenas",
+        "ciudad",
+        "cerrado_perm",
+        "cerrado_temp",
+        "url",
+        "busqueda",
+        "dist_episodio_km",
+        "dist_ventana_km",
+        "exposicion",
+        "rubro"
+      ],
+      "null_pct_global": 2.71,
+      "null_pct_by_col": {
+        "categoria": 0.96,
+        "categorias": 0.96,
+        "rating": 12.1,
+        "n_resenas": 12.1,
+        "ciudad": 22.61
+      },
+      "geo_bbox": {
+        "lat_min": -43.1069,
+        "lat_max": -40.739,
+        "lon_min": -71.7579,
+        "lon_max": -71.176
+      }
+    },
+    {
+      "path": "data/processed/maps_catalogo_piloto.csv",
+      "status": "tracked_public",
+      "bytes": 109207,
+      "ext": ".csv",
+      "rows": 314,
+      "cols": 18,
+      "columns": [
+        "place_id",
+        "nombre",
+        "zona_busqueda",
+        "categoria",
+        "categorias",
+        "lat",
+        "lng",
+        "rating",
+        "n_resenas",
+        "ciudad",
+        "cerrado_perm",
+        "cerrado_temp",
+        "url",
+        "busqueda",
+        "dist_episodio_km",
+        "dist_ventana_km",
+        "exposicion",
+        "rubro"
+      ],
+      "null_pct_global": 2.71,
+      "null_pct_by_col": {
+        "categoria": 0.96,
+        "categorias": 0.96,
+        "rating": 12.1,
+        "n_resenas": 12.1,
+        "ciudad": 22.61
+      },
+      "geo_bbox": {
+        "lat_min": -43.1069,
+        "lat_max": -40.739,
+        "lon_min": -71.7579,
+        "lon_max": -71.176
+      }
+    },
+    {
+      "path": "data/processed/maps_completitud.csv",
+      "status": "tracked_public",
+      "bytes": 10074,
+      "ext": ".csv",
+      "rows": 100,
+      "cols": 10,
+      "columns": [
+        "lote",
+        "place_id",
+        "nombre",
+        "exposicion",
+        "rubro",
+        "n_total",
+        "bajadas",
+        "previas",
+        "estado",
+        "elegible"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/maps_lotes.csv",
+      "status": "tracked_public",
+      "bytes": 7421,
+      "ext": ".csv",
+      "rows": 100,
+      "cols": 7,
+      "columns": [
+        "lote",
+        "place_id",
+        "nombre",
+        "n_resenas",
+        "est_resenas",
+        "resenas_bajadas",
+        "posible_truncada"
+      ],
+      "null_pct_global": 2.0,
+      "null_pct_by_col": {
+        "est_resenas": 14.0
+      }
+    },
+    {
+      "path": "data/processed/maps_muestra.csv",
+      "status": "tracked_public",
+      "bytes": 53494,
+      "ext": ".csv",
+      "rows": 151,
+      "cols": 19,
+      "columns": [
+        "place_id",
+        "nombre",
+        "zona_busqueda",
+        "categoria",
+        "categorias",
+        "lat",
+        "lng",
+        "rating",
+        "n_resenas",
+        "ciudad",
+        "cerrado_perm",
+        "cerrado_temp",
+        "url",
+        "busqueda",
+        "dist_episodio_km",
+        "dist_ventana_km",
+        "exposicion",
+        "rubro",
+        "est_resenas"
+      ],
+      "null_pct_global": 0.59,
+      "null_pct_by_col": {
+        "ciudad": 11.26
+      },
+      "geo_bbox": {
+        "lat_min": -43.1069,
+        "lat_max": -40.739,
+        "lon_min": -71.7574,
+        "lon_max": -71.2367
+      }
+    },
+    {
+      "path": "data/processed/maps_piloto_diagnostico.csv",
+      "status": "tracked_public",
+      "bytes": 2384,
+      "ext": ".csv",
+      "rows": 14,
+      "cols": 11,
+      "columns": [
+        "place_id",
+        "estrato",
+        "rubro",
+        "nombre",
+        "n_resenas",
+        "n",
+        "primera",
+        "ultima",
+        "truncada",
+        "llega_a_2024_01",
+        "n_previo"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/maps_piloto_seleccion.csv",
+      "status": "tracked_public",
+      "bytes": 5076,
+      "ext": ".csv",
+      "rows": 14,
+      "cols": 19,
+      "columns": [
+        "place_id",
+        "nombre",
+        "zona_busqueda",
+        "categoria",
+        "categorias",
+        "lat",
+        "lng",
+        "rating",
+        "n_resenas",
+        "ciudad",
+        "cerrado_perm",
+        "cerrado_temp",
+        "url",
+        "busqueda",
+        "dist_episodio_km",
+        "dist_ventana_km",
+        "exposicion",
+        "rubro",
+        "estrato"
+      ],
+      "null_pct_global": 0.38,
+      "null_pct_by_col": {
+        "ciudad": 7.14
+      },
+      "geo_bbox": {
+        "lat_min": -43.0998,
+        "lat_max": -40.757,
+        "lon_min": -71.6536,
+        "lon_max": -71.3069
+      }
+    },
+    {
+      "path": "data/processed/muestra_reviews.csv",
+      "status": "tracked_public",
+      "bytes": 16262,
+      "ext": ".csv",
+      "rows": 49,
+      "cols": 8,
+      "columns": [
+        "url",
+        "name",
+        "destino_busqueda",
+        "grupo",
+        "n_rev",
+        "dist_foco_km",
+        "rev_est",
+        "corrida"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/panel.csv",
+      "status": "tracked_public",
+      "bytes": 117379,
+      "ext": ".csv",
+      "rows": 464,
+      "cols": 27,
+      "columns": [
+        "aloj_id",
+        "mes_estadia",
+        "n_reviews",
+        "nota_media",
+        "pct_humo",
+        "noches_total",
+        "noches_media",
+        "pct_familia",
+        "pct_pareja",
+        "pct_grupo",
+        "pct_solo",
+        "mes_cal",
+        "nombre",
+        "tipo",
+        "precio_ref",
+        "moneda",
+        "rating",
+        "n_reviews_total",
+        "lat",
+        "lng",
+        "localidad",
+        "dist_2025_km",
+        "banda_2025",
+        "cerca_2025",
+        "dist_2026_km",
+        "banda_2026",
+        "cerca_2026"
+      ],
+      "null_pct_global": 9.75,
+      "null_pct_by_col": {
+        "nota_media": 34.27,
+        "pct_humo": 34.27,
+        "noches_media": 34.27,
+        "pct_familia": 34.27,
+        "pct_pareja": 34.27,
+        "pct_grupo": 34.27,
+        "pct_solo": 34.27,
+        "precio_ref": 11.64,
+        "moneda": 11.64
+      },
+      "time_mes_estadia": [
+        "2024-11",
+        "2026-04"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.0801,
+        "lat_max": -41.1333,
+        "lon_min": -71.5664,
+        "lon_max": -71.305
+      }
+    },
+    {
+      "path": "data/processed/panel_stacked.csv",
+      "status": "tracked_public",
+      "bytes": 74031,
+      "ext": ".csv",
+      "rows": 305,
+      "cols": 27,
+      "columns": [
+        "aloj_id",
+        "mes_estadia",
+        "n_reviews",
+        "nota_media",
+        "pct_humo",
+        "noches_total",
+        "noches_media",
+        "pct_familia",
+        "pct_pareja",
+        "pct_grupo",
+        "pct_solo",
+        "mes_cal",
+        "nombre",
+        "tipo",
+        "precio_ref",
+        "moneda",
+        "rating",
+        "n_reviews_total",
+        "lat",
+        "lng",
+        "localidad",
+        "temporada",
+        "cerca",
+        "dist_km",
+        "banda",
+        "fuego",
+        "rel_t"
+      ],
+      "null_pct_global": 7.08,
+      "null_pct_by_col": {
+        "nota_media": 23.93,
+        "pct_humo": 23.93,
+        "noches_media": 23.93,
+        "pct_familia": 23.93,
+        "pct_pareja": 23.93,
+        "pct_grupo": 23.93,
+        "pct_solo": 23.93,
+        "precio_ref": 11.8,
+        "moneda": 11.8
+      },
+      "time_mes_estadia": [
+        "2024-11",
+        "2026-04"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.0801,
+        "lat_max": -41.1333,
+        "lon_min": -71.5664,
+        "lon_max": -71.305
+      }
+    },
+    {
+      "path": "data/processed/potencia.csv",
+      "status": "tracked_public",
+      "bytes": 2014,
+      "ext": ".csv",
+      "rows": 6,
+      "cols": 17,
+      "columns": [
+        "escenario",
+        "pedidos_cerca",
+        "pedidos_lejos",
+        "completos_estimados",
+        "por_estrato",
+        "costo_usd",
+        "ee_vol_bootstrap",
+        "ee_vol_crv1_mediana",
+        "mde_vol_pct",
+        "mde_vol_pct_bootstrap",
+        "mde_vol_pct_crv1",
+        "mde_nota_puntos",
+        "ee_nota_bootstrap",
+        "reps_ok",
+        "potencia_10pct",
+        "potencia_20pct",
+        "potencia_30pct"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/potencia_log.txt",
+      "status": "tracked_public",
+      "bytes": 1572,
+      "ext": ".txt"
+    },
+    {
+      "path": "data/processed/potencia_maps.csv",
+      "status": "tracked_public",
+      "bytes": 530,
+      "ext": ".csv",
+      "rows": 6,
+      "cols": 7,
+      "columns": [
+        "expuestas",
+        "comparacion",
+        "ee_bootstrap_robusto",
+        "ee_crv1_mediana",
+        "mde_pct",
+        "reps_ok",
+        "reps_degeneradas"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/reviews_clean.csv",
+      "status": "tracked_public",
+      "bytes": 164415,
+      "ext": ".csv",
+      "rows": 1481,
+      "cols": 8,
+      "columns": [
+        "review_id",
+        "aloj_id",
+        "fecha_checkin",
+        "mes_estadia",
+        "noches",
+        "nota",
+        "tipo_viajero",
+        "menciona_humo"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes_estadia": [
+        "2024-08",
+        "2026-11"
+      ],
+      "time_fecha_checkin": [
+        "2024-08-31",
+        "2026-11-02"
+      ]
+    },
+    {
+      "path": "data/processed/reviews_cobertura.csv",
+      "status": "tracked_public",
+      "bytes": 14943,
+      "ext": ".csv",
+      "rows": 42,
+      "cols": 11,
+      "columns": [
+        "url",
+        "name",
+        "destino_busqueda",
+        "grupo",
+        "n_rev",
+        "dist_foco_km",
+        "rev_est",
+        "corrida",
+        "reviews_devueltas",
+        "pub_min",
+        "estado"
+      ],
+      "null_pct_global": 0.65,
+      "null_pct_by_col": {
+        "pub_min": 7.14
+      }
+    },
+    {
+      "path": "data/processed/reviews_dataset.csv",
+      "status": "tracked_public",
+      "bytes": 333736,
+      "ext": ".csv",
+      "rows": 1789,
+      "cols": 13,
+      "columns": [
+        "review_id",
+        "aloj_id",
+        "localidad",
+        "lat",
+        "lng",
+        "fecha_checkin",
+        "mes_estadia",
+        "noches",
+        "nota",
+        "tipo_viajero",
+        "menciona_humo",
+        "dist_2025_km",
+        "dist_2026_km"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes_estadia": [
+        "2024-11",
+        "2026-04"
+      ],
+      "time_fecha_checkin": [
+        "2024-11-01",
+        "2026-04-30"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.0801,
+        "lat_max": -41.1333,
+        "lon_min": -71.5664,
+        "lon_max": -71.3044
+      }
+    },
+    {
+      "path": "data/processed/sensibilidad_esquel.csv",
+      "status": "tracked_public",
+      "bytes": 3216,
+      "ext": ".csv",
+      "rows": 24,
+      "cols": 11,
+      "columns": [
+        "variante",
+        "outcome",
+        "coef",
+        "ic95_lo",
+        "ic95_hi",
+        "efecto_pct",
+        "efecto_pct_lo",
+        "efecto_pct_hi",
+        "alojamientos",
+        "alojamientos_tratados",
+        "aloj_meses_tratados"
+      ],
+      "null_pct_global": 13.64,
+      "null_pct_by_col": {
+        "efecto_pct": 50.0,
+        "efecto_pct_lo": 50.0,
+        "efecto_pct_hi": 50.0
+      }
+    },
+    {
+      "path": "data/processed/sheets/alojamientos.csv",
+      "status": "tracked_public",
+      "bytes": 139574,
+      "ext": ".csv",
+      "rows": 834,
+      "cols": 16,
+      "columns": [
+        "aloj_id",
+        "nombre",
+        "tipo",
+        "precio_ref",
+        "moneda",
+        "rating",
+        "n_reviews_total",
+        "lat",
+        "lng",
+        "localidad",
+        "dist_2025_km",
+        "banda_2025",
+        "cerca_2025",
+        "dist_2026_km",
+        "banda_2026",
+        "cerca_2026"
+      ],
+      "null_pct_global": 4.44,
+      "null_pct_by_col": {
+        "precio_ref": 35.49,
+        "moneda": 35.49
+      },
+      "geo_bbox": {
+        "lat_min": -43.1805,
+        "lat_max": -40.7211,
+        "lon_min": -71.7286,
+        "lon_max": -71.1568
+      }
+    },
+    {
+      "path": "data/processed/sheets/focos.csv",
+      "status": "tracked_public",
+      "bytes": 94061,
+      "ext": ".csv",
+      "rows": 1669,
+      "cols": 10,
+      "columns": [
+        "temporada",
+        "evento",
+        "fecha",
+        "lat",
+        "lng",
+        "detecciones",
+        "frp_total_mw",
+        "frp_max_mw",
+        "bright_ti4_max",
+        "share_noche"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_fecha": [
+        "2024-12-26",
+        "2026-02-10"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.075,
+        "lat_max": -41.375,
+        "lon_min": -72.0,
+        "lon_max": -71.15
+      }
+    },
+    {
+      "path": "data/processed/sheets/humo_mvp.xlsx",
+      "status": "tracked_public",
+      "bytes": 326458,
+      "ext": ".xlsx",
+      "sheets": {
+        "leeme": [
+          11,
+          2
+        ],
+        "focos": [
+          1669,
+          10
+        ],
+        "alojamientos": [
+          834,
+          16
+        ],
+        "panel": [
+          305,
+          19
+        ],
+        "reviews": [
+          1789,
+          14
+        ],
+        "kpi_did": [
+          12,
+          9
+        ],
+        "secundario": [
+          8,
+          10
+        ],
+        "booking_make": [
+          0,
+          11
+        ]
+      }
+    },
+    {
+      "path": "data/processed/sheets/kpi_did.csv",
+      "status": "tracked_public",
+      "bytes": 963,
+      "ext": ".csv",
+      "rows": 12,
+      "cols": 9,
+      "columns": [
+        "especificacion",
+        "outcome",
+        "temporada",
+        "beta",
+        "ic95_lo",
+        "ic95_hi",
+        "pct_contrafactual",
+        "n_cerca",
+        "n_lejos"
+      ],
+      "null_pct_global": 4.63,
+      "null_pct_by_col": {
+        "pct_contrafactual": 8.33,
+        "n_cerca": 16.67,
+        "n_lejos": 16.67
+      }
+    },
+    {
+      "path": "data/processed/sheets/panel.csv",
+      "status": "tracked_public",
+      "bytes": 57885,
+      "ext": ".csv",
+      "rows": 305,
+      "cols": 19,
+      "columns": [
+        "aloj_id",
+        "nombre",
+        "localidad",
+        "tipo",
+        "temporada",
+        "mes",
+        "mes_cal",
+        "rel_t",
+        "fuego",
+        "cerca",
+        "banda",
+        "dist_km",
+        "n_reviews",
+        "nota_media",
+        "pct_humo",
+        "precio_ref",
+        "rating",
+        "lat",
+        "lng"
+      ],
+      "null_pct_global": 3.14,
+      "null_pct_by_col": {
+        "nota_media": 23.93,
+        "pct_humo": 23.93,
+        "precio_ref": 11.8
+      },
+      "time_mes": [
+        "2024-11-01",
+        "2026-04-01"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.0801,
+        "lat_max": -41.1333,
+        "lon_min": -71.5664,
+        "lon_max": -71.305
+      }
+    },
+    {
+      "path": "data/processed/sheets/reviews.csv",
+      "status": "tracked_public",
+      "bytes": 304848,
+      "ext": ".csv",
+      "rows": 1789,
+      "cols": 14,
+      "columns": [
+        "review_id",
+        "aloj_id",
+        "localidad",
+        "lat",
+        "lng",
+        "fecha_checkin",
+        "mes_estadia",
+        "noches",
+        "nota",
+        "tipo_viajero",
+        "menciona_humo",
+        "dist_2025_km",
+        "dist_2026_km",
+        "mes"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2024-11-01",
+        "2026-04-01"
+      ],
+      "time_mes_estadia": [
+        "2024-11",
+        "2026-04"
+      ],
+      "time_fecha_checkin": [
+        "2024-11-01",
+        "2026-04-30"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.0801,
+        "lat_max": -41.1333,
+        "lon_min": -71.5664,
+        "lon_max": -71.3044
+      }
+    },
+    {
+      "path": "data/processed/sheets/secundario.csv",
+      "status": "tracked_public",
+      "bytes": 798,
+      "ext": ".csv",
+      "rows": 8,
+      "cols": 10,
+      "columns": [
+        "outcome",
+        "especificacion",
+        "variable",
+        "coef",
+        "ic95_lo",
+        "ic95_hi",
+        "efecto_pct",
+        "efecto_pct_lo",
+        "efecto_pct_hi",
+        "n"
+      ],
+      "null_pct_global": 11.25,
+      "null_pct_by_col": {
+        "efecto_pct": 37.5,
+        "efecto_pct_lo": 37.5,
+        "efecto_pct_hi": 37.5
+      }
+    },
+    {
+      "path": "data/processed/test_alerces/event_study_2025.csv",
+      "status": "tracked_public",
+      "bytes": 5447,
+      "ext": ".csv",
+      "rows": 38,
+      "cols": 8,
+      "columns": [
+        "Coefficient",
+        "Estimate",
+        "Std. Error",
+        "t value",
+        "Pr(>|t|)",
+        "2.5%",
+        "97.5%",
+        "rel"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/test_alerces/permutacion_principal.csv",
+      "status": "tracked_public",
+      "bytes": 1266,
+      "ext": ".csv",
+      "rows": 60,
+      "cols": 1,
+      "columns": [
+        "beta_placebo"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {}
+    },
+    {
+      "path": "data/processed/test_alerces/principal.json",
+      "status": "tracked_public",
+      "bytes": 237,
+      "ext": ".json",
+      "keys": [
+        "beta",
+        "ee",
+        "p_crv1_una_cola",
+        "p_permutacion",
+        "p_tendencias_previas",
+        "superado",
+        "fichas"
+      ]
+    },
+    {
+      "path": "data/processed/test_alerces/resultados.csv",
+      "status": "tracked_public",
+      "bytes": 3485,
+      "ext": ".csv",
+      "rows": 23,
+      "cols": 11,
+      "columns": [
+        "analisis",
+        "beta",
+        "ee",
+        "p_una_cola",
+        "efecto_pct",
+        "ic95_lo_pct",
+        "ic95_hi_pct",
+        "fichas",
+        "p_permutacion",
+        "n_placebos",
+        "nota"
+      ],
+      "null_pct_global": 35.57,
+      "null_pct_by_col": {
+        "beta": 17.39,
+        "ee": 17.39,
+        "p_una_cola": 17.39,
+        "efecto_pct": 21.74,
+        "ic95_lo_pct": 17.39,
+        "ic95_hi_pct": 17.39,
+        "fichas": 17.39,
+        "p_permutacion": 91.3,
+        "n_placebos": 91.3,
+        "nota": 82.61
+      }
+    },
+    {
+      "path": "data/insumos/cronologia_turistica.csv",
+      "status": "untracked_local",
+      "bytes": 2097,
+      "ext": ".csv",
+      "rows": 12,
+      "cols": 6,
+      "columns": [
+        "fecha",
+        "destino",
+        "tipo",
+        "alcance",
+        "estado",
+        "fuente"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_fecha": [
+        "2024-01-22",
+        "2026-04-13"
+      ]
+    },
+    {
+      "path": "data/insumos/el_hoyo_alojamiento_historico.csv",
+      "status": "untracked_local",
+      "bytes": 2393,
+      "ext": ".csv",
+      "rows": 22,
+      "cols": 4,
+      "columns": [
+        "mes",
+        "ocupacion_plazas_pct",
+        "pernoctes",
+        "fuente"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2015-01",
+        "2025-02"
+      ]
+    },
+    {
+      "path": "data/insumos/esquel_ocupacion_2016_2018.csv",
+      "status": "untracked_local",
+      "bytes": 1173,
+      "ext": ".csv",
+      "rows": 12,
+      "cols": 4,
+      "columns": [
+        "mes",
+        "ocupacion_uf_pct",
+        "ocupacion_plazas_pct",
+        "fuente"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2016-01",
+        "2018-04"
+      ]
+    },
+    {
+      "path": "data/insumos/puerto_madryn_ocupacion.csv",
+      "status": "untracked_local",
+      "bytes": 2305,
+      "ext": ".csv",
+      "rows": 28,
+      "cols": 3,
+      "columns": [
+        "mes",
+        "ocupacion_plazas_pct",
+        "fuente"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2024-01",
+        "2026-04"
+      ]
+    },
+    {
+      "path": "data/insumos/puerto_patriada_enero_2025.csv",
+      "status": "untracked_local",
+      "bytes": 2690,
+      "ext": ".csv",
+      "rows": 31,
+      "cols": 3,
+      "columns": [
+        "fecha",
+        "vehiculos",
+        "fuente"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_fecha": [
+        "2025-01-01",
+        "2025-01-31"
+      ]
+    },
+    {
+      "path": "data/insumos/puerto_patriada_recaudacion_2025.csv",
+      "status": "untracked_local",
+      "bytes": 373,
+      "ext": ".csv",
+      "rows": 4,
+      "cols": 3,
+      "columns": [
+        "mes",
+        "recaudacion_ars",
+        "fuente"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_mes": [
+        "2025-01",
+        "2025-04"
+      ]
+    },
+    {
+      "path": "data/insumos/turismo_fuentes_mensuales.csv",
+      "status": "untracked_local",
+      "bytes": 5018,
+      "ext": ".csv",
+      "rows": 54,
+      "cols": 10,
+      "columns": [
+        "destino",
+        "serie",
+        "mes",
+        "ocupacion_uf_pct",
+        "unidades_noche_disponibles",
+        "unidades_noche_ocupadas",
+        "afluencia",
+        "unidad_afluencia",
+        "cobertura",
+        "fuente"
+      ],
+      "null_pct_global": 21.85,
+      "null_pct_by_col": {
+        "ocupacion_uf_pct": 18.52,
+        "unidades_noche_disponibles": 18.52,
+        "unidades_noche_ocupadas": 18.52,
+        "afluencia": 81.48,
+        "unidad_afluencia": 81.48
+      },
+      "time_mes": [
+        "2024-01",
+        "2026-08"
+      ]
+    },
+    {
+      "path": "data/raw/catalog.xlsx",
+      "status": "gitignored",
+      "bytes": 186337,
+      "ext": ".xlsx",
+      "sheets": {
+        "catalog": [
+          1,
+          14
+        ],
+        "dataset": [
+          84,
+          20
+        ],
+        "distribution": [
+          479,
+          16
+        ],
+        "field": [
+          2217,
+          11
+        ],
+        "theme": [
+          8,
+          3
+        ]
+      }
+    },
+    {
+      "path": "data/raw/Fichas-Sectoriales-FINAL.csv",
+      "status": "gitignored",
+      "bytes": 15060111,
+      "ext": ".csv",
+      "rows": 125259,
+      "cols": 14,
+      "columns": [
+        "anio",
+        "id_sector_productivo",
+        "nombre_sector_productivo",
+        "nombre_variable",
+        "valor",
+        "unidad_medida",
+        "Viajes_Y_Turismo",
+        "concepto_desc",
+        "Socio",
+        "ADUANA",
+        "USO_ECONOMICO",
+        "Producto",
+        "Provincia",
+        "Macrobloque"
+      ],
+      "null_pct_global": 47.75,
+      "null_pct_by_col": {
+        "valor": 0.25,
+        "Viajes_Y_Turismo": 97.57,
+        "concepto_desc": 93.74,
+        "Socio": 92.24,
+        "ADUANA": 97.2,
+        "USO_ECONOMICO": 96.82,
+        "Producto": 98.27,
+        "Provincia": 92.38
+      }
+    },
+    {
+      "path": "data/raw/firms_crudo_sp.csv",
+      "status": "gitignored",
+      "bytes": 1040240,
+      "ext": ".csv",
+      "rows": 12843,
+      "cols": 15,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2024-12-02",
+        "2026-03-03"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.194,
+        "lat_max": -41.0963,
+        "lon_min": -71.9955,
+        "lon_max": -70.9468
+      }
+    },
+    {
+      "path": "data/raw/firms_crudo_sp_2024.csv",
+      "status": "gitignored",
+      "bytes": 68629,
+      "ext": ".csv",
+      "rows": 842,
+      "cols": 15,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2023-11-09",
+        "2024-04-17"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.399,
+        "lat_max": -40.8487,
+        "lon_min": -72.137,
+        "lon_max": -70.8069
+      }
+    },
+    {
+      "path": "data/raw/firms_crudo_sp_huecos.csv",
+      "status": "gitignored",
+      "bytes": 5871,
+      "ext": ".csv",
+      "rows": 71,
+      "cols": 15,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2024-05-02",
+        "2025-11-26"
+      ],
+      "geo_bbox": {
+        "lat_min": -43.3745,
+        "lat_max": -40.8905,
+        "lon_min": -72.2922,
+        "lon_max": -70.8018
+      }
+    },
+    {
+      "path": "data/raw/firms_crudo_sp_norte.csv",
+      "status": "gitignored",
+      "bytes": 307538,
+      "ext": ".csv",
+      "rows": 3791,
+      "cols": 15,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2024-01-01",
+        "2025-12-28"
+      ],
+      "geo_bbox": {
+        "lat_min": -40.7918,
+        "lat_max": -39.412,
+        "lon_min": -72.2605,
+        "lon_max": -70.5707
+      }
+    },
+    {
+      "path": "data/raw/firms_crudo_sp_norte2.csv",
+      "status": "gitignored",
+      "bytes": 10572,
+      "ext": ".csv",
+      "rows": 129,
+      "cols": 15,
+      "columns": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "instrument",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight",
+        "type"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_acq_date": [
+        "2023-11-03",
+        "2026-02-15"
+      ],
+      "geo_bbox": {
+        "lat_min": -40.526,
+        "lat_max": -39.4095,
+        "lon_min": -72.1466,
+        "lon_max": -70.5494
+      }
+    },
+    {
+      "path": "data/raw/listings_bariloche.json",
+      "status": "gitignored",
+      "bytes": 3485014,
+      "ext": ".json",
+      "rows": 120,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_cholila.json",
+      "status": "gitignored",
+      "bytes": 246650,
+      "ext": ".json",
+      "rows": 9,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_cholila_sinfechas.json",
+      "status": "gitignored",
+      "bytes": 329616,
+      "ext": ".json",
+      "rows": 14,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_dina_huapi.json",
+      "status": "gitignored",
+      "bytes": 540572,
+      "ext": ".json",
+      "rows": 16,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_el_bolson.json",
+      "status": "gitignored",
+      "bytes": 2786136,
+      "ext": ".json",
+      "rows": 103,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_el_bolson_sinfechas.json",
+      "status": "gitignored",
+      "bytes": 3910820,
+      "ext": ".json",
+      "rows": 155,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_el_hoyo.json",
+      "status": "gitignored",
+      "bytes": 611300,
+      "ext": ".json",
+      "rows": 23,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_el_hoyo_sinfechas.json",
+      "status": "gitignored",
+      "bytes": 817557,
+      "ext": ".json",
+      "rows": 33,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_epuyen.json",
+      "status": "gitignored",
+      "bytes": 149799,
+      "ext": ".json",
+      "rows": 6,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_epuyen_sinfechas.json",
+      "status": "gitignored",
+      "bytes": 303578,
+      "ext": ".json",
+      "rows": 14,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_esquel.json",
+      "status": "gitignored",
+      "bytes": 2594532,
+      "ext": ".json",
+      "rows": 98,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_esquel_sinfechas.json",
+      "status": "gitignored",
+      "bytes": 5085287,
+      "ext": ".json",
+      "rows": 212,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_lago_puelo.json",
+      "status": "gitignored",
+      "bytes": 1150696,
+      "ext": ".json",
+      "rows": 41,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_lago_puelo_sinfechas.json",
+      "status": "gitignored",
+      "bytes": 2525913,
+      "ext": ".json",
+      "rows": 93,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_trevelin.json",
+      "status": "gitignored",
+      "bytes": 1643147,
+      "ext": ".json",
+      "rows": 59,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/listings_villa_la_angostura.json",
+      "status": "gitignored",
+      "bytes": 2095982,
+      "ext": ".json",
+      "rows": 64,
+      "columns": [
+        "order",
+        "url",
+        "startUrlOrQuery",
+        "name",
+        "type",
+        "description",
+        "stars",
+        "price",
+        "currency",
+        "rating",
+        "ratingLabel",
+        "reviews",
+        "breakfast",
+        "checkIn",
+        "checkOut",
+        "checkInDate",
+        "checkOutDate",
+        "location",
+        "address",
+        "image",
+        "rooms",
+        "highlights",
+        "finePrint",
+        "policies",
+        "images"
+      ]
+    },
+    {
+      "path": "data/raw/maps/catalogo_esquel.json",
+      "status": "gitignored",
+      "bytes": 381656,
+      "ext": ".json",
+      "rows": 90,
+      "columns": [
+        "title",
+        "subTitle",
+        "description",
+        "ownerDescription",
+        "price",
+        "categoryName",
+        "address",
+        "neighborhood",
+        "street",
+        "city",
+        "postalCode",
+        "state",
+        "countryCode",
+        "phone",
+        "phoneUnformatted",
+        "claimThisBusiness",
+        "location",
+        "locatedIn",
+        "floor",
+        "plusCode",
+        "menu",
+        "servicesLink",
+        "totalScore",
+        "permanentlyClosed",
+        "temporarilyClosed"
+      ]
+    },
+    {
+      "path": "data/raw/maps/catalogo_pn_los_alerces.json",
+      "status": "gitignored",
+      "bytes": 160856,
+      "ext": ".json",
+      "rows": 62,
+      "columns": [
+        "title",
+        "subTitle",
+        "description",
+        "ownerDescription",
+        "price",
+        "categoryName",
+        "address",
+        "neighborhood",
+        "street",
+        "city",
+        "postalCode",
+        "state",
+        "countryCode",
+        "phone",
+        "phoneUnformatted",
+        "claimThisBusiness",
+        "location",
+        "locatedIn",
+        "floor",
+        "plusCode",
+        "menu",
+        "servicesLink",
+        "totalScore",
+        "permanentlyClosed",
+        "temporarilyClosed"
+      ]
+    },
+    {
+      "path": "data/raw/maps/catalogo_trevelin.json",
+      "status": "gitignored",
+      "bytes": 218099,
+      "ext": ".json",
+      "rows": 80,
+      "columns": [
+        "title",
+        "subTitle",
+        "description",
+        "ownerDescription",
+        "price",
+        "categoryName",
+        "address",
+        "neighborhood",
+        "street",
+        "city",
+        "postalCode",
+        "state",
+        "countryCode",
+        "phone",
+        "phoneUnformatted",
+        "claimThisBusiness",
+        "location",
+        "locatedIn",
+        "floor",
+        "plusCode",
+        "menu",
+        "servicesLink",
+        "totalScore",
+        "permanentlyClosed",
+        "temporarilyClosed"
+      ]
+    },
+    {
+      "path": "data/raw/maps/catalogo_villa_la_angostura.json",
+      "status": "gitignored",
+      "bytes": 466011,
+      "ext": ".json",
+      "rows": 90,
+      "columns": [
+        "title",
+        "subTitle",
+        "description",
+        "ownerDescription",
+        "price",
+        "categoryName",
+        "address",
+        "neighborhood",
+        "street",
+        "city",
+        "postalCode",
+        "state",
+        "countryCode",
+        "website",
+        "phone",
+        "phoneUnformatted",
+        "claimThisBusiness",
+        "location",
+        "locatedIn",
+        "floor",
+        "plusCode",
+        "menu",
+        "servicesLink",
+        "totalScore",
+        "permanentlyClosed"
+      ]
+    },
+    {
+      "path": "data/raw/puestos_depto_priv_por_clae2.csv",
+      "status": "gitignored",
+      "bytes": 95408283,
+      "ext": ".csv",
+      "rows": 3592707,
+      "cols": 5,
+      "columns": [
+        "fecha",
+        "codigo_departamento_indec",
+        "id_provincia_indec",
+        "clae2",
+        "puestos"
+      ],
+      "null_pct_global": 0.11,
+      "null_pct_by_col": {
+        "codigo_departamento_indec": 0.28,
+        "id_provincia_indec": 0.28
+      },
+      "time_fecha": [
+        "2014-01-01",
+        "2023-11-01"
+      ]
+    },
+    {
+      "path": "data/raw/reviews.json",
+      "status": "gitignored",
+      "bytes": 2185332,
+      "ext": ".json",
+      "rows": 1101,
+      "columns": [
+        "likedText",
+        "dislikedText",
+        "reviewTitle",
+        "travelerType",
+        "userLocation",
+        "userName",
+        "userAvatar",
+        "rating",
+        "propertyResponse",
+        "checkInDate",
+        "checkOutDate",
+        "reviewDate",
+        "images",
+        "id",
+        "roomInfo",
+        "numberOfNights",
+        "reviewLanguage",
+        "stayRoomId",
+        "helpfulVotes",
+        "totalCategoryReviews",
+        "hotelRatingScores",
+        "hotelId",
+        "reviewsScoreFilter",
+        "reviewPage",
+        "startUrl"
+      ]
+    },
+    {
+      "path": "data/raw/reviews_bariloche.json",
+      "status": "gitignored",
+      "bytes": 1623823,
+      "ext": ".json",
+      "rows": 824,
+      "columns": [
+        "likedText",
+        "dislikedText",
+        "reviewTitle",
+        "travelerType",
+        "userLocation",
+        "userName",
+        "userAvatar",
+        "rating",
+        "propertyResponse",
+        "checkInDate",
+        "checkOutDate",
+        "reviewDate",
+        "images",
+        "id",
+        "roomInfo",
+        "numberOfNights",
+        "reviewLanguage",
+        "stayRoomId",
+        "helpfulVotes",
+        "totalCategoryReviews",
+        "hotelRatingScores",
+        "hotelId",
+        "reviewsScoreFilter",
+        "reviewPage",
+        "startUrl"
+      ]
+    },
+    {
+      "path": "data/raw/reviews_extra.json",
+      "status": "gitignored",
+      "bytes": 304973,
+      "ext": ".json",
+      "rows": 169,
+      "columns": [
+        "likedText",
+        "dislikedText",
+        "reviewTitle",
+        "travelerType",
+        "userLocation",
+        "userName",
+        "userAvatar",
+        "rating",
+        "propertyResponse",
+        "checkInDate",
+        "checkOutDate",
+        "reviewDate",
+        "images",
+        "id",
+        "roomInfo",
+        "numberOfNights",
+        "reviewLanguage",
+        "stayRoomId",
+        "helpfulVotes",
+        "totalCategoryReviews",
+        "hotelRatingScores",
+        "hotelId",
+        "reviewsScoreFilter",
+        "reviewPage",
+        "startUrl"
+      ]
+    },
+    {
+      "path": "data/raw/reviews_reintento.json",
+      "status": "gitignored",
+      "bytes": 267420,
+      "ext": ".json",
+      "rows": 137,
+      "columns": [
+        "likedText",
+        "dislikedText",
+        "reviewTitle",
+        "travelerType",
+        "userLocation",
+        "userName",
+        "userAvatar",
+        "rating",
+        "propertyResponse",
+        "checkInDate",
+        "checkOutDate",
+        "reviewDate",
+        "images",
+        "id",
+        "roomInfo",
+        "numberOfNights",
+        "reviewLanguage",
+        "stayRoomId",
+        "helpfulVotes",
+        "totalCategoryReviews",
+        "hotelRatingScores",
+        "hotelId",
+        "reviewsScoreFilter",
+        "reviewPage",
+        "startUrl"
+      ]
+    },
+    {
+      "path": "data/raw/serie-tiempo-parques-nacionales-mensual.csv",
+      "status": "gitignored",
+      "bytes": 26736,
+      "ext": ".csv",
+      "rows": 220,
+      "cols": 22,
+      "columns": [
+        "indice_tiempo",
+        "no_residentes",
+        "residentes",
+        "total",
+        "buenos_aires_no_residentes",
+        "buenos_aires_residentes",
+        "buenos_aires_total",
+        "cordoba_no_residentes",
+        "cordoba_residentes",
+        "cordoba_total",
+        "cuyo_no_residentes",
+        "cuyo_residentes",
+        "cuyo_total",
+        "litoral_no_residentes",
+        "litoral_residentes",
+        "litoral_total",
+        "norte_no_residentes",
+        "norte_residentes",
+        "norte_total",
+        "patagonia_no_residentes",
+        "patagonia_residentes",
+        "patagonia_total"
+      ],
+      "null_pct_global": 0.0,
+      "null_pct_by_col": {},
+      "time_indice_tiempo": [
+        "2008-1-01",
+        "2026-4-01"
+      ]
+    },
+    {
+      "path": "data/raw/visitas-residentes-y-no-residentes.csv",
+      "status": "gitignored",
+      "bytes": 23603,
+      "ext": ".csv",
+      "rows": 660,
+      "cols": 4,
+      "columns": [
+        "indice_tiempo",
+        "origen_visitantes",
+        "visitas",
+        "observaciones"
+      ],
+      "null_pct_global": 23.6,
+      "null_pct_by_col": {
+        "observaciones": 94.39
+      },
+      "time_indice_tiempo": [
+        "2008-1-01",
+        "2026-4-01"
+      ]
+    }
+  ],
+  "maps_reviews_summary": {
+    "resenas_piloto": {
+      "files": 14,
+      "total_bytes": 6801689,
+      "total_reviews": 3136,
+      "google_reviews": 3136,
+      "date_min": "2024-01-01",
+      "date_max": "2026-11-06"
+    },
+    "resenas_full": {
+      "files": 100,
+      "total_bytes": 11254197,
+      "total_reviews": 5079,
+      "google_reviews": 5079,
+      "date_min": "2024-08-19",
+      "date_max": "2026-11-07"
+    }
+  },
+  "other_local_files": [
+    {
+      "path": "data/estadisiticas sobre bariloche/Informe-Octubre-26.pdf",
+      "status": "untracked_local",
+      "bytes": 618364
+    },
+    {
+      "path": "data/estadisiticas sobre bariloche/informe-Septiembre-2026-2.pdf",
+      "status": "untracked_local",
+      "bytes": 627484
+    },
+    {
+      "path": "data/estadisiticas sobre bariloche/Nuevo acceso directo a Internet (2).url",
+      "status": "untracked_local",
+      "bytes": 133
+    },
+    {
+      "path": "data/estadisiticas sobre bariloche/Nuevo acceso directo a Internet.url",
+      "status": "untracked_local",
+      "bytes": 178
+    },
+    {
+      "path": "data/estadisticas sobre el hoyo/INFORME ESTADISTICO El Hoyo_2026.pdf",
+      "status": "untracked_local",
+      "bytes": 764657
+    },
+    {
+      "path": "data/estadisticas sobre el hoyo/INFORME ESTADISTICOS 2025.pdf",
+      "status": "untracked_local",
+      "bytes": 1455745
+    },
+    {
+      "path": "data/estadisticas sobre el hoyo/Ocupación 2025.odt",
+      "status": "other",
+      "bytes": 124913
+    }
+  ],
+  "apify_audit": {
+    "total_runs": 51,
+    "total_usd_recorded": 14.7313,
+    "total_usage_total_usd": 12.8421,
+    "by_account_actor": [
+      {
+        "cuenta": "APIFY_TOKEN",
+        "actor": "voyager/booking-reviews-scraper",
+        "runs": 1,
+        "items": 1101,
+        "usd": 2.2021,
+        "usage_total_usd": 2.0181
+      },
+      {
+        "cuenta": "APIFY_TOKEN",
+        "actor": "voyager/booking-scraper",
+        "runs": 6,
+        "items": 540,
+        "usd": 2.7006,
+        "usage_total_usd": 2.5356
+      },
+      {
+        "cuenta": "APIFY_TOKEN2",
+        "actor": "voyager/booking-reviews-scraper",
+        "runs": 3,
+        "items": 1130,
+        "usd": 2.2603,
+        "usage_total_usd": 2.1303
+      },
+      {
+        "cuenta": "APIFY_TOKEN2",
+        "actor": "voyager/booking-scraper",
+        "runs": 20,
+        "items": 539,
+        "usd": 2.697,
+        "usage_total_usd": 2.257
+      },
+      {
+        "cuenta": "APIFY_TOKEN3",
+        "actor": "compass/crawler-google-places",
+        "runs": 4,
+        "items": 322,
+        "usd": 1.2888,
+        "usage_total_usd": 1.2848
+      },
+      {
+        "cuenta": "APIFY_TOKEN3",
+        "actor": "compass/google-maps-reviews-scraper",
+        "runs": 17,
+        "items": 5968,
+        "usd": 3.5825,
+        "usage_total_usd": 2.6162
+      }
+    ]
+  },
+  "orphan_files": {
+    "Fichas-Sectoriales-FINAL.csv": {
+      "rows": 125259,
+      "cols": [
+        "anio",
+        "id_sector_productivo",
+        "nombre_sector_productivo",
+        "nombre_variable",
+        "valor",
+        "unidad_medida",
+        "Viajes_Y_Turismo",
+        "concepto_desc",
+        "Socio",
+        "ADUANA",
+        "USO_ECONOMICO",
+        "Producto",
+        "Provincia",
+        "Macrobloque"
+      ],
+      "anio_min": 2002,
+      "anio_max": 2021,
+      "sectores_sample": [
+        "AGRICULTURA_GANADERIA_CAZA_SILVICULTURA_Y_PESCA",
+        "ACTIVIDADES_INMOBILIARIAS_EMPRESARIALES_Y_DE_ALQUILER",
+        "ADMINISTRACION_PUBLICA_Y_DEFENSA",
+        "ENSENANZA",
+        "ENSEÑANZA_PUBLICA",
+        "ENSEÑANZA_PRIVADA",
+        "SERVICIOS_PERSONALES,_SOCIALES_Y_DE_SALUD",
+        "SALUD_PUBLICA",
+        "SALUD_PRIVADA",
+        "SERVICIOS_PERSONALES_SOCIALES_PRIVADOS"
+      ]
+    },
+    "catalog.xlsx": {
+      "sheets": [
+        "catalog",
+        "dataset",
+        "distribution",
+        "field",
+        "theme"
+      ],
+      "catalog_title": [
+        "Datos Abiertos de Desarrollo Productivo"
+      ],
+      "n_datasets": 84
+    },
+    "visitas-residentes-y-no-residentes.csv": {
+      "rows": 660,
+      "cols": [
+        "indice_tiempo",
+        "origen_visitantes",
+        "visitas",
+        "observaciones"
+      ],
+      "origenes": {
+        "no residentes": 220,
+        "residentes": 220,
+        "total": 220
+      },
+      "date_min": "2008-1-01",
+      "date_max": "2026-4-01"
+    }
+  }
+}

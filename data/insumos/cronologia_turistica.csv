@@ -1,0 +1,13 @@
+fecha,destino,tipo,alcance,estado,fuente
+2024-01-22,Puerto Patriada,cierre,Acceso a Puerto Patriada,informado,https://www.elchubut.com.ar/comarca-andina/2024-1-22-21-20-0-cerraron-el-acceso-a-puerto-patriada-de-forma-preventiva
+2024-01-25,Los Alerces,incendio,Arroyo Centinela,fecha_inicio,https://www.argentina.gob.ar/node/415781
+2024-05-01,Los Alerces,cobertura_conteo,Mayo 2024: Centro e Intendencia reportaron; Norte y Sur sin registros,referencia_mensual,https://www.yvera.gob.ar/sinta/informe/documentos/descarga/668fd9f95945b631468563.pdf
+2025-01-15,Epuyén,incendio,Guardia de Epuyén,fecha_inicio,https://www.argentina.gob.ar/sites/default/files/2024/09/reporte_diario_08-03-2025.pdf
+2025-02-25,Los Alerces,incendio,Operativo en Los Alerces y Boquete Nahuelpán,fecha_publicacion,https://www.argentina.gob.ar/node/457878
+2025-12-09,Los Alerces,incendio,Puerto Café en Lago Menéndez,fecha_deteccion,https://www.argentina.gob.ar/noticias/declaran-extinguido-el-incendio-en-el-parque-nacional-los-alerces
+2026-01-07,Los Alerces,evacuacion,Lago Menéndez y operativo en Portada Norte,fecha_publicacion,https://www.argentina.gob.ar/node/489288
+2026-01-07,Puerto Patriada,cierre,Ruta A33 y evacuación del paraje,fecha_publicacion,https://www.argentina.gob.ar/node/489288
+2026-01-16,Puerto Patriada,reapertura,Inicio de reapertura turística,anunciada_por_intendente,https://www.adnsur.com.ar/turismo/tras-los-incendios--vuelven-a-reactivar-el-turismo-en-puerto-patriada---cuando-abren-los-campings-_a696a8d9f48685d2597377bd7
+2026-02-14,Los Alerces,reapertura,Ruta 71 y etapa de reapertura de servicios zona Norte,fecha_anunciada,https://www.argentina.gob.ar/node/492439
+2026-02-24,Los Alerces,incendio,Nuevos focos y restricciones de usos en sectores del embalse y Río Grande,fecha_publicacion,https://www.argentina.gob.ar/noticias/se-combaten-nuevos-focos-de-origen-intencional-en-el-parque-nacional-los-alerces
+2026-04-13,Los Alerces,extincion,Incendio Puerto Café,fecha_publicacion,https://www.argentina.gob.ar/noticias/declaran-extinguido-el-incendio-en-el-parque-nacional-los-alerces
