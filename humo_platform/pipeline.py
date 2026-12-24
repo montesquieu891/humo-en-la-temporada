@@ -117,6 +117,7 @@ class HumoPipeline:
             all_det = [_orm_to_domain_detection(d) for d in all_orm]
             existing_links = self.repo.load_all_links()
             existing_merges = self.repo.load_all_merges()
+            external_evidence_by_event = self.repo.load_external_evidence_by_event()
             existing_events = {
                 e.event_id: {
                     "event_uuid": e.event_uuid,
@@ -134,6 +135,7 @@ class HumoPipeline:
                 all_detections_ordered=all_det,
                 existing_links=existing_links,
                 existing_events_meta=existing_events,
+                external_evidence_by_event=external_evidence_by_event,
                 existing_merges=existing_merges,
                 base_assoc_km=self.settings.base_assoc_km,
                 max_gap_hours=self.settings.max_gap_hours,

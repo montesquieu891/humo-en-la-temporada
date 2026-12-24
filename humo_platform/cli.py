@@ -8,6 +8,7 @@ from pathlib import Path
 from humo_platform.config import get_settings
 from humo_platform.engine.comparison import compare_with_legacy
 from humo_platform.pipeline import HumoPipeline
+from humo_platform.validation.loader import load_external_evidence_file
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -35,6 +36,9 @@ def main(argv: list[str] | None = None) -> int:
 
     p_exp = sub.add_parser("explain-event", help="Print auditable evidence card for a specific event_id")
     p_exp.add_argument("--event-id", required=True)
+
+    p_att = sub.add_parser("attach-external-evidence", help="Attach validated external evidence JSON to persisted events")
+    p_att.add_argument("--file", required=True, help="Path to external evidence JSON file")
 
     sub.add_parser("status", help="Show persistent registry status summary")
 
@@ -77,6 +81,15 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps({"error": f"Event not found: {args.event_id}"}))
             return 1
         print(json.dumps(card, indent=2, ensure_ascii=False))
+        return 0
+
+    if args.command == "attach-external-evidence":
+        summary = load_external_evidence_file(
+            pipe.repo,
+            Path(args.file),
+            overpass_gap_minutes=settings.overpass_gap_minutes,
+        )
+        print(json.dumps(summary, indent=2, ensure_ascii=False))
         return 0
 
     if args.command == "status":

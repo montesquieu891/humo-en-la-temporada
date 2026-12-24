@@ -75,3 +75,7 @@
 ## ADR-018: Vectorización NumPy/GEOS del Motor Espacio-Temporal (`VER-007`)
 - **Decisión (Phase 1.1.1):** Reemplazar la iteración Python punto a punto por buffer NumPy podado por `max_gap_hours`, prefiltro latitudinal y `shapely.points`/`shapely.buffer` vectorizados (`quad_segs=16`), preservando equivalencia exacta respecto a `v1.1.0`.
 - **Motivo:** Phase 1.2 (`VER-007`) detectó regresión `4,44×` (`61–67 s` en `v1.1.0` vs `15,16 s` en `v1.0.0`), reducida a `5,54 s` en `v1.1.1`.
+
+## ADR-019: Registro Persistente de Evidencia Externa y Validación Sentinel-2 $\Delta\text{NBR}$ (Phase 1.3)
+- **Decisión (Phase 1.3):** Crear tabla `external_evidence` (`003_external_evidence.sql`), módulo `humo_platform/validation/` (Sentinel-2 L2A Earth Search STAC, MCD64A1, loader JSON y métricas Wilson 95%) y subcomando CLI `attach-external-evidence`, re-evaluando `fire_events` transaccionalmente sin perder la evidencia en corridas incrementales posteriores.
+- **Motivo:** Validación científica sobre 38 eventos (`92,11%` verificables; `H1=100%`, `H2=100%`; detección del Vertedero Municipal de Bariloche como fuente de `5` anomalías `landfill_urban`).

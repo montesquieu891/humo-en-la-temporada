@@ -5,7 +5,7 @@ from datetime import datetime
 from typing import Optional
 
 from geoalchemy2 import Geometry
-from sqlalchemy import Float, ForeignKey, Integer, String, Text
+from sqlalchemy import Boolean, Float, ForeignKey, Integer, String, Text
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 from humo_platform.time_utils import UTCDateTime
@@ -156,3 +156,25 @@ class EventSnapshotORM(Base):
     detection_count: Mapped[int] = mapped_column(Integer, nullable=False)
     frp_total_mw: Mapped[float] = mapped_column(Float, nullable=False)
     thermal_envelope_km2: Mapped[float] = mapped_column(Float, nullable=False)
+
+
+class ExternalEvidenceORM(Base):
+    __tablename__ = "external_evidence"
+
+    evidence_id: Mapped[str] = mapped_column(String, primary_key=True)
+    event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False, index=True)
+    source_agency: Mapped[str] = mapped_column(String, nullable=False)
+    record_id: Mapped[str] = mapped_column(String, nullable=False)
+    evidence_type: Mapped[str] = mapped_column(String, nullable=False)
+    verified_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
+    status: Mapped[str] = mapped_column(String, nullable=False)
+    phenomenon_label: Mapped[str] = mapped_column(String, nullable=False, default="inconclusive")
+    s2_scar_observed: Mapped[Optional[bool]] = mapped_column(Boolean, nullable=True)
+    s2_pre_item_id: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    s2_post_item_id: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    s2_dnbr_p90: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    s2_burned_area_ha: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    reported_burned_ha: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    source_url: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    notes: Mapped[str] = mapped_column(Text, nullable=False, default="")
+    created_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)

@@ -1,0 +1,192 @@
+{
+  "EVT-20240126-4280S-7162W-cef0c04d": {
+    "source_agency": "APN / SNMF / SPMF Chubut",
+    "record_id": "APN-PNLA-2024-ARROYO-CENTINELA",
+    "evidence_type": "official_agency_report",
+    "status": "confirmed",
+    "phenomenon_label": "wildfire",
+    "reported_burned_ha": 5971.0,
+    "source_url": "https://www.argentina.gob.ar/",
+    "notes": "Incendio Arroyo Centinela - PN Los Alerces (inicio 2024-01-25, ~5.971 ha)."
+  },
+  "EVT-20241226-4145S-7177W-bfc18728": {
+    "source_agency": "APN - PN Nahuel Huapi",
+    "record_id": "APN-PNNH-2024-LOS-MANZANOS",
+    "evidence_type": "official_agency_report",
+    "status": "confirmed",
+    "phenomenon_label": "wildfire",
+    "reported_burned_ha": 10000.0,
+    "source_url": "https://earthobservatory.nasa.gov/",
+    "notes": "Incendio Lago Los Manzanos - PN Nahuel Huapi (inicio 2024-12-25, >10.000 ha)."
+  },
+  "EVT-20250130-3952S-7133W-ab947cc0": {
+    "source_agency": "APN / SNMF - PN Lanin",
+    "record_id": "APN-PNL-2025-VALLE-MAGDALENA",
+    "evidence_type": "official_agency_report",
+    "status": "confirmed",
+    "phenomenon_label": "wildfire",
+    "reported_burned_ha": 19380.0,
+    "source_url": "https://www.argentina.gob.ar/",
+    "notes": "Incendio Valle Magdalena - PN Lanin / Neuquen (19.380-24.100 ha)."
+  },
+  "EVT-20250115-4223S-7142W-64420528": {
+    "source_agency": "SPMF Chubut / SNMF",
+    "record_id": "SPMF-2025-EPUYEN",
+    "evidence_type": "official_agency_report",
+    "status": "confirmed",
+    "phenomenon_label": "wildfire",
+    "reported_burned_ha": 3530.0,
+    "source_url": "https://www.chubut.gob.ar/",
+    "notes": "Incendio Epuyen temporada verano 2025 (>3.530 ha)."
+  },
+  "EVT-20250131-4187S-7156W-bdd48865": {
+    "source_agency": "SPLIF Rio Negro / SNMF",
+    "record_id": "SPLIF-2025-CONFLUENCIA-EL-BOLSON",
+    "evidence_type": "official_agency_report",
+    "status": "confirmed",
+    "phenomenon_label": "wildfire",
+    "reported_burned_ha": 3825.0,
+    "source_url": "https://rionegro.gov.ar/",
+    "notes": "Incendio Confluencia / El Bolson - ANPRALE (inicio 2025-01-30, >3.825 ha)."
+  },
+  "EVT-20250216-4306S-7130W-36dd5f06": {
+    "source_agency": "SPMF Chubut",
+    "record_id": "SPMF-2025-PIEDRA-HOLDICH-NAHUELPAN",
+    "evidence_type": "official_agency_report",
+    "status": "confirmed",
+    "phenomenon_label": "wildfire",
+    "reported_burned_ha": 2000.0,
+    "source_url": "https://www.chubut.gob.ar/",
+    "notes": "Incendio Camino de los Rifleros / Piedra Holdich - Nahuelpan (inicio 2025-02-16, ~2.000 ha)."
+  },
+  "EVT-20250220-4292S-7162W-0cf79300": {
+    "source_agency": "APN - PN Los Alerces",
+    "record_id": "APN-PNLA-2025-BUSTAMANTE",
+    "evidence_type": "official_agency_report",
+    "status": "confirmed",
+    "phenomenon_label": "wildfire",
+    "reported_burned_ha": 320.0,
+    "source_url": "https://www.argentina.gob.ar/",
+    "notes": "Incendio Ex Poblacion Bustamante - PN Los Alerces (inicio 2025-02-19, >320 ha)."
+  },
+  "EVT-20260105-4214S-7153W-823eb9a2": {
+    "source_agency": "SPMF Chubut / SNMF",
+    "record_id": "SPMF-2026-PUERTO-PATRIADA-EPUYEN",
+    "evidence_type": "official_agency_report",
+    "status": "confirmed",
+    "phenomenon_label": "wildfire",
+    "reported_burned_ha": 30600.0,
+    "source_url": "https://www.chubut.gob.ar/",
+    "notes": "Incendio Puerto Patriada - Epuyen (inicio 2026-01-05, ~30.600 ha)."
+  },
+  "EVT-20260104-4270S-7190W-eda238b8": {
+    "source_agency": "APN / SPMF Chubut / SNMF",
+    "record_id": "APN-PNLA-2026-PUERTO-CAFE-CHOLILA",
+    "evidence_type": "official_agency_report",
+    "status": "confirmed",
+    "phenomenon_label": "wildfire",
+    "reported_burned_ha": null,
+    "source_url": "https://www.chubut.gob.ar/",
+    "notes": "Incendio PN Los Alerces (Puerto Cafe) - Cholila (ene-feb 2026)."
+  },
+  "EVT-20241209-4117S-7136W-ee7543ca": {
+    "source_agency": "Municipalidad de Bariloche / SPLIF",
+    "record_id": "BARILOCHE-VERTEDERO-RN40-20241209",
+    "evidence_type": "municipal_facility_registry",
+    "status": "refuted",
+    "phenomenon_label": "landfill_urban",
+    "reported_burned_ha": null,
+    "source_url": "https://www.bariloche.gov.ar/",
+    "notes": "Coincide con el Vertedero Municipal de Bariloche sobre RN 40 Sur (-41.1747, -71.3547; incendios recurrentes de residuos, no incendio forestal)."
+  },
+  "EVT-20260107-4117S-7135W-abdb8535": {
+    "source_agency": "Municipalidad de Bariloche / SPLIF",
+    "record_id": "BARILOCHE-VERTEDERO-RN40-20260107",
+    "evidence_type": "municipal_facility_registry",
+    "status": "refuted",
+    "phenomenon_label": "landfill_urban",
+    "reported_burned_ha": null,
+    "source_url": "https://www.bariloche.gov.ar/",
+    "notes": "Coincide con el Vertedero Municipal de Bariloche sobre RN 40 Sur (-41.1747, -71.3547; incendios recurrentes de residuos, no incendio forestal)."
+  },
+  "EVT-20231103-3942S-7194W-e01d719f": {
+    "source_agency": "SERNAGEOMIN / OVDAS Chile",
+    "record_id": "OVDAS-VILLARRICA-20231103",
+    "evidence_type": "volcanic_observatory_bulletin",
+    "status": "refuted",
+    "phenomenon_label": "volcanic",
+    "reported_burned_ha": null,
+    "source_url": "https://www.senapred.cl/",
+    "notes": "Actividad craterica persistente Volcan Villarrica (Alerta Naranja/Amarilla OVDAS 2023-2024); no corresponde a incendio forestal."
+  },
+  "EVT-20231121-3942S-7194W-2fd892d7": {
+    "source_agency": "SERNAGEOMIN / OVDAS Chile",
+    "record_id": "OVDAS-VILLARRICA-20231121",
+    "evidence_type": "volcanic_observatory_bulletin",
+    "status": "refuted",
+    "phenomenon_label": "volcanic",
+    "reported_burned_ha": null,
+    "source_url": "https://www.senapred.cl/",
+    "notes": "Actividad craterica persistente Volcan Villarrica (Alerta Naranja/Amarilla OVDAS 2023-2024); no corresponde a incendio forestal."
+  },
+  "EVT-20240501-3942S-7194W-ec7f1a5f": {
+    "source_agency": "SERNAGEOMIN / OVDAS Chile",
+    "record_id": "OVDAS-VILLARRICA-20240501",
+    "evidence_type": "volcanic_observatory_bulletin",
+    "status": "refuted",
+    "phenomenon_label": "volcanic",
+    "reported_burned_ha": null,
+    "source_url": "https://www.senapred.cl/",
+    "notes": "Actividad craterica persistente Volcan Villarrica (Alerta Naranja/Amarilla OVDAS 2023-2024); no corresponde a incendio forestal."
+  },
+  "EVT-20240510-3942S-7194W-0a51b2b1": {
+    "source_agency": "SERNAGEOMIN / OVDAS Chile",
+    "record_id": "OVDAS-VILLARRICA-20240510",
+    "evidence_type": "volcanic_observatory_bulletin",
+    "status": "refuted",
+    "phenomenon_label": "volcanic",
+    "reported_burned_ha": null,
+    "source_url": "https://www.senapred.cl/",
+    "notes": "Actividad craterica persistente Volcan Villarrica (Alerta Naranja/Amarilla OVDAS 2023-2024); no corresponde a incendio forestal."
+  },
+  "EVT-20240723-3942S-7194W-8ec5f229": {
+    "source_agency": "SERNAGEOMIN / OVDAS Chile",
+    "record_id": "OVDAS-VILLARRICA-20240723",
+    "evidence_type": "volcanic_observatory_bulletin",
+    "status": "refuted",
+    "phenomenon_label": "volcanic",
+    "reported_burned_ha": null,
+    "source_url": "https://www.senapred.cl/",
+    "notes": "Actividad craterica persistente Volcan Villarrica (Alerta Naranja/Amarilla OVDAS 2023-2024); no corresponde a incendio forestal."
+  },
+  "EVT-20241231-4117S-7135W-242f3664": {
+    "source_agency": "Municipalidad de Bariloche / SPLIF",
+    "record_id": "BARILOCHE-VERTEDERO-RN40-20241231",
+    "evidence_type": "municipal_facility_registry",
+    "status": "refuted",
+    "phenomenon_label": "landfill_urban",
+    "reported_burned_ha": null,
+    "source_url": "https://www.bariloche.gov.ar/",
+    "notes": "Coincide con el Vertedero Municipal de Bariloche sobre RN 40 Sur (-41.1747, -71.3547; incendios recurrentes de residuos, no incendio forestal)."
+  },
+  "EVT-20260226-4117S-7135W-689269a9": {
+    "source_agency": "Municipalidad de Bariloche / SPLIF",
+    "record_id": "BARILOCHE-VERTEDERO-RN40-20260226",
+    "evidence_type": "municipal_facility_registry",
+    "status": "refuted",
+    "phenomenon_label": "landfill_urban",
+    "reported_burned_ha": null,
+    "source_url": "https://www.bariloche.gov.ar/",
+    "notes": "Coincide con el Vertedero Municipal de Bariloche sobre RN 40 Sur (-41.1747, -71.3547; incendios recurrentes de residuos, no incendio forestal)."
+  },
+  "EVT-20240103-4117S-7135W-dcd989a5": {
+    "source_agency": "Municipalidad de Bariloche / SPLIF",
+    "record_id": "BARILOCHE-VERTEDERO-RN40-20240103",
+    "evidence_type": "municipal_facility_registry",
+    "status": "refuted",
+    "phenomenon_label": "landfill_urban",
+    "reported_burned_ha": null,
+    "source_url": "https://www.bariloche.gov.ar/",
+    "notes": "Coincide con el Vertedero Municipal de Bariloche sobre RN 40 Sur (-41.1747, -71.3547; incendios recurrentes de residuos, no incendio forestal)."
+  }
+}

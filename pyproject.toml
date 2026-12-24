@@ -28,6 +28,9 @@ dependencies = [
 dev = [
     "pytest>=8.0",
 ]
+validation = [
+    "rasterio>=1.3",
+]
 
 [project.scripts]
 humo-engine = "humo_platform.cli:main"

@@ -12,6 +12,7 @@ services:
       - humo_pgdata:/var/lib/postgresql/data
       - ./migrations/001_init_postgis.sql:/docker-entrypoint-initdb.d/001_init_postgis.sql:ro
       - ./migrations/002_v1_1_0_hardening.sql:/docker-entrypoint-initdb.d/002_v1_1_0_hardening.sql:ro
+      - ./migrations/003_external_evidence.sql:/docker-entrypoint-initdb.d/003_external_evidence.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${HUMO_DB_USER:-humo} -d ${HUMO_DB_NAME:-humo}"]
       interval: 5s

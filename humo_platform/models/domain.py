@@ -39,6 +39,15 @@ ExternalConfirmationStatus = Literal[
     "externally_confirmed",
     "externally_refuted",
 ]
+PhenomenonLabel = Literal[
+    "wildfire",
+    "volcanic",
+    "landfill_urban",
+    "agricultural_or_controlled_burn",
+    "false_positive",
+    "unverifiable_cloud_occluded",
+    "inconclusive",
+]
 RunMode = Literal["incremental", "historical_backfill", "multisensor_pilot"]
 RunStatus = Literal["running", "completed", "failed"]
 
@@ -52,7 +61,22 @@ class ExternalEvidenceRecord(BaseModel):
     evidence_type: str
     verified_at_utc: datetime
     status: Literal["confirmed", "refuted", "inconclusive"]
+    phenomenon_label: PhenomenonLabel = "inconclusive"
+    s2_scar_observed: Optional[bool] = None
+    s2_pre_item_id: Optional[str] = None
+    s2_post_item_id: Optional[str] = None
+    s2_dnbr_p90: Optional[float] = None
+    s2_burned_area_ha: Optional[float] = None
+    reported_burned_ha: Optional[float] = None
+    source_url: Optional[str] = None
     notes: str = ""
+
+    @field_validator("source_agency", "record_id")
+    @classmethod
+    def _validate_non_empty(cls, v: str) -> str:
+        if not v or not v.strip():
+            raise ValueError("source_agency and record_id must be non-empty.")
+        return v.strip()
 
     @field_validator("verified_at_utc")
     @classmethod

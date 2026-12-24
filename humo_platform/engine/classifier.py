@@ -177,8 +177,12 @@ def classify_event_evidence(
         tier: EvidenceTier = "externally_confirmed_wildfire"
         rule_id = "R1_EXTERNAL_CONFIRMATION"
     elif ext_status == "externally_refuted":
-        tier = "other_thermal_anomaly"
-        rule_id = "R2_EXTERNALLY_REFUTED"
+        if any(getattr(e, "phenomenon_label", None) == "volcanic" for e in refuted_ext):
+            tier = "volcanic_or_persistent_source"
+            rule_id = "R2B_EXTERNALLY_CONFIRMED_VOLCANIC_SOURCE"
+        else:
+            tier = "other_thermal_anomaly"
+            rule_id = "R2_EXTERNALLY_REFUTED"
     elif is_mixed_volcanic_ambiguous:
         tier = "unclassified"
         rule_id = "R3B_MIXED_VOLCANIC_AND_NON_VOLCANIC_AMBIGUOUS"

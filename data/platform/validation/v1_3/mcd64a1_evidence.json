@@ -1,0 +1,267 @@
+[
+  {
+    "event_id": "EVT-20260104-4270S-7190W-eda238b8",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20260105-4214S-7153W-823eb9a2",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20250130-3952S-7133W-ab947cc0",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20241226-4145S-7177W-bfc18728",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20240126-4280S-7162W-cef0c04d",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20251203-4229S-7195W-3c703888",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20250115-4223S-7142W-64420528",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20250216-4306S-7130W-36dd5f06",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20250220-4292S-7162W-0cf79300",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20250131-4187S-7156W-bdd48865",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20240130-4200S-7108W-6054757d",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20250224-4306S-7108W-554ef591",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20240205-4115S-7168W-f1101203",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20260205-4247S-7174W-8d87360a",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20260220-4317S-7166W-e9bdebdb",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20260110-4233S-7181W-0db19b30",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20250126-4292S-7095W-f9936910",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20241209-4117S-7136W-ee7543ca",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20260107-4117S-7135W-abdb8535",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20231103-3942S-7194W-e01d719f",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20231121-3942S-7194W-2fd892d7",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20240501-3942S-7194W-ec7f1a5f",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20240510-3942S-7194W-0a51b2b1",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20240723-3942S-7194W-8ec5f229",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20251228-4003S-7095W-0bb944cf",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20251118-4218S-7142W-b73fb200",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20241231-4117S-7135W-242f3664",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20260104-4251S-7147W-7d8454ec",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20241030-4302S-7208W-bf6fcdfc",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20251001-4110S-7113W-565b995f",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20250904-4311S-7147W-82324f9f",
+    "status": "no_items",
+    "mcd64a1_burned_ha": 0.0,
+    "burned_pixels": 0
+  },
+  {
+    "event_id": "EVT-20240211-4186S-7141W-7cead8ac",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20260226-4117S-7135W-689269a9",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20241009-4332S-7121W-ae3b51f7",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20240409-4340S-7081W-a2269751",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20240103-4117S-7135W-dcd989a5",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20240225-4183S-7122W-51052303",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  },
+  {
+    "event_id": "EVT-20250208-4229S-7142W-67b83d2d",
+    "status": "not_detected",
+    "items_checked": [],
+    "burned_pixels": 0,
+    "mcd64a1_burned_ha": 0.0
+  }
+]

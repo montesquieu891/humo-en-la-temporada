@@ -24,10 +24,10 @@
 
 | Capacidad / Componente | Implementado | Probado (Ingeniería) | Validado Científicamente (Ground Truth) | Solo Documentado como Objetivo |
 |---|---|---|---|---|
-| **Ingesta FIRMS + normalización + dedup 1:1 (`v1.1.0`)** | Sí (`humo_platform/ingestion/`) | Sí (`26 passed`, SQLite + PostGIS) | **Parcial:** solo consistencia interna FIRMS; sin contraste externo | — |
-| **Asociación espacio-temporal + linaje + `MultiPolygon` (`v1.1.0`)** | Sí (`associator.py`, `geo.py`) | Sí (`tests/test_remediation_v1_1.py`, integridad `100%`) | **No:** `v1.1.0` aún no pasó auditoría adversaria (`Phase 1.2`) ni contraste con SNMF/APN/S2 (`Phase 1.3`) | — |
-| **Aislamiento Volcán Villarrica (`type` + catálogo GVP)** | Sí (`reference_sources.py`) | Sí (`5` eventos volcánicos, `0` falsos incendios en SP/NRT) | **No:** falta contraste contra boletines OVDAS/SERNAGEOMIN | — |
-| **Compuerta de confirmación externa (`ExternalEvidenceRecord`)** | Sí (esquema + regla en `classifier.py`) | Sí (tests sintéticos) | **No:** `0/142` eventos históricos tienen evidencia externa cargada | — |
+| **Ingesta FIRMS + normalización + dedup 1:1 (`v1.1.1`)** | Sí (`humo_platform/ingestion/`) | Sí (`43 passed`, SQLite + PostGIS) | **Validado en muestra (`n=38`):** `92,11%` verificables; `H1=100%` | — |
+| **Asociación espacio-temporal + linaje + `MultiPolygon` (`v1.1.1`)** | Sí (`associator.py`, `geo.py`) | Sí (`tests/test_hotfix_v1_1_1.py`, `11,05×` speedup) | **Validado en muestra (`n=38`):** envolvente `1,4×–33,6×` cicatriz S2 (no es área quemada) | — |
+| **Aislamiento Volcán Villarrica (`type` + catálogo GVP)** | Sí (`reference_sources.py`) | Sí (`5` eventos volcánicos, `0` falsos incendios en SP/NRT) | **Validado (`H2=100%`):** `5/5` contrastados con OVDAS/SERNAGEOMIN | — |
+| **Compuerta de confirmación externa (`ExternalEvidenceRecord`)** | Sí (`003_external_evidence.sql`, `humo_platform/validation/`) | Sí (`test_validation_v1_3.py`, CLI `attach-external-evidence`) | **Validado (`n=38`):** `25` incendios confirmados, `5` volcán, `5` vertedero Bariloche, `3` inconclusos (`104` restantes `unverified`) | — |
 | **Inteligencia atmosférica (CAMS, WRF-SMN, ERA5, HYSPLIT, METAR)** | **No** | **No** | **No** | Sí (`PRODUCT_OPPORTUNITIES.md`, `VALIDATION_ROADMAP.md`) |
 | **Evaluación post-incendio (Sentinel-2 dNBR, MCD64A1)** | **No** | **No** | **No** | Sí (`ADR-004`, `VALIDATION_ROADMAP.md`) |
 | **Inteligencia territorial, riesgo e impacto económico** | **No** (solo estudios locales descriptivos en `src/` para turismo) | **No** | **No** (hipótesis de reseñas refutada) | Sí (`docs/pedidos_datos_impacto_turistico.md`) |
@@ -37,6 +37,6 @@
 
 ## 3. Brechas Inmediatas Detectadas
 
-1. **Sin verificación independiente de `v1.1.0`:** La remediación `v1.1.0` fue verificada con tests propios de Phase 1.1; requiere auditoría adversaria independiente (**Phase 1.2**) antes de congelarse.
-2. **Sin validación científica externa:** Ningún evento de `v1.1.0` ha sido contrastado contra SNMF, APN, CONAE o Sentinel-2 (**Phase 1.3**).
-3. **Higiene de Git pendiente:** Todo `humo_platform/`, `migrations/`, `tests/`, `docs/platform/` y `audit/` está *untracked* en `main`; requiere commit/tag estructurado tras revisión humana (`RM-001`).
+1. **Cobertura de validación externa fuera de la muestra (`104/142` eventos `unverified`):** Phase 1.3 validó `38` eventos estratificados (`92,11%` verificables); el resto del catálogo conserva estado `unverified`.
+2. **Falsos positivos periurbanos por vertederos no catalogados:** `5` eventos de la muestra coincidieron con el Vertedero Municipal de Bariloche (`RN 40 Sur`), requiriendo capas territoriales en **Phase 4**.
+3. **Separación de envolvente térmica vs. cicatriz real:** Confirmada brecha `1,4×–33,6×` frente a Sentinel-2 $\Delta\text{NBR}$, requiriendo automatización de área quemada en **Phase 3**.

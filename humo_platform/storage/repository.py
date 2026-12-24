@@ -1,6 +1,7 @@
 """Idempotent relational and spatial persistence repository (PostgreSQL+PostGIS and SQLite)."""
 from __future__ import annotations
 
+import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -12,10 +13,12 @@ from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.dialects.sqlite import insert as sqlite_insert
 from sqlalchemy.orm import sessionmaker
 
+from humo_platform.engine.classifier import classify_event_evidence
 from humo_platform.models.domain import (
     DetectionRecord,
     EventDetectionLinkRecord,
     EventMergeRecord,
+    ExternalEvidenceRecord,
     FireEventRecord,
     IngestionRunRecord,
 )
@@ -25,6 +28,7 @@ from humo_platform.models.orm import (
     EventDetectionLinkORM,
     EventMergeORM,
     EventSnapshotORM,
+    ExternalEvidenceORM,
     FireEventORM,
     IngestionRunORM,
 )
@@ -40,6 +44,11 @@ TRACKED_PROVIDER_FIELDS: tuple[str, ...] = (
     "brightness_primary_k",
     "brightness_secondary_k",
 )
+
+
+def compute_evidence_id(event_id: str, source_agency: str, record_id: str, evidence_type: str) -> str:
+    key = f"{event_id.strip()}|{source_agency.strip()}|{record_id.strip()}|{evidence_type.strip()}"
+    return hashlib.sha256(key.encode("utf-8")).hexdigest()[:24]
 
 
 def reconstruct_detection_state(raw_metadata_json: str, revision_index: int = 0) -> dict:
@@ -268,6 +277,134 @@ class EventRepository:
         with self.SessionLocal() as session:
             cnt = session.scalar(select(func.count()).select_from(EventSnapshotORM)) or 0
             return cnt > 0
+
+    # ------------------------------------------------------------------ external evidence
+    def load_external_evidence_by_event(self) -> dict[str, list[ExternalEvidenceRecord]]:
+        with self.SessionLocal() as session:
+            rows = session.scalars(select(ExternalEvidenceORM).order_by(ExternalEvidenceORM.verified_at_utc.asc())).all()
+            out: dict[str, list[ExternalEvidenceRecord]] = {}
+            for r in rows:
+                out.setdefault(r.event_id, []).append(
+                    ExternalEvidenceRecord(
+                        source_agency=r.source_agency,
+                        record_id=r.record_id,
+                        evidence_type=r.evidence_type,
+                        verified_at_utc=ensure_utc(r.verified_at_utc),
+                        status=r.status,  # type: ignore[arg-type]
+                        phenomenon_label=r.phenomenon_label,  # type: ignore[arg-type]
+                        s2_scar_observed=r.s2_scar_observed,
+                        s2_pre_item_id=r.s2_pre_item_id,
+                        s2_post_item_id=r.s2_post_item_id,
+                        s2_dnbr_p90=r.s2_dnbr_p90,
+                        s2_burned_area_ha=r.s2_burned_area_ha,
+                        reported_burned_ha=r.reported_burned_ha,
+                        source_url=r.source_url,
+                        notes=r.notes,
+                    )
+                )
+            return out
+
+    def attach_external_evidence(
+        self,
+        event_id: str,
+        records: list[ExternalEvidenceRecord],
+        overpass_gap_minutes: float = 30.0,
+    ) -> dict:
+        """Idempotently attach external evidence to a persisted event and re-evaluate its evidence_tier."""
+        if not records:
+            raise ValueError("At least one ExternalEvidenceRecord is required.")
+        now = datetime.now(timezone.utc)
+        with self.SessionLocal.begin() as session:
+            ev = session.get(FireEventORM, event_id)
+            if ev is None:
+                raise KeyError(f"Event not found: {event_id}")
+
+            for rec in records:
+                ev_id = compute_evidence_id(event_id, rec.source_agency, rec.record_id, rec.evidence_type)
+                payload = {
+                    "evidence_id": ev_id,
+                    "event_id": event_id,
+                    "source_agency": rec.source_agency,
+                    "record_id": rec.record_id,
+                    "evidence_type": rec.evidence_type,
+                    "verified_at_utc": ensure_utc(rec.verified_at_utc),
+                    "status": rec.status,
+                    "phenomenon_label": rec.phenomenon_label,
+                    "s2_scar_observed": rec.s2_scar_observed,
+                    "s2_pre_item_id": rec.s2_pre_item_id,
+                    "s2_post_item_id": rec.s2_post_item_id,
+                    "s2_dnbr_p90": rec.s2_dnbr_p90,
+                    "s2_burned_area_ha": rec.s2_burned_area_ha,
+                    "reported_burned_ha": rec.reported_burned_ha,
+                    "source_url": rec.source_url,
+                    "notes": rec.notes,
+                    "created_at_utc": now,
+                }
+                stmt = self._upsert_stmt(ExternalEvidenceORM.__table__).values(payload)
+                update_cols = {k: getattr(stmt.excluded, k) for k in payload if k not in {"evidence_id", "created_at_utc"}}
+                stmt = stmt.on_conflict_do_update(index_elements=["evidence_id"], set_=update_cols)
+                session.execute(stmt)
+
+            all_ext_rows = session.scalars(
+                select(ExternalEvidenceORM)
+                .where(ExternalEvidenceORM.event_id == event_id)
+                .order_by(ExternalEvidenceORM.verified_at_utc.asc())
+            ).all()
+            all_ext = [
+                ExternalEvidenceRecord(
+                    source_agency=r.source_agency,
+                    record_id=r.record_id,
+                    evidence_type=r.evidence_type,
+                    verified_at_utc=ensure_utc(r.verified_at_utc),
+                    status=r.status,  # type: ignore[arg-type]
+                    phenomenon_label=r.phenomenon_label,  # type: ignore[arg-type]
+                    s2_scar_observed=r.s2_scar_observed,
+                    s2_pre_item_id=r.s2_pre_item_id,
+                    s2_post_item_id=r.s2_post_item_id,
+                    s2_dnbr_p90=r.s2_dnbr_p90,
+                    s2_burned_area_ha=r.s2_burned_area_ha,
+                    reported_burned_ha=r.reported_burned_ha,
+                    source_url=r.source_url,
+                    notes=r.notes,
+                )
+                for r in all_ext_rows
+            ]
+
+            links = session.scalars(
+                select(EventDetectionLinkORM).where(EventDetectionLinkORM.current_event_id == event_id)
+            ).all()
+            uids = [l.detection_uid for l in links]
+            dets = (
+                session.scalars(select(DetectionORM).where(DetectionORM.detection_uid.in_(uids))).all()
+                if uids
+                else []
+            )
+            if dets:
+                active_dets = [d for d in dets if d.superseded_by is None]
+                eval_dets = active_dets if active_dets else dets
+                cls = classify_event_evidence(eval_dets, external_evidence=all_ext, overpass_gap_minutes=overpass_gap_minutes)
+                ev.evidence_tier = cls.evidence_tier
+                ev.external_confirmation_status = cls.external_confirmation_status
+                ev.uncertainty_flags_json = json.dumps(cls.uncertainty_flags)
+                ev.corroboration_flags_json = json.dumps(cls.corroboration_flags)
+                ev.classification_rationale_json = json.dumps(cls.classification_rationale)
+            else:
+                confirmed_ext = [e for e in all_ext if e.status == "confirmed"]
+                refuted_ext = [e for e in all_ext if e.status == "refuted"]
+                if confirmed_ext:
+                    ev.external_confirmation_status = "externally_confirmed"
+                    ev.evidence_tier = "externally_confirmed_wildfire"
+                elif refuted_ext:
+                    ev.external_confirmation_status = "externally_refuted"
+                    ev.evidence_tier = "other_thermal_anomaly"
+            ev.external_evidence_json = json.dumps([e.model_dump(mode="json") for e in all_ext])
+            ev.updated_at_utc = now
+            return {
+                "event_id": event_id,
+                "evidence_count": len(all_ext),
+                "evidence_tier": ev.evidence_tier,
+                "external_confirmation_status": ev.external_confirmation_status,
+            }
 
     # ------------------------------------------------------------------ transactional reconciliation
     def reconcile_events_transactional(
