@@ -1,0 +1,148 @@
+{
+  "generated_at_utc": "2026-12-24T21:00:55.012496+00:00",
+  "historical_sweep": [
+    {
+      "base_assoc_km": 2.0,
+      "max_gap_hours": 120.0,
+      "overpass_gap_minutes": 30.0,
+      "elapsed_sec": 69.46,
+      "events_total": 230,
+      "events_canonical": 165,
+      "merges_total": 65,
+      "tiers_canonical": {
+        "volcanic_or_persistent_source": 6,
+        "thermal_detection": 81,
+        "suspected_wildfire": 32,
+        "probable_wildfire": 43,
+        "unclassified": 2,
+        "other_thermal_anomaly": 1
+      },
+      "villarrica_events_within_10km": 6,
+      "villarrica_non_volcanic_count": 0,
+      "baseline_canon_id_retention_pct": 99.3,
+      "detections_changing_evidence_tier": 24
+    },
+    {
+      "base_assoc_km": 3.5,
+      "max_gap_hours": 120.0,
+      "overpass_gap_minutes": 30.0,
+      "elapsed_sec": 67.26,
+      "events_total": 164,
+      "events_canonical": 142,
+      "merges_total": 22,
+      "tiers_canonical": {
+        "volcanic_or_persistent_source": 5,
+        "thermal_detection": 71,
+        "suspected_wildfire": 26,
+        "probable_wildfire": 37,
+        "unclassified": 2,
+        "other_thermal_anomaly": 1
+      },
+      "villarrica_events_within_10km": 5,
+      "villarrica_non_volcanic_count": 0,
+      "baseline_canon_id_retention_pct": 100.0,
+      "detections_changing_evidence_tier": 0
+    },
+    {
+      "base_assoc_km": 5.0,
+      "max_gap_hours": 120.0,
+      "overpass_gap_minutes": 30.0,
+      "elapsed_sec": 66.99,
+      "events_total": 142,
+      "events_canonical": 136,
+      "merges_total": 6,
+      "tiers_canonical": {
+        "volcanic_or_persistent_source": 5,
+        "thermal_detection": 67,
+        "suspected_wildfire": 26,
+        "probable_wildfire": 35,
+        "unclassified": 2,
+        "other_thermal_anomaly": 1
+      },
+      "villarrica_events_within_10km": 5,
+      "villarrica_non_volcanic_count": 0,
+      "baseline_canon_id_retention_pct": 95.77,
+      "detections_changing_evidence_tier": 4
+    },
+    {
+      "base_assoc_km": 3.5,
+      "max_gap_hours": 72.0,
+      "overpass_gap_minutes": 30.0,
+      "elapsed_sec": 56.29,
+      "events_total": 202,
+      "events_canonical": 168,
+      "merges_total": 34,
+      "tiers_canonical": {
+        "volcanic_or_persistent_source": 13,
+        "thermal_detection": 79,
+        "suspected_wildfire": 28,
+        "probable_wildfire": 45,
+        "unclassified": 2,
+        "other_thermal_anomaly": 1
+      },
+      "villarrica_events_within_10km": 13,
+      "villarrica_non_volcanic_count": 0,
+      "baseline_canon_id_retention_pct": 100.0,
+      "detections_changing_evidence_tier": 17
+    },
+    {
+      "base_assoc_km": 3.5,
+      "max_gap_hours": 120.0,
+      "overpass_gap_minutes": 10.0,
+      "elapsed_sec": 67.26,
+      "events_total": 164,
+      "events_canonical": 142,
+      "merges_total": 22,
+      "tiers_canonical": {
+        "volcanic_or_persistent_source": 5,
+        "thermal_detection": 71,
+        "suspected_wildfire": 26,
+        "probable_wildfire": 37,
+        "unclassified": 2,
+        "other_thermal_anomaly": 1
+      },
+      "villarrica_events_within_10km": 5,
+      "villarrica_non_volcanic_count": 0,
+      "baseline_canon_id_retention_pct": 100.0,
+      "detections_changing_evidence_tier": 0
+    }
+  ],
+  "multisensor_pilot_overpass_sweep": [
+    {
+      "overpass_gap_minutes": 10.0,
+      "events_canonical": 2,
+      "overpass_counts": [
+        86,
+        81
+      ],
+      "tiers": [
+        "probable_wildfire",
+        "probable_wildfire"
+      ]
+    },
+    {
+      "overpass_gap_minutes": 30.0,
+      "events_canonical": 2,
+      "overpass_counts": [
+        86,
+        81
+      ],
+      "tiers": [
+        "probable_wildfire",
+        "probable_wildfire"
+      ]
+    },
+    {
+      "overpass_gap_minutes": 60.0,
+      "events_canonical": 2,
+      "overpass_counts": [
+        86,
+        81
+      ],
+      "tiers": [
+        "probable_wildfire",
+        "probable_wildfire"
+      ]
+    }
+  ]
+}

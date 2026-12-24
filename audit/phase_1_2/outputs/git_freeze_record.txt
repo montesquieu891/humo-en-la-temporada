@@ -1,0 +1,4 @@
+﻿ac4ce0a (HEAD -> main) docs(roadmap): add HUMO Master Roadmap and 10 phase specifications
+ad6325d (tag: v1.1.0) release(phase-1.1): freeze HUMO Fire Detection Engine v1.1.0 baseline
+7e59538 archive: legacy tourism study (Phase 4) and initial repository audit
+d216d8f (origin/main, origin/HEAD) Informe con gráficos: lo hecho, resultados, conclusiones y apuestas

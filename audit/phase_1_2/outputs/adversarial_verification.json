@@ -1,0 +1,218 @@
+{
+  "generated_at_utc": "2026-12-24T20:51:40.418475+00:00",
+  "probe_1_experiments_a_to_j": {
+    "exp_a_canonical_counts": {
+      "sep_2.0km": 1,
+      "sep_3.5km": 1,
+      "sep_3.8km": 2
+    },
+    "exp_b_spatial_magnet_canonical": 2,
+    "exp_c_119_5h_vs_120_5h_canonical": [
+      1,
+      2
+    ],
+    "exp_e_14km_chain_still_merges_canonical": 1,
+    "exp_g_4_3km_offnadir_modis_canonical": 2,
+    "exp_i_0539_0540_overpasses_and_tier": [
+      1,
+      "suspected_wildfire"
+    ],
+    "exp_j_antimeridian_centroid_lon_and_km2": [
+      180.0,
+      0.2808
+    ]
+  },
+  "probe_2_adversarial_classification": {
+    "p2a_wildfire_2_5km_from_active_villarrica": {
+      "canonical_events_count": 1,
+      "tiers": [
+        "volcanic_or_persistent_source"
+      ],
+      "wildfire_absorbed_into_volcano": true
+    },
+    "p2b_villarrica_nrt_with_6km_outlier_flips_to_wildfire": {
+      "canonical_events_count": 1,
+      "evidence_tier": "volcanic_or_persistent_source",
+      "rationale": {
+        "rule_id": "R3_VOLCANIC_OR_STATIC_SOURCE",
+        "detection_count_active": 8,
+        "overpass_count": 8,
+        "nominal_high_count": 8,
+        "low_conf_count": 0,
+        "static_share": 0.0,
+        "volcano_type_count": 0,
+        "catalog_volcano_match": "Volc\u00e1n Villarrica",
+        "catalog_volcano_dist_km": 1.125,
+        "within_volcano_edifice": true,
+        "spatial_spread_radius_km": 4.875,
+        "frp_max_mw": 25.0,
+        "frp_max_overpass_sum_mw": 25.0,
+        "external_confirmation_status": "unverified",
+        "external_evidence_count": 0
+      },
+      "flipped_to_probable_wildfire": false
+    },
+    "p2c_uncataloged_bariloche_recurring_events": [
+      {
+        "event_id": "EVT-20240103-4117S-7135W-dcd989a5",
+        "first_seen_utc": "2024-01-03 19:38:00+00:00",
+        "active_detection_count": 2,
+        "frp_total_mw": 8.6,
+        "evidence_tier": "unclassified"
+      },
+      {
+        "event_id": "EVT-20241202-4117S-7135W-24968683",
+        "first_seen_utc": "2024-12-02 18:35:00+00:00",
+        "active_detection_count": 2,
+        "frp_total_mw": 6.68,
+        "evidence_tier": "suspected_wildfire"
+      },
+      {
+        "event_id": "EVT-20241209-4117S-7136W-ee7543ca",
+        "first_seen_utc": "2024-12-09 05:45:00+00:00",
+        "active_detection_count": 4,
+        "frp_total_mw": 7.73,
+        "evidence_tier": "probable_wildfire"
+      },
+      {
+        "event_id": "EVT-20241226-4117S-7136W-01fb2ee7",
+        "first_seen_utc": "2024-12-26 05:27:00+00:00",
+        "active_detection_count": 1,
+        "frp_total_mw": 0.81,
+        "evidence_tier": "thermal_detection"
+      },
+      {
+        "event_id": "EVT-20241231-4117S-7135W-242f3664",
+        "first_seen_utc": "2024-12-31 17:51:00+00:00",
+        "active_detection_count": 5,
+        "frp_total_mw": 55.92,
+        "evidence_tier": "suspected_wildfire"
+      },
+      {
+        "event_id": "EVT-20250127-4117S-7135W-4bcbadb5",
+        "first_seen_utc": "2025-01-27 05:27:00+00:00",
+        "active_detection_count": 2,
+        "frp_total_mw": 2.66,
+        "evidence_tier": "suspected_wildfire"
+      },
+      {
+        "event_id": "EVT-20250210-4117S-7136W-442d569f",
+        "first_seen_utc": "2025-02-10 18:23:00+00:00",
+        "active_detection_count": 1,
+        "frp_total_mw": 4.83,
+        "evidence_tier": "thermal_detection"
+      },
+      {
+        "event_id": "EVT-20251101-4117S-7135W-64691d9c",
+        "first_seen_utc": "2025-11-01 19:16:00+00:00",
+        "active_detection_count": 1,
+        "frp_total_mw": 2.37,
+        "evidence_tier": "thermal_detection"
+      },
+      {
+        "event_id": "EVT-20260107-4117S-7135W-abdb8535",
+        "first_seen_utc": "2026-01-07 06:04:00+00:00",
+        "active_detection_count": 2,
+        "frp_total_mw": 6.91,
+        "evidence_tier": "probable_wildfire"
+      },
+      {
+        "event_id": "EVT-20260226-4117S-7135W-689269a9",
+        "first_seen_utc": "2026-02-26 05:27:00+00:00",
+        "active_detection_count": 1,
+        "frp_total_mw": 6.86,
+        "evidence_tier": "thermal_detection"
+      }
+    ],
+    "p2c_sub_1mw_probable_or_suspected_events": [
+      {
+        "event_id": "EVT-20260303-4110S-7117W-8eed8ae3",
+        "nearest_locality_name": "Dina Huapi",
+        "nearest_locality_km": 3.287,
+        "frp_total_mw": 0.32,
+        "evidence_tier": "suspected_wildfire"
+      }
+    ],
+    "p2d_whitespace_or_inconclusive_external_rejected": true
+  },
+  "probe_3_adversarial_late_arrival": {
+    "p3a_3step_reverse_arrival": {
+      "canonical_events": 1,
+      "merged_events": 2,
+      "merges_table_count": 3,
+      "merge_pairs": [
+        [
+          "EVT-20250222-4291S-7161W-429632b7",
+          "EVT-20250221-4291S-7161W-ca217fc5"
+        ],
+        [
+          "EVT-20250221-4291S-7161W-ca217fc5",
+          "EVT-20250220-4290S-7160W-2e88ba48"
+        ],
+        [
+          "EVT-20250222-4291S-7161W-429632b7",
+          "EVT-20250220-4290S-7160W-2e88ba48"
+        ]
+      ],
+      "all_merged_point_to_canon": true
+    },
+    "p3b_merged_at_utc_db_vs_geoparquet_divergence": {
+      "db_merged_at_utc": "2025-02-21T04:30:00+00:00",
+      "geoparquet_merged_at_utc": "2025-03-02T04:30:00+00:00",
+      "diverged": true
+    },
+    "p3c_late_split_across_two_canonicals": {
+      "e2_initial_id": "EVT-20250221-4250S-7150W-506a3eec",
+      "e2_a_current": "EVT-20250220-4255S-7150W-4417b191",
+      "e2_b_current": "EVT-20250220-4255S-7150W-4417b191",
+      "e2_canonical_recorded": "EVT-20250220-4255S-7150W-4417b191",
+      "split_occurred_two_targets": false
+    }
+  },
+  "probe_4_nrt_sp_and_provider": {
+    "p4a_3x3_arrival_order_invariance": {
+      "nrt_first": {
+        "status": "crashed",
+        "error_type": "TypeError",
+        "error": "can't subtract offset-naive and offset-aware datetimes"
+      },
+      "sp_first": {
+        "status": "crashed",
+        "error_type": "TypeError",
+        "error": "can't subtract offset-naive and offset-aware datetimes"
+      },
+      "same_batch": {
+        "status": "ok",
+        "active_detections": 9,
+        "frp_total": 126.0,
+        "superseded_nrt": 9
+      }
+    },
+    "p4a_strictly_invariant": false,
+    "p4b_500x500_bipartite_sec": 0.549,
+    "p4b_500x500_matched": 500,
+    "p4c_provider_update_raw_metadata_json": {
+      "version": "2",
+      "raw_source_product": "VIIRS_SNPP_SP",
+      "satellite_raw": "N",
+      "nominal_resolution_km": 0.375,
+      "brightness_primary_band": "VIIRS_I4",
+      "brightness_secondary_band": "VIIRS_I5"
+    },
+    "p4c_prior_frp_10_preserved_in_history": false
+  },
+  "probe_5_migration_and_postgis": {
+    "p5a_migration_002_on_populated_v1_0_0_clone": {
+      "clone_created": true,
+      "migration_succeeded": false,
+      "error": "ERROR:  check constraint \"fire_events_evidence_tier_check\" of relation \"fire_events\" is violated by some row"
+    },
+    "p5b_docker_compose_mounts_002": false,
+    "p5c_merged_multipolygon_empty_in_postgis": {
+      "n_merged": 22,
+      "n_valid": 22,
+      "n_empty": 22
+    },
+    "p5c_geoparquet_has_covering_bbox": true
+  }
+}
