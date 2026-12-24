@@ -1,0 +1,377 @@
+{
+  "generated_at_utc": "2026-12-24T19:40:38.424398+00:00",
+  "raw_and_pilot_datasets": {
+    "historical_files": [
+      {
+        "file": "data/raw/firms_crudo_sp.csv",
+        "rows": 12843,
+        "date_min": "2024-12-02",
+        "date_max": "2026-03-03",
+        "satellites": {
+          "N": 12843
+        },
+        "instruments": {
+          "VIIRS": 12843
+        },
+        "types": {
+          "0": 12688,
+          "3": 155
+        },
+        "confidence": {
+          "n": 10782,
+          "h": 1307,
+          "l": 754
+        },
+        "daynight": {
+          "N": 6998,
+          "D": 5845
+        },
+        "frp_min": 0.0,
+        "frp_max": 599.88,
+        "frp_zero_count": 88,
+        "frp_neg_count": 0,
+        "scan_ge_065_count": 459
+      },
+      {
+        "file": "data/raw/firms_crudo_sp_2024.csv",
+        "rows": 842,
+        "date_min": "2023-11-09",
+        "date_max": "2024-04-17",
+        "satellites": {
+          "N": 842
+        },
+        "instruments": {
+          "VIIRS": 842
+        },
+        "types": {
+          "0": 840,
+          "3": 2
+        },
+        "confidence": {
+          "n": 692,
+          "h": 90,
+          "l": 60
+        },
+        "daynight": {
+          "D": 492,
+          "N": 350
+        },
+        "frp_min": 0.0,
+        "frp_max": 399.85,
+        "frp_zero_count": 4,
+        "frp_neg_count": 0,
+        "scan_ge_065_count": 6
+      },
+      {
+        "file": "data/raw/firms_crudo_sp_huecos.csv",
+        "rows": 71,
+        "date_min": "2024-05-02",
+        "date_max": "2025-11-26",
+        "satellites": {
+          "N": 71
+        },
+        "instruments": {
+          "VIIRS": 71
+        },
+        "types": {
+          "0": 71
+        },
+        "confidence": {
+          "n": 69,
+          "l": 1,
+          "h": 1
+        },
+        "daynight": {
+          "D": 39,
+          "N": 32
+        },
+        "frp_min": 0.82,
+        "frp_max": 30.44,
+        "frp_zero_count": 0,
+        "frp_neg_count": 0,
+        "scan_ge_065_count": 0
+      },
+      {
+        "file": "data/raw/firms_crudo_sp_norte.csv",
+        "rows": 3791,
+        "date_min": "2024-01-01",
+        "date_max": "2025-12-28",
+        "satellites": {
+          "N": 3791
+        },
+        "instruments": {
+          "VIIRS": 3791
+        },
+        "types": {
+          "0": 3562,
+          "1": 229
+        },
+        "confidence": {
+          "n": 3278,
+          "h": 365,
+          "l": 148
+        },
+        "daynight": {
+          "N": 2204,
+          "D": 1587
+        },
+        "frp_min": 0.32,
+        "frp_max": 382.22,
+        "frp_zero_count": 0,
+        "frp_neg_count": 0,
+        "scan_ge_065_count": 225
+      },
+      {
+        "file": "data/raw/firms_crudo_sp_norte2.csv",
+        "rows": 129,
+        "date_min": "2023-11-03",
+        "date_max": "2026-02-15",
+        "satellites": {
+          "N": 129
+        },
+        "instruments": {
+          "VIIRS": 129
+        },
+        "types": {
+          "1": 100,
+          "0": 29
+        },
+        "confidence": {
+          "n": 119,
+          "h": 9,
+          "l": 1
+        },
+        "daynight": {
+          "N": 116,
+          "D": 13
+        },
+        "frp_min": 0.34,
+        "frp_max": 152.75,
+        "frp_zero_count": 0,
+        "frp_neg_count": 0,
+        "scan_ge_065_count": 2
+      }
+    ],
+    "historical_total_rows": 17676,
+    "historical_unique_uids": 17672,
+    "historical_exact_uid_duplicates": [
+      {
+        "uid": "803b97b0a780f8664996710e",
+        "file": "data/raw/firms_crudo_sp_norte.csv",
+        "row_idx": 3790,
+        "acq_date": "2025-12-28",
+        "acq_time": "1949",
+        "lat": -40.03223,
+        "lon": -70.94192,
+        "frp": 142.88,
+        "conf": "h",
+        "type": 0
+      },
+      {
+        "uid": "803b97b0a780f8664996710e",
+        "file": "data/raw/firms_crudo_sp_norte2.csv",
+        "row_idx": 126,
+        "acq_date": "2025-12-28",
+        "acq_time": "1949",
+        "lat": -40.03223,
+        "lon": -70.94192,
+        "frp": 142.88,
+        "conf": "h",
+        "type": 0
+      },
+      {
+        "uid": "94e80ad28ce6dd10adb2494b",
+        "file": "data/raw/firms_crudo_sp_norte.csv",
+        "row_idx": 3787,
+        "acq_date": "2025-12-07",
+        "acq_time": "1942",
+        "lat": -40.09422,
+        "lon": -71.13131,
+        "frp": 2.18,
+        "conf": "n",
+        "type": 0
+      },
+      {
+        "uid": "94e80ad28ce6dd10adb2494b",
+        "file": "data/raw/firms_crudo_sp_norte2.csv",
+        "row_idx": 123,
+        "acq_date": "2025-12-07",
+        "acq_time": "1942",
+        "lat": -40.09422,
+        "lon": -71.13131,
+        "frp": 2.18,
+        "conf": "n",
+        "type": 0
+      },
+      {
+        "uid": "ba4326a88845c78afee2a915",
+        "file": "data/raw/firms_crudo_sp_norte.csv",
+        "row_idx": 3789,
+        "acq_date": "2025-12-28",
+        "acq_time": "1949",
+        "lat": -40.03434,
+        "lon": -70.94857,
+        "frp": 142.88,
+        "conf": "h",
+        "type": 0
+      },
+      {
+        "uid": "ba4326a88845c78afee2a915",
+        "file": "data/raw/firms_crudo_sp_norte2.csv",
+        "row_idx": 125,
+        "acq_date": "2025-12-28",
+        "acq_time": "1949",
+        "lat": -40.03434,
+        "lon": -70.94857,
+        "frp": 142.88,
+        "conf": "h",
+        "type": 0
+      },
+      {
+        "uid": "decea75d7aa83f026688aea3",
+        "file": "data/raw/firms_crudo_sp_norte.csv",
+        "row_idx": 3788,
+        "acq_date": "2025-12-28",
+        "acq_time": "1949",
+        "lat": -40.03645,
+        "lon": -70.95519,
+        "frp": 152.75,
+        "conf": "l",
+        "type": 0
+      },
+      {
+        "uid": "decea75d7aa83f026688aea3",
+        "file": "data/raw/firms_crudo_sp_norte2.csv",
+        "row_idx": 124,
+        "acq_date": "2025-12-28",
+        "acq_time": "1949",
+        "lat": -40.03645,
+        "lon": -70.95519,
+        "frp": 152.75,
+        "conf": "l",
+        "type": 0
+      }
+    ],
+    "multisensor_pilot_files": [
+      {
+        "file": "data/platform/raw/multisensor_pilot_2025/MODIS_SP_2025-02-16_2025-03-01.csv",
+        "rows": 125,
+        "satellites": {
+          "Aqua": 66,
+          "Terra": 59
+        },
+        "instruments": {
+          "MODIS": 125
+        },
+        "types": {
+          "0": 121,
+          "2": 4
+        },
+        "scan_min": 1.0,
+        "scan_max": 4.5,
+        "scan_ge_065_count": 125,
+        "frp_min": 6.0,
+        "frp_max": 2243.6
+      },
+      {
+        "file": "data/platform/raw/multisensor_pilot_2025/VIIRS_NOAA20_SP_2025-02-16_2025-03-01.csv",
+        "rows": 517,
+        "satellites": {
+          "N20": 517
+        },
+        "instruments": {
+          "VIIRS": 517
+        },
+        "types": {
+          "0": 517
+        },
+        "scan_min": 0.33,
+        "scan_max": 0.74,
+        "scan_ge_065_count": 27,
+        "frp_min": 0.49,
+        "frp_max": 836.01
+      },
+      {
+        "file": "data/platform/raw/multisensor_pilot_2025/VIIRS_NOAA21_SP_2025-02-16_2025-03-01.csv",
+        "rows": 447,
+        "satellites": {
+          "N21": 447
+        },
+        "instruments": {
+          "VIIRS": 447
+        },
+        "types": {
+          "0": 447
+        },
+        "scan_min": 0.33,
+        "scan_max": 0.8,
+        "scan_ge_065_count": 16,
+        "frp_min": 0.69,
+        "frp_max": 214.02
+      },
+      {
+        "file": "data/platform/raw/multisensor_pilot_2025/VIIRS_SNPP_SP_2025-02-16_2025-03-01.csv",
+        "rows": 516,
+        "satellites": {
+          "N": 516
+        },
+        "instruments": {
+          "VIIRS": 516
+        },
+        "types": {
+          "0": 516
+        },
+        "scan_min": 0.33,
+        "scan_max": 0.66,
+        "scan_ge_065_count": 6,
+        "frp_min": 0.41,
+        "frp_max": 289.15
+      }
+    ],
+    "modis_confidence_and_scan_audit": {
+      "total_modis": 125,
+      "conf_lt_30_nasa_low": 6,
+      "conf_30_to_49_nasa_nominal_downgraded_to_low": 16,
+      "conf_50_to_79_nominal": 38,
+      "conf_ge_80_high": 65,
+      "downgraded_pct": 12.8,
+      "scan_ge_065_pct": 100.0,
+      "min_confidence_value": 0,
+      "max_confidence_value": 100
+    }
+  },
+  "nrt_sp_reconciliation_edge_cases": {
+    "one_to_many_superseding": {
+      "nrt_count": 3,
+      "sp_count": 1,
+      "superseded_pairs_count": 3,
+      "nrt_frp_total_mw": 100.0,
+      "sp_frp_total_mw": 30.0,
+      "bug_confirmed": true
+    },
+    "reverse_arrival_sp_before_nrt": {
+      "nrt_inserted": 1,
+      "nrt_marked_superseded": null,
+      "superseded_pairs_count": 0,
+      "bug_confirmed": true
+    },
+    "satellite_alias_mismatch_noaa20_vs_n20": {
+      "nrt_satellite": "NOAA-20",
+      "sp_satellite": "N20",
+      "superseded_pairs_count": 0,
+      "bug_confirmed": true
+    },
+    "villarrica_nrt_without_type_column": {
+      "input_detections": 10,
+      "events_count": 2,
+      "evidence_tiers": [
+        "confirmed_wildfire",
+        "single_detection_unconfirmed"
+      ],
+      "source_classes": [
+        "unknown_nrt"
+      ],
+      "bug_confirmed": true
+    }
+  }
+}

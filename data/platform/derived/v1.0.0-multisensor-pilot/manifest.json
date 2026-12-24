@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "v1.0.0-multisensor-pilot",
+  "engine_version": "1.0.0",
+  "config_hash": "a5375b853b27bbdc",
+  "created_at_utc": "2026-12-24T17:59:51Z",
+  "crs": "EPSG:4326",
+  "geometry_semantics": "thermal_detection_envelope_not_burned_area",
+  "counts": {
+    "detections": 1605,
+    "fire_events": 4,
+    "event_detection_links": 1605,
+    "event_merges": 1
+  },
+  "files": {
+    "detections.parquet": {
+      "bytes": 151741,
+      "sha256": "5c1cf9bea2a12ff7b43a6ce9d04be9c30d148f9169ab764230a9fa66ab6873fc"
+    },
+    "fire_events.parquet": {
+      "bytes": 31651,
+      "sha256": "ee7e15d64a2b4bc678e841ae8a7d4d1953debfe9c6266848b16359d5023b2d79"
+    },
+    "event_detection_links.parquet": {
+      "bytes": 60939,
+      "sha256": "4a5f176dcd11c58cb1e9e65dbd28bdb7eef69c77eff2171b01fe5593fdcdc253"
+    },
+    "event_merges.parquet": {
+      "bytes": 5482,
+      "sha256": "658ff0b15ea3a6f035bd65ea04d34350c1ea0ffdc53b2a270e9368ff068015a0"
+    }
+  }
+}

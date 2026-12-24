@@ -1,0 +1,175 @@
+{
+  "new_engine_summary": {
+    "total_event_records": 158,
+    "canonical_non_merged_events": 140,
+    "merged_child_events_preserved_in_lineage": 18,
+    "events_by_evidence_tier": {
+      "static_or_volcanic": 5,
+      "single_detection_unconfirmed": 68,
+      "confirmed_wildfire": 39,
+      "probable_wildfire": 25,
+      "low_confidence_anomaly": 3
+    },
+    "recovered_confirmed_or_probable_wildfires_lt50_detections": 54,
+    "static_or_volcanic_isolated_events": 5,
+    "top_10_recovered_lt50_wildfires": [
+      {
+        "event_id": "EVT-20240130-4200S-7107W-ca31f844",
+        "first_seen": "2024-01-30",
+        "last_seen": "2024-01-30",
+        "detections": 48,
+        "frp_total_mw": 1831.75,
+        "frp_max_mw": 124.46,
+        "evidence_tier": "confirmed_wildfire",
+        "nearest_locality": "Epuyén",
+        "nearest_locality_km": 35.878
+      },
+      {
+        "event_id": "EVT-20260110-4234S-7180W-2743effc",
+        "first_seen": "2026-01-10",
+        "last_seen": "2026-01-14",
+        "detections": 14,
+        "frp_total_mw": 1801.85,
+        "frp_max_mw": 371.36,
+        "evidence_tier": "confirmed_wildfire",
+        "nearest_locality": "Lago Puelo",
+        "nearest_locality_km": 34.404
+      },
+      {
+        "event_id": "EVT-20240205-4115S-7168W-165fdce0",
+        "first_seen": "2024-02-05",
+        "last_seen": "2024-02-09",
+        "detections": 38,
+        "frp_total_mw": 845.6,
+        "frp_max_mw": 81.09,
+        "evidence_tier": "confirmed_wildfire",
+        "nearest_locality": "Bariloche",
+        "nearest_locality_km": 30.193
+      },
+      {
+        "event_id": "EVT-20260205-4247S-7173W-100c7e7d",
+        "first_seen": "2026-02-05",
+        "last_seen": "2026-02-08",
+        "detections": 35,
+        "frp_total_mw": 767.78,
+        "frp_max_mw": 68.27,
+        "evidence_tier": "confirmed_wildfire",
+        "nearest_locality": "Cholila",
+        "nearest_locality_km": 24.302
+      },
+      {
+        "event_id": "EVT-20251228-4003S-7094W-7251d5d9",
+        "first_seen": "2025-12-28",
+        "last_seen": "2025-12-28",
+        "detections": 3,
+        "frp_total_mw": 438.51,
+        "frp_max_mw": 152.75,
+        "evidence_tier": "probable_wildfire",
+        "nearest_locality": "Villa La Angostura",
+        "nearest_locality_km": 100.173
+      },
+      {
+        "event_id": "EVT-20240110-3942S-7192W-8496eaf1",
+        "first_seen": "2024-01-10",
+        "last_seen": "2024-02-04",
+        "detections": 20,
+        "frp_total_mw": 340.7,
+        "frp_max_mw": 55.56,
+        "evidence_tier": "confirmed_wildfire",
+        "nearest_locality": "Villa La Angostura",
+        "nearest_locality_km": 151.726
+      },
+      {
+        "event_id": "EVT-20250126-4292S-7095W-7300c676",
+        "first_seen": "2025-01-26",
+        "last_seen": "2025-01-26",
+        "detections": 9,
+        "frp_total_mw": 336.1,
+        "frp_max_mw": 115.42,
+        "evidence_tier": "confirmed_wildfire",
+        "nearest_locality": "Esquel",
+        "nearest_locality_km": 29.746
+      },
+      {
+        "event_id": "EVT-20240204-3999S-7078W-5aed1142",
+        "first_seen": "2024-02-04",
+        "last_seen": "2024-02-05",
+        "detections": 8,
+        "frp_total_mw": 318.18,
+        "frp_max_mw": 111.96,
+        "evidence_tier": "confirmed_wildfire",
+        "nearest_locality": "Villa La Angostura",
+        "nearest_locality_km": 113.569
+      },
+      {
+        "event_id": "EVT-20251209-4273S-7192W-731f525a",
+        "first_seen": "2025-12-09",
+        "last_seen": "2025-12-11",
+        "detections": 23,
+        "frp_total_mw": 235.09,
+        "frp_max_mw": 23.73,
+        "evidence_tier": "confirmed_wildfire",
+        "nearest_locality": "Villa Futalaufquen",
+        "nearest_locality_km": 32.104
+      },
+      {
+        "event_id": "EVT-20250224-4305S-7109W-55015c23",
+        "first_seen": "2025-02-24",
+        "last_seen": "2025-02-24",
+        "detections": 40,
+        "frp_total_mw": 226.0,
+        "frp_max_mw": 21.42,
+        "evidence_tier": "confirmed_wildfire",
+        "nearest_locality": "Esquel",
+        "nearest_locality_km": 24.709
+      }
+    ],
+    "static_or_volcanic_events": [
+      {
+        "event_id": "EVT-20231103-3942S-7194W-886c944a",
+        "detections": 9,
+        "centroid_lat": -39.420202,
+        "centroid_lon": -71.937337,
+        "frp_total_mw": 184.6
+      },
+      {
+        "event_id": "EVT-20231121-3942S-7194W-53de06cb",
+        "detections": 301,
+        "centroid_lat": -39.419575,
+        "centroid_lon": -71.939141,
+        "frp_total_mw": 6100.7
+      },
+      {
+        "event_id": "EVT-20240501-3942S-7194W-8d0f7148",
+        "detections": 2,
+        "centroid_lat": -39.41778,
+        "centroid_lon": -71.941285,
+        "frp_total_mw": 13.39
+      },
+      {
+        "event_id": "EVT-20240510-3942S-7194W-dea8fc37",
+        "detections": 16,
+        "centroid_lat": -39.419487,
+        "centroid_lon": -71.938278,
+        "frp_total_mw": 109.28
+      },
+      {
+        "event_id": "EVT-20240723-3942S-7194W-88e82b1d",
+        "detections": 1,
+        "centroid_lat": -39.4188,
+        "centroid_lon": -71.94212,
+        "frp_total_mw": 5.94
+      }
+    ]
+  },
+  "legacy_firms_eventos_csv": {
+    "exists": true,
+    "total_clusters": 61,
+    "clusters_ge_50": 20,
+    "clusters_lt_50_dropped_by_rule": 41
+  },
+  "legacy_alerces_eventos50_csv": {
+    "exists": true,
+    "events_ge_50": 22
+  }
+}

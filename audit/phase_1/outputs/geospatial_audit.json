@@ -1,0 +1,265 @@
+{
+  "generated_at_utc": "2026-12-24T19:39:29.885061+00:00",
+  "envelope_discrepancies": {
+    "total_events_checked": 158,
+    "all_valid": true,
+    "any_empty": false,
+    "multipolygon_fallback_count": 20,
+    "multipolygon_fallback_pct": 12.66,
+    "inflation_ratio_gt_1_05_count": 26,
+    "inflation_ratio_median_among_fallbacks": 1.728,
+    "inflation_ratio_max": 5.864,
+    "top_10_worst_discrepancies": [
+      {
+        "event_id": "EVT-20260107-4265S-7170W-e3dfb45c",
+        "lifecycle_status": "merged",
+        "evidence_tier": "probable_wildfire",
+        "active_detection_count": 4,
+        "reported_km2": 1.8387,
+        "stored_geom_utm19s_km2": 10.7816,
+        "stored_geom_geod_km2": 10.7772,
+        "is_multipolygon_convex_hull_fallback": false,
+        "inflation_ratio": 5.864,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      },
+      {
+        "event_id": "EVT-20251126-4116S-7132W-e680c379",
+        "lifecycle_status": "closed",
+        "evidence_tier": "confirmed_wildfire",
+        "active_detection_count": 4,
+        "reported_km2": 1.2758,
+        "stored_geom_utm19s_km2": 4.0928,
+        "stored_geom_geod_km2": 4.0922,
+        "is_multipolygon_convex_hull_fallback": true,
+        "inflation_ratio": 3.208,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      },
+      {
+        "event_id": "EVT-20260106-4216S-7157W-60b2ae8a",
+        "lifecycle_status": "merged",
+        "evidence_tier": "probable_wildfire",
+        "active_detection_count": 2,
+        "reported_km2": 0.8779,
+        "stored_geom_utm19s_km2": 2.6361,
+        "stored_geom_geod_km2": 2.6353,
+        "is_multipolygon_convex_hull_fallback": false,
+        "inflation_ratio": 3.003,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      },
+      {
+        "event_id": "EVT-20241209-4117S-7136W-d4335a75",
+        "lifecycle_status": "closed",
+        "evidence_tier": "confirmed_wildfire",
+        "active_detection_count": 4,
+        "reported_km2": 1.133,
+        "stored_geom_utm19s_km2": 3.2002,
+        "stored_geom_geod_km2": 3.1997,
+        "is_multipolygon_convex_hull_fallback": true,
+        "inflation_ratio": 2.824,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      },
+      {
+        "event_id": "EVT-20260212-4114S-7127W-ddfdbf7b",
+        "lifecycle_status": "closed",
+        "evidence_tier": "confirmed_wildfire",
+        "active_detection_count": 2,
+        "reported_km2": 0.8779,
+        "stored_geom_utm19s_km2": 2.0689,
+        "stored_geom_geod_km2": 2.0687,
+        "is_multipolygon_convex_hull_fallback": true,
+        "inflation_ratio": 2.357,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      },
+      {
+        "event_id": "EVT-20250131-4187S-7156W-4940d10a",
+        "lifecycle_status": "closed",
+        "evidence_tier": "confirmed_wildfire",
+        "active_detection_count": 335,
+        "reported_km2": 34.1549,
+        "stored_geom_utm19s_km2": 74.3735,
+        "stored_geom_geod_km2": 74.351,
+        "is_multipolygon_convex_hull_fallback": true,
+        "inflation_ratio": 2.178,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      },
+      {
+        "event_id": "EVT-20260104-4270S-7190W-0b5a1b37",
+        "lifecycle_status": "closed",
+        "evidence_tier": "confirmed_wildfire",
+        "active_detection_count": 4991,
+        "reported_km2": 518.2855,
+        "stored_geom_utm19s_km2": 1121.837,
+        "stored_geom_geod_km2": 1121.4556,
+        "is_multipolygon_convex_hull_fallback": true,
+        "inflation_ratio": 2.165,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      },
+      {
+        "event_id": "EVT-20240126-4280S-7161W-58df10a5",
+        "lifecycle_status": "closed",
+        "evidence_tier": "confirmed_wildfire",
+        "active_detection_count": 721,
+        "reported_km2": 76.0769,
+        "stored_geom_utm19s_km2": 158.1364,
+        "stored_geom_geod_km2": 158.0961,
+        "is_multipolygon_convex_hull_fallback": true,
+        "inflation_ratio": 2.079,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      },
+      {
+        "event_id": "EVT-20260105-4213S-7153W-af236d9d",
+        "lifecycle_status": "closed",
+        "evidence_tier": "confirmed_wildfire",
+        "active_detection_count": 3456,
+        "reported_km2": 384.2758,
+        "stored_geom_utm19s_km2": 758.1734,
+        "stored_geom_geod_km2": 758.0268,
+        "is_multipolygon_convex_hull_fallback": true,
+        "inflation_ratio": 1.973,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      },
+      {
+        "event_id": "EVT-20250216-4307S-7131W-e63311f6",
+        "lifecycle_status": "closed",
+        "evidence_tier": "confirmed_wildfire",
+        "active_detection_count": 229,
+        "reported_km2": 34.781,
+        "stored_geom_utm19s_km2": 66.4071,
+        "stored_geom_geod_km2": 66.4062,
+        "is_multipolygon_convex_hull_fallback": true,
+        "inflation_ratio": 1.909,
+        "is_valid": true,
+        "is_empty": false,
+        "geom_type": "Polygon"
+      }
+    ]
+  },
+  "buffer_floor_and_crs": {
+    "detections_with_footprint_radius_lt_0375": 17267,
+    "detections_total": 17672,
+    "pct_affected_by_radius_floor": 97.71,
+    "viirs_nadir_true_pixel_km2": 0.1406,
+    "viirs_nadir_unfloored_circle_km2": 0.1104,
+    "viirs_nadir_floored_envelope_km2": 0.439,
+    "floor_inflation_vs_true_pixel": 3.12,
+    "floor_inflation_vs_unfloored_circle": 3.97,
+    "haversine_vs_wgs84": [
+      {
+        "pair": "0.5km_NS",
+        "haversine_km": 0.5,
+        "wgs84_geod_km": 0.4995,
+        "rel_diff_pct": 0.1008
+      },
+      {
+        "pair": "3.5km_NS",
+        "haversine_km": 3.5,
+        "wgs84_geod_km": 3.49647,
+        "rel_diff_pct": 0.101
+      },
+      {
+        "pair": "3.5km_EW",
+        "haversine_km": 3.5,
+        "wgs84_geod_km": 3.50928,
+        "rel_diff_pct": -0.2646
+      },
+      {
+        "pair": "100km_NS",
+        "haversine_km": 100.07543,
+        "wgs84_geod_km": 99.97383,
+        "rel_diff_pct": 0.1016
+      }
+    ],
+    "west_of_72W_events_count": 7,
+    "west_of_72W_utm19_vs_utm18": [
+      {
+        "event_id": "EVT-20231214-4053S-7215W-62baa510",
+        "centroid_lon": -72.14655,
+        "utm19s_km2": 0.439,
+        "utm18s_km2": 0.4388,
+        "rel_diff_pct": 0.0311
+      },
+      {
+        "event_id": "EVT-20240130-4294S-7214W-8233f8ad",
+        "centroid_lon": -72.13702,
+        "utm19s_km2": 0.439,
+        "utm18s_km2": 0.4388,
+        "rel_diff_pct": 0.0269
+      },
+      {
+        "event_id": "EVT-20241008-3959S-7226W-918d5a8f",
+        "centroid_lon": -72.26047,
+        "utm19s_km2": 0.439,
+        "utm18s_km2": 0.4387,
+        "rel_diff_pct": 0.0568
+      },
+      {
+        "event_id": "EVT-20241030-4299S-7215W-6c2daf8e",
+        "centroid_lon": -72.14876,
+        "utm19s_km2": 0.439,
+        "utm18s_km2": 0.4388,
+        "rel_diff_pct": 0.0292
+      },
+      {
+        "event_id": "EVT-20241030-4302S-7208W-b785ad24",
+        "centroid_lon": -72.081125,
+        "utm19s_km2": 0.7446,
+        "utm18s_km2": 0.7445,
+        "rel_diff_pct": 0.0159
+      },
+      {
+        "event_id": "EVT-20241031-4291S-7229W-1437c71d",
+        "centroid_lon": -72.29217,
+        "utm19s_km2": 0.439,
+        "utm18s_km2": 0.4387,
+        "rel_diff_pct": 0.0575
+      },
+      {
+        "event_id": "EVT-20251125-4300S-7212W-a20cb793",
+        "centroid_lon": -72.12222,
+        "utm19s_km2": 0.439,
+        "utm18s_km2": 0.4388,
+        "rel_diff_pct": 0.024
+      }
+    ],
+    "global_portability_utm19s_california_km2_expected_0_7854": 0.7804,
+    "global_portability_utm19s_australia_km2_expected_0_7854": 0.7804
+  },
+  "geoparquet_and_postgis": {
+    "geoparquet_metadata": {
+      "detections.parquet": {
+        "geoparquet_version": "1.1.0",
+        "primary_column": "geometry",
+        "has_covering_bbox": false
+      },
+      "fire_events.parquet": {
+        "geoparquet_version": "1.1.0",
+        "primary_column": "geometry",
+        "has_covering_bbox": false
+      }
+    },
+    "postgis_parity": {
+      "reachable": true,
+      "matched_events": 158,
+      "max_km2_diff_pq_vs_pg": 0.0,
+      "pg_all_valid": true
+    }
+  }
+}

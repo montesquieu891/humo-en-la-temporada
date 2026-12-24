@@ -1,0 +1,138 @@
+{
+  "historical": {
+    "v1_0_0": {
+      "detections": 17672,
+      "events_total": 158,
+      "events_canonical": 140,
+      "events_merged": 18,
+      "merges": 18,
+      "tiers_canonical": {
+        "single_detection_unconfirmed": 68,
+        "confirmed_wildfire": 39,
+        "probable_wildfire": 25,
+        "static_or_volcanic": 5,
+        "low_confidence_anomaly": 3
+      },
+      "sum_detection_count_all_rows": 17760,
+      "sum_frp_all_rows": 413641.02,
+      "sum_envelope_km2_canonical": 1756.62,
+      "villarrica_events_within_10km": 15,
+      "villarrica_tiers": {
+        "static_or_volcanic": 5,
+        "single_detection_unconfirmed": 5,
+        "confirmed_wildfire": 5
+      }
+    },
+    "v1_1_0": {
+      "detections": 17672,
+      "events_total": 164,
+      "events_canonical": 142,
+      "events_merged": 22,
+      "merges": 22,
+      "tiers_canonical": {
+        "thermal_detection": 71,
+        "probable_wildfire": 37,
+        "suspected_wildfire": 26,
+        "volcanic_or_persistent_source": 5,
+        "unclassified": 2,
+        "other_thermal_anomaly": 1
+      },
+      "sum_detection_count_all_rows": 17672,
+      "sum_frp_all_rows": 412159.6,
+      "sum_envelope_km2_canonical": 1485.25,
+      "max_geom_vs_reported_area_rel_diff": 0.000288,
+      "villarrica_events_within_10km": 5,
+      "villarrica_tiers": {
+        "volcanic_or_persistent_source": 5
+      }
+    },
+    "changes": {
+      "events_in_both": 0,
+      "events_only_in_v1_0_0": 158,
+      "events_only_in_v1_1_0": 164,
+      "bucket_artifact_EVT_20251118_4217S_7142W_41f3c923": [
+        {
+          "event_id": "EVT-20251118-4217S-7142W-41f3c923",
+          "in_v1_0_0": true,
+          "in_v1_1_0": false,
+          "status_v1_0": "closed",
+          "status_v1_1": "",
+          "tier_v1_0": "confirmed_wildfire",
+          "tier_v1_1": "",
+          "det_v1_0": 24,
+          "det_v1_1": 0,
+          "overpass_v1_0": 2,
+          "overpass_v1_1": 0,
+          "frp_v1_0": 61.24,
+          "frp_v1_1": 0.0,
+          "km2_v1_0": 5.2111,
+          "km2_v1_1": 0.0,
+          "v1_0_detections_mapped_to_v1_1": "",
+          "v1_1_detections_came_from_v1_0": ""
+        }
+      ],
+      "esquel_EVT_20260220_4317S_7166W_b38d2321": [
+        {
+          "event_id": "EVT-20260220-4317S-7166W-b38d2321",
+          "in_v1_0_0": true,
+          "in_v1_1_0": false,
+          "status_v1_0": "cooling",
+          "status_v1_1": "",
+          "tier_v1_0": "confirmed_wildfire",
+          "tier_v1_1": "",
+          "det_v1_0": 26,
+          "det_v1_1": 0,
+          "overpass_v1_0": 4,
+          "overpass_v1_1": 0,
+          "frp_v1_0": 167.8,
+          "frp_v1_1": 0.0,
+          "km2_v1_0": 5.652,
+          "km2_v1_1": 0.0,
+          "v1_0_detections_mapped_to_v1_1": "",
+          "v1_1_detections_came_from_v1_0": ""
+        }
+      ]
+    }
+  },
+  "multisensor_pilot": {
+    "v1_0_0": {
+      "detections": 1605,
+      "events_total": 4,
+      "events_canonical": 3,
+      "events_merged": 1,
+      "merges": 1,
+      "tiers_canonical": {
+        "confirmed_wildfire": 2,
+        "static_or_volcanic": 1
+      },
+      "sum_detection_count_all_rows": 1606,
+      "sum_frp_all_rows": 49527.39,
+      "sum_envelope_km2_canonical": 150.62,
+      "villarrica_events_within_10km": 0,
+      "villarrica_tiers": {}
+    },
+    "v1_1_0": {
+      "detections": 1605,
+      "events_total": 3,
+      "events_canonical": 2,
+      "events_merged": 1,
+      "merges": 1,
+      "tiers_canonical": {
+        "probable_wildfire": 2
+      },
+      "sum_detection_count_all_rows": 1605,
+      "sum_frp_all_rows": 49509.29,
+      "sum_envelope_km2_canonical": 154.76,
+      "max_geom_vs_reported_area_rel_diff": 1e-06,
+      "villarrica_events_within_10km": 0,
+      "villarrica_tiers": {}
+    },
+    "changes": {
+      "events_in_both": 2,
+      "events_only_in_v1_0_0": 2,
+      "events_only_in_v1_1_0": 1,
+      "bucket_artifact_EVT_20251118_4217S_7142W_41f3c923": [],
+      "esquel_EVT_20260220_4317S_7166W_b38d2321": []
+    }
+  }
+}

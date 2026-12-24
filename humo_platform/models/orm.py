@@ -1,0 +1,156 @@
+"""SQLAlchemy 2.0 ORM models with dual PostGIS (PostgreSQL) / WKT (SQLite) support."""
+from __future__ import annotations
+
+from datetime import datetime
+from typing import Optional
+
+from geoalchemy2 import Geometry
+from sqlalchemy import DateTime, Float, ForeignKey, Integer, String, Text
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
+
+
+class Base(DeclarativeBase):
+    pass
+
+
+# Text base avoids SpatiaLite RecoverGeometryColumn DDL hooks on plain SQLite,
+# while compiling to native PostGIS Geometry(POINT/MULTIPOLYGON, 4326) with GiST indexes on PostgreSQL.
+PointGeom = Text().with_variant(Geometry("POINT", srid=4326, spatial_index=True), "postgresql")
+MultiPolygonGeom = Text().with_variant(Geometry("MULTIPOLYGON", srid=4326, spatial_index=True), "postgresql")
+
+
+class IngestionRunORM(Base):
+    __tablename__ = "ingestion_runs"
+
+    run_id: Mapped[str] = mapped_column(String, primary_key=True)
+    started_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    finished_at_utc: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
+    status: Mapped[str] = mapped_column(String, nullable=False)
+    mode: Mapped[str] = mapped_column(String, nullable=False)
+    sources_json: Mapped[str] = mapped_column(Text, nullable=False)
+    bbox: Mapped[str] = mapped_column(String, nullable=False)
+    records_fetched: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    records_inserted: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    records_updated: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    records_deduplicated: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    records_superseded: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    engine_version: Mapped[str] = mapped_column(String, nullable=False)
+    config_hash: Mapped[str] = mapped_column(String, nullable=False)
+    error_message: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+
+
+class DetectionORM(Base):
+    __tablename__ = "detections"
+
+    detection_uid: Mapped[str] = mapped_column(String, primary_key=True)
+    run_id: Mapped[str] = mapped_column(String, ForeignKey("ingestion_runs.run_id"), nullable=False)
+    source_product: Mapped[str] = mapped_column(String, nullable=False)
+    sensor_family: Mapped[str] = mapped_column(String, nullable=False)
+    satellite: Mapped[str] = mapped_column(String, nullable=False)
+    instrument: Mapped[str] = mapped_column(String, nullable=False)
+    processing_tier: Mapped[str] = mapped_column(String, nullable=False)
+    version: Mapped[str] = mapped_column(String, nullable=False)
+    latitude: Mapped[float] = mapped_column(Float, nullable=False)
+    longitude: Mapped[float] = mapped_column(Float, nullable=False)
+    geom: Mapped[str] = mapped_column(PointGeom, nullable=False)
+    acq_date: Mapped[str] = mapped_column(String, nullable=False)
+    acq_time_hhmm: Mapped[str] = mapped_column(String, nullable=False)
+    acq_datetime_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, index=True)
+    acq_datetime_local: Mapped[str] = mapped_column(String, nullable=False)
+    brightness_primary_k: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    brightness_secondary_k: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    frp_mw: Mapped[float] = mapped_column(Float, nullable=False)
+    scan_km: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    track_km: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    footprint_radius_km: Mapped[float] = mapped_column(Float, nullable=False)
+    daynight: Mapped[str] = mapped_column(String, nullable=False)
+    confidence_raw: Mapped[str] = mapped_column(String, nullable=False)
+    confidence_tier: Mapped[str] = mapped_column(String, nullable=False)
+    firms_type: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
+    source_class: Mapped[str] = mapped_column(String, nullable=False, index=True)
+    superseded_by: Mapped[Optional[str]] = mapped_column(String, nullable=True, index=True)
+    raw_file_or_url: Mapped[str] = mapped_column(Text, nullable=False)
+    raw_metadata_json: Mapped[str] = mapped_column(Text, nullable=False, default="{}")
+    ingested_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+
+
+class FireEventORM(Base):
+    __tablename__ = "fire_events"
+
+    event_id: Mapped[str] = mapped_column(String, primary_key=True)
+    event_uuid: Mapped[str] = mapped_column(String, nullable=False, unique=True)
+    lifecycle_status: Mapped[str] = mapped_column(String, nullable=False, index=True)
+    evidence_tier: Mapped[str] = mapped_column(String, nullable=False)
+    thermal_persistence_tier: Mapped[str] = mapped_column(String, nullable=False, default="single_detection")
+    external_confirmation_status: Mapped[str] = mapped_column(String, nullable=False, default="unverified")
+    external_evidence_json: Mapped[str] = mapped_column(Text, nullable=False, default="[]")
+    canonical_event_id: Mapped[Optional[str]] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=True)
+    first_seen_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    last_seen_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, index=True)
+    duration_hours: Mapped[float] = mapped_column(Float, nullable=False)
+    detection_count: Mapped[int] = mapped_column(Integer, nullable=False)
+    active_detection_count: Mapped[int] = mapped_column(Integer, nullable=False)
+    pre_merge_detection_count: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
+    pre_merge_frp_total_mw: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    overpass_count: Mapped[int] = mapped_column(Integer, nullable=False)
+    sensor_count: Mapped[int] = mapped_column(Integer, nullable=False)
+    sensors_json: Mapped[str] = mapped_column(Text, nullable=False)
+    nominal_high_count: Mapped[int] = mapped_column(Integer, nullable=False)
+    low_conf_count: Mapped[int] = mapped_column(Integer, nullable=False)
+    frp_total_mw: Mapped[float] = mapped_column(Float, nullable=False)
+    frp_max_mw: Mapped[float] = mapped_column(Float, nullable=False)
+    frp_mean_mw: Mapped[float] = mapped_column(Float, nullable=False)
+    frp_max_overpass_sum_mw: Mapped[float] = mapped_column(Float, nullable=False, default=0.0)
+    centroid_lat: Mapped[float] = mapped_column(Float, nullable=False)
+    centroid_lon: Mapped[float] = mapped_column(Float, nullable=False)
+    centroid_geom: Mapped[str] = mapped_column(PointGeom, nullable=False)
+    thermal_envelope_geom: Mapped[str] = mapped_column(MultiPolygonGeom, nullable=False)
+    thermal_envelope_km2: Mapped[float] = mapped_column(Float, nullable=False)
+    area_projection_epsg: Mapped[int] = mapped_column(Integer, nullable=False, default=32719)
+    geometry_semantics: Mapped[str] = mapped_column(String, nullable=False)
+    geometry_representation: Mapped[str] = mapped_column(String, nullable=False, default="multipolygon_sensor_footprint_union")
+    nearest_locality_name: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    nearest_locality_km: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    uncertainty_flags_json: Mapped[str] = mapped_column(Text, nullable=False)
+    corroboration_flags_json: Mapped[str] = mapped_column(Text, nullable=False, default="[]")
+    classification_rationale_json: Mapped[str] = mapped_column(Text, nullable=False, default="{}")
+    engine_version: Mapped[str] = mapped_column(String, nullable=False)
+    updated_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+
+
+class EventDetectionLinkORM(Base):
+    __tablename__ = "event_detection_links"
+
+    detection_uid: Mapped[str] = mapped_column(String, ForeignKey("detections.detection_uid"), primary_key=True)
+    initial_event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False)
+    current_event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False, index=True)
+    associated_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    association_distance_km: Mapped[float] = mapped_column(Float, nullable=False)
+    time_since_prev_hours: Mapped[float] = mapped_column(Float, nullable=False)
+    association_reason: Mapped[str] = mapped_column(String, nullable=False)
+
+
+class EventMergeORM(Base):
+    __tablename__ = "event_merges"
+
+    merge_id: Mapped[str] = mapped_column(String, primary_key=True)
+    merged_event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False)
+    canonical_event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False)
+    merged_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    trigger_detection_uid: Mapped[str] = mapped_column(String, ForeignKey("detections.detection_uid"), nullable=False)
+    merge_distance_km: Mapped[float] = mapped_column(Float, nullable=False)
+    reason: Mapped[str] = mapped_column(String, nullable=False)
+
+
+class EventSnapshotORM(Base):
+    __tablename__ = "event_snapshots"
+
+    snapshot_id: Mapped[str] = mapped_column(String, primary_key=True)
+    event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False, index=True)
+    run_id: Mapped[str] = mapped_column(String, ForeignKey("ingestion_runs.run_id"), nullable=False)
+    captured_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    lifecycle_status: Mapped[str] = mapped_column(String, nullable=False)
+    evidence_tier: Mapped[str] = mapped_column(String, nullable=False)
+    detection_count: Mapped[int] = mapped_column(Integer, nullable=False)
+    frp_total_mw: Mapped[float] = mapped_column(Float, nullable=False)
+    thermal_envelope_km2: Mapped[float] = mapped_column(Float, nullable=False)

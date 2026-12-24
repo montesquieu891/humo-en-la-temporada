@@ -1,0 +1,61 @@
+﻿=== GIT BASELINE ===
+main
+d216d8f Informe con gráficos: lo hecho, resultados, conclusiones y apuestas
+994a25c Fuentes abiertas: Parques solo por región y CEP hasta nov-2023; sin efectos
+32d80db Pre-registro y script de validación con fuentes abiertas (Parques, CEP, OEDE)
+d0fdcf2 Test pre-registrado Alerces 2025: no superado (tendencias previas rechazadas)
+fb4dfd0 Muestra final de Maps con el crédito restante: 75 fichas elegibles
+## main...origin/main
+?? AUDITORIA_INTEGRAL.md
+?? DATA_INVENTORY.md
+?? Dockerfile
+?? METHODOLOGY_AUDIT.md
+?? PRODUCT_OPPORTUNITIES.md
+?? VALIDATION_ROADMAP.md
+?? audit/
+?? "data/estadisiticas sobre bariloche/"
+?? "data/estadisticas sobre el hoyo/"
+?? data/insumos/
+?? data/platform/
+?? data/processed/alerces_maps_cobertura_ventanas_2026.csv
+?? data/processed/brecha_ingresos_esquel_2026.csv
+?? data/processed/esquel_escenarios_escala_ciudad.csv
+?? data/processed/esquel_escenarios_tarifa_bahia_rosales.csv
+?? data/processed/esquel_ocupacion_historica.csv
+?? data/processed/esquel_ocupacion_mensual_2025_2026.csv
+?? data/processed/estudio_turismo/
+?? docker-compose.yml
+?? docs/brecha_ingresos_esquel_2026.md
+?? docs/comparacion_historica_turismo_esquel.md
+?? docs/contraste_turistico_el_hoyo_bariloche.md
+?? docs/estudio_impacto_turistico.md
+?? docs/figs/actividad_turistica_verano_2026.png
+?? docs/figs/esquel_ocupacion_historica_verano.png
+?? docs/figs/proximidad_turismo_2026.png
+?? docs/pedidos_datos_impacto_turistico.md
+?? docs/platform/
+?? docs/proximidad_turismo_2026.md
+?? humo_platform.egg-info/
+?? humo_platform/
+?? migrations/
+?? pyproject.toml
+?? src/brecha_ingresos_esquel.py
+?? src/estudio_turismo.py
+?? src/proximidad_turismo.py
+?? tests/
+
+=== POSTGIS humo ROW COUNTS ===
+{'ingestion_runs': 2, 'detections': 17672, 'fire_events': 158, 'event_detection_links': 17672, 'event_merges': 18, 'event_snapshots': 316}
+
+=== DERIVED v1.0.0 INVENTORY ===
+
+Name                           Length
+----                           ------
+detections.parquet            1271022
+event_detection_links.parquet  559043
+event_merges.parquet             7243
+fire_events.parquet            233676
+legacy_comparison.json           5590
+manifest.json                    1017
+
+

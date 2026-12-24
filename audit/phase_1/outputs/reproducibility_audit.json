@@ -1,0 +1,231 @@
+{
+  "generated_at_utc": "2026-12-24T19:40:39.996750+00:00",
+  "clean_room_reproducibility": {
+    "run_a_1": {
+      "run_id": "RUN-20261224T194041Z-7c32f78d",
+      "mode": "historical_backfill",
+      "records_fetched": 17676,
+      "records_inserted": 17672,
+      "records_deduplicated": 4,
+      "records_superseded_nrt": 0,
+      "events_total": 158,
+      "events_canonical": 140,
+      "merges_total": 18,
+      "export_dir": "audit\\phase_1\\tmp\\repro_a\\platform\\derived\\vrepro-a"
+    },
+    "run_a_2_idempotent": {
+      "run_id": "RUN-20261224T194115Z-21fddf0d",
+      "mode": "historical_backfill",
+      "records_fetched": 17676,
+      "records_inserted": 0,
+      "records_deduplicated": 17676,
+      "records_superseded_nrt": 0,
+      "events_total": 158,
+      "events_canonical": 140,
+      "merges_total": 18,
+      "export_dir": null
+    },
+    "run_b_1": {
+      "run_id": "RUN-20261224T194138Z-93f4737e",
+      "mode": "historical_backfill",
+      "records_fetched": 17676,
+      "records_inserted": 17672,
+      "records_deduplicated": 4,
+      "records_superseded_nrt": 0,
+      "events_total": 158,
+      "events_canonical": 140,
+      "merges_total": 18,
+      "export_dir": "audit\\phase_1\\tmp\\repro_b\\platform\\derived\\vrepro-b"
+    },
+    "event_snapshots_after_run1": 158,
+    "event_snapshots_after_run2": 316,
+    "parquet_sha256_comparison": {
+      "detections.parquet": {
+        "repro_a_sha256": "74a24f88d0ba1741237f11712b23b4a73e7db690c69bd811f3fe04276fc77930",
+        "repro_b_sha256": "a8c8929c622d2ccac51387018efed09d0ce53114cad08d26853fc38641da1795",
+        "prod_v1_0_0_sha256": "29a43cead5fe135a7bce6cb089b84ed5e841f983994e81b3819ddc99dde17b9e",
+        "byte_identical_a_vs_b": false,
+        "byte_identical_a_vs_prod": false
+      },
+      "fire_events.parquet": {
+        "repro_a_sha256": "331746d52306361eff68f9e014c5552134f811eae9891cebb5fb768f3070036e",
+        "repro_b_sha256": "83326433469d6dd26d28efdc772ef81f0bc64357c92fb5f4ea25154b468eee63",
+        "prod_v1_0_0_sha256": "11cb51c60d9395033dec4acf5407df269ff73d78a31a1f147c48c1a20e2275b8",
+        "byte_identical_a_vs_b": false,
+        "byte_identical_a_vs_prod": false
+      },
+      "event_detection_links.parquet": {
+        "repro_a_sha256": "c0bbe1aad5ab0b80509202d3db617493ca6fb922362c28f41aacb17c3e78806f",
+        "repro_b_sha256": "c0bbe1aad5ab0b80509202d3db617493ca6fb922362c28f41aacb17c3e78806f",
+        "prod_v1_0_0_sha256": "8dfc51ad13ed21c399794e9579872d7309e83176f6a86a0bb1317d377f447527",
+        "byte_identical_a_vs_b": true,
+        "byte_identical_a_vs_prod": false
+      },
+      "event_merges.parquet": {
+        "repro_a_sha256": "b77c0135e53cafe6d2dde6d2f4002e5b4ec5cbf46c39cb4c0955f4c994a76b81",
+        "repro_b_sha256": "b77c0135e53cafe6d2dde6d2f4002e5b4ec5cbf46c39cb4c0955f4c994a76b81",
+        "prod_v1_0_0_sha256": "4195016d624b67218c24172ab12a13433bdcbf2e8326069a4d374bbefa790932",
+        "byte_identical_a_vs_b": true,
+        "byte_identical_a_vs_prod": false
+      }
+    },
+    "semantic_equal_a_vs_b": true,
+    "semantic_equal_a_vs_prod_v1_0_0": true,
+    "lifecycle_equal_a_vs_prod_v1_0_0": true
+  },
+  "late_arrival_and_provider_corrections": {
+    "late_arrival_experiment": {
+      "run1_event_id": "EVT-20250221-4291S-7161W-5143d17d",
+      "run2_db_event_ids": [
+        "EVT-20250220-4290S-7160W-38974c7b",
+        "EVT-20250221-4291S-7161W-5143d17d"
+      ],
+      "run2_db_events_count": 2,
+      "run2_db_merges_count": 0,
+      "run2_db_e2_lifecycle_status": "candidate",
+      "run2_db_e2_canonical_event_id": null,
+      "run2_db_e2_active_detection_count": 1,
+      "run2_db_links_to_e2": 0,
+      "run2_geoparquet_events_count": 1,
+      "run2_geoparquet_dangling_initial_event_ids": [
+        "EVT-20250221-4291S-7161W-5143d17d"
+      ]
+    },
+    "provider_correction_experiment": {
+      "same_uid_corrected_frp_inserted": 0,
+      "same_uid_frp_in_db": 10.0,
+      "same_uid_type_in_db": 0,
+      "shifted_1m_inserted": 1,
+      "total_detections_after_1m_shift": 2,
+      "total_frp_after_1m_shift": 160.0
+    }
+  },
+  "live_postgis_readonly": {
+    "reachable": true,
+    "runs": [
+      {
+        "run_id": "RUN-20261224T180124Z-bfee7871",
+        "mode": "historical_backfill",
+        "status": "completed",
+        "records_fetched": 17676,
+        "records_inserted": 17672,
+        "records_deduplicated": 4,
+        "records_superseded": 0
+      },
+      {
+        "run_id": "RUN-20261224T180215Z-155852e9",
+        "mode": "historical_backfill",
+        "status": "completed",
+        "records_fetched": 17676,
+        "records_inserted": 0,
+        "records_deduplicated": 17676,
+        "records_superseded": 0
+      }
+    ],
+    "table_counts": {
+      "ingestion_runs": 2,
+      "detections": 17672,
+      "fire_events": 158,
+      "event_detection_links": 17672,
+      "event_merges": 18,
+      "event_snapshots": 316
+    },
+    "indexes": [
+      {
+        "tablename": "detections",
+        "indexname": "detections_pkey",
+        "indexdef": "CREATE UNIQUE INDEX detections_pkey ON public.detections USING btree (detection_uid)"
+      },
+      {
+        "tablename": "detections",
+        "indexname": "ix_detections_acq_dt",
+        "indexdef": "CREATE INDEX ix_detections_acq_dt ON public.detections USING btree (acq_datetime_utc)"
+      },
+      {
+        "tablename": "detections",
+        "indexname": "ix_detections_geom",
+        "indexdef": "CREATE INDEX ix_detections_geom ON public.detections USING gist (geom)"
+      },
+      {
+        "tablename": "detections",
+        "indexname": "ix_detections_source_class",
+        "indexdef": "CREATE INDEX ix_detections_source_class ON public.detections USING btree (source_class)"
+      },
+      {
+        "tablename": "detections",
+        "indexname": "ix_detections_superseded",
+        "indexdef": "CREATE INDEX ix_detections_superseded ON public.detections USING btree (superseded_by)"
+      },
+      {
+        "tablename": "event_detection_links",
+        "indexname": "event_detection_links_pkey",
+        "indexdef": "CREATE UNIQUE INDEX event_detection_links_pkey ON public.event_detection_links USING btree (detection_uid)"
+      },
+      {
+        "tablename": "event_detection_links",
+        "indexname": "ix_links_current_event",
+        "indexdef": "CREATE INDEX ix_links_current_event ON public.event_detection_links USING btree (current_event_id)"
+      },
+      {
+        "tablename": "event_merges",
+        "indexname": "event_merges_pkey",
+        "indexdef": "CREATE UNIQUE INDEX event_merges_pkey ON public.event_merges USING btree (merge_id)"
+      },
+      {
+        "tablename": "event_snapshots",
+        "indexname": "event_snapshots_pkey",
+        "indexdef": "CREATE UNIQUE INDEX event_snapshots_pkey ON public.event_snapshots USING btree (snapshot_id)"
+      },
+      {
+        "tablename": "event_snapshots",
+        "indexname": "ix_snapshots_event",
+        "indexdef": "CREATE INDEX ix_snapshots_event ON public.event_snapshots USING btree (event_id)"
+      },
+      {
+        "tablename": "fire_events",
+        "indexname": "fire_events_event_uuid_key",
+        "indexdef": "CREATE UNIQUE INDEX fire_events_event_uuid_key ON public.fire_events USING btree (event_uuid)"
+      },
+      {
+        "tablename": "fire_events",
+        "indexname": "fire_events_pkey",
+        "indexdef": "CREATE UNIQUE INDEX fire_events_pkey ON public.fire_events USING btree (event_id)"
+      },
+      {
+        "tablename": "fire_events",
+        "indexname": "ix_fire_events_centroid_geom",
+        "indexdef": "CREATE INDEX ix_fire_events_centroid_geom ON public.fire_events USING gist (centroid_geom)"
+      },
+      {
+        "tablename": "fire_events",
+        "indexname": "ix_fire_events_envelope_geom",
+        "indexdef": "CREATE INDEX ix_fire_events_envelope_geom ON public.fire_events USING gist (thermal_envelope_geom)"
+      },
+      {
+        "tablename": "fire_events",
+        "indexname": "ix_fire_events_last_seen",
+        "indexdef": "CREATE INDEX ix_fire_events_last_seen ON public.fire_events USING btree (last_seen_utc)"
+      },
+      {
+        "tablename": "fire_events",
+        "indexname": "ix_fire_events_status",
+        "indexdef": "CREATE INDEX ix_fire_events_status ON public.fire_events USING btree (lifecycle_status)"
+      },
+      {
+        "tablename": "ingestion_runs",
+        "indexname": "ingestion_runs_pkey",
+        "indexdef": "CREATE UNIQUE INDEX ingestion_runs_pkey ON public.ingestion_runs USING btree (run_id)"
+      },
+      {
+        "tablename": "spatial_ref_sys",
+        "indexname": "spatial_ref_sys_pkey",
+        "indexdef": "CREATE UNIQUE INDEX spatial_ref_sys_pkey ON public.spatial_ref_sys USING btree (srid)"
+      }
+    ],
+    "geom_check": {
+      "n_all": 158,
+      "n_valid": 158,
+      "n_empty": 0
+    }
+  }
+}

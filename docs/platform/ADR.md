@@ -1,0 +1,55 @@
+# Registro de Decisiones de Arquitectura (`ADR.md`)
+
+## ADR-001: Ingesta FIRMS Multisensor con Conservación Cross-Satélite
+- **Decisión:** Soportar VIIRS (`S-NPP`, `NOAA-20`, `NOAA-21`) y `MODIS` (`SP` y `NRT`) en ventanas ≤5 días, conservando detecciones simultáneas de distintos satélites.
+- **Motivo:** Un único satélite (S-NPP) sufre huecos por nubosidad y pasada única. La corroboración multi-satélite aumenta las pasadas observadas (`overpass_count`) y permite validar eventos pequeños rápidamente.
+
+## ADR-002: Asociación Espacio-Temporal Persistente vs. DBSCAN por Lotes
+- **Decisión:** Reemplazar `DBSCAN(eps=2 km, 3 d)` por asociación cronológica incremental con radio adaptativo `3,5 km + footprint_radius_km`, ventana `120 h` (5 días), IDs estables y linaje de fusiones (`event_merges`).
+- **Motivo:** DBSCAN renumeraba eventos en cada corrida y fragmentaba mega-incendios (ej. PN Nahuel Huapi 2024–25 en 9 piezas). El nuevo asociador garantiza equivalencia `batch == incremental` y estabilidad de IDs.
+
+## ADR-003: Eliminación del Umbral Arbitrario `>=50` Detecciones
+- **Decisión:** Conservar todos los eventos (incluyendo 1 detección) y clasificarlos por `evidence_tier` + `uncertainty_flags`.
+- **Motivo:** El corte legacy `>=50` descartó 41 de 61 clusters, ocultando incendios reales (ej. rebrote de Esquel el 24/02/2026 y focos de 1.300–1.800 MW).
+
+## ADR-004: Semántica Explícita de Envolvente Térmica vs. Área Quemada
+- **Decisión:** Etiquetar toda geometría de eventos como `thermal_detection_envelope_not_burned_area` y calcular el área de la unión de huellas en UTM 19S (`EPSG:32719`), en lugar de usar un convex hull inflado como área.
+- **Motivo:** Evitar confundir anomalías térmicas con hectáreas quemadas reales hasta integrar Sentinel-2 (dNBR) en una fase posterior.
+
+## ADR-005: Persistencia Dual PostGIS + GeoParquet 1.1 Versionado
+- **Decisión:** Usar PostgreSQL+PostGIS para el registro operativo transaccional y GeoParquet 1.1 (`data/platform/derived/v{tag}/`) con `manifest.json` SHA-256 para snapshots analíticos inmutables.
+- **Motivo:** PostGIS habilita consultas espaciales (`GIST`, `ST_DWithin`) e idempotencia transaccional; GeoParquet garantiza portabilidad analítica y reproducibilidad versionada.
+
+## ADR-006: Reconciliación NRT → SP con Trazabilidad
+- **Decisión:** Cuando llega una detección `SP` del mismo satélite/instrumento dentro de `±120 s` y `≤0,45 km` de una `NRT`, marcar `superseded_by` en la `NRT` sin borrarla.
+- **Motivo:** Evita doble conteo manteniendo auditoría completa de qué se observó en tiempo casi real.
+
+## ADR-007: Aislamiento Estricto de los Análisis Históricos Originales
+- **Decisión:** Todo código nuevo vive en `humo_platform/`, `migrations/`, `tests/`, `data/platform/` y `docs/platform/`. No se modifica `src/`, `data/raw/`, `data/processed/` ni `docs/*.md`.
+- **Motivo:** Preservar integridad probatoria de los entregables históricos y de auditoría.
+
+## ADR-008: Ausencia de `docs/product/` en el Repositorio
+- **Decisión:** Registrar explícitamente que el directorio `docs/product/` mencionado en el prompt no existe en el repositorio local ni en `origin/main`.
+- **Motivo:** Ninguna especificación se inventó; el diseño de Fase 1 se ancló en la auditoría integral verificada y en los requisitos explícitos de Fase 1.
+
+---
+
+## ADR-009: Separación de Persistencia Térmica y Confirmación Externa (Reemplaza taxonomía de `ADR-003`)
+- **Decisión (Phase 1.1):** Reemplazar la etiqueta `confirmed_wildfire` basada en heurísticas internas por una taxonomía de 7 niveles (`externally_confirmed_wildfire`, `probable_wildfire`, `suspected_wildfire`, `thermal_detection`, `volcanic_or_persistent_source`, `other_thermal_anomaly`, `unclassified`) acompañada de `thermal_persistence_tier`, `external_confirmation_status` y `external_evidence_json`.
+- **Motivo:** Auditoría `AUD-001` y `AUD-010` demostraron que sin validación externa (SNMF/APN/Sentinel-2) no puede afirmarse confirmación de incendio ni aislar actividad volcánica solo mediante `firms_type`.
+
+## ADR-010: Envolvente `MultiPolygon` Exacta de Área Equivalente y UTM Dinámico (Refina `ADR-004`)
+- **Decisión (Phase 1.1):** Almacenar `thermal_envelope_geom` como `GEOMETRY(MultiPolygon, 4326)` proyectado en la zona UTM local (`choose_local_utm_epsg`) o AEQD en el antimeridiano, eliminando el fallback a `ConvexHull` y el piso artificial de `0,375 km` (reemplazado por radio circular de área equivalente `sqrt(scan * track / pi)`).
+- **Motivo:** Auditoría `AUD-002`, `AUD-009` y `AUD-013` demostraron discrepancias de hasta `5,86×` entre polígono almacenado y `thermal_envelope_km2`, inflación de `3,12×` en VIIRS nadir y colapso en antimeridiano.
+
+## ADR-011: Reconciliación Simétrica 1-a-1 `NRT ↔ SP` y Actualización de Proveedor (Refina `ADR-006`)
+- **Decisión (Phase 1.1):** Utilizar emparejamiento bipartito óptimo 1-a-1 (`linear_sum_assignment`) por `(canonical_satellite, instrument)` independiente del orden de llegada, más actualización controlada (`records_updated`) cuando el proveedor corrige atributos sobre el mismo `detection_uid`.
+- **Motivo:** Auditoría `AUD-005` y `AUD-008` demostraron pérdida 1-a-muchos en frentes densos NRT, asimetría en orden `SP→NRT`, fallas por alias (`N20` vs `NOAA-20`) y descarte silencioso de correcciones.
+
+## ADR-012: Conteo Continuo de Pasadas y Gating Temporal por Detección (Refina `ADR-002`)
+- **Decisión (Phase 1.1):** Reemplazar el bucket fijo de 10 minutos (`hhmm[:3]`) por agrupación continua por `(satellite, instrument)` con brecha `<= 30 min`, aplicar `max_gap_hours` por detección individual (evitando absorción por píxeles apagados) y garantizar cierre transitivo + cero doble conteo en filas `merged`.
+- **Motivo:** Auditoría `AUD-004` y `AUD-006/b/c`.
+
+## ADR-013: Reconciliación Transaccional de Llegadas Tardías y Hash de Contenido Determinista
+- **Decisión (Phase 1.1):** Materializar eventos desplazados por llegadas tardías como `lifecycle_status='merged'` con `EventMergeRecord` dentro de una única transacción atómica, omitir `event_snapshots` en corridas idempotentes sin cambios, y registrar `content_sha256` determinista en `manifest.json`.
+- **Motivo:** Auditoría `AUD-003` y `AUD-011`.

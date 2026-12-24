@@ -1,0 +1,37 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: humo_postgis
+    environment:
+      POSTGRES_USER: ${HUMO_DB_USER:-humo}
+      POSTGRES_PASSWORD: ${HUMO_DB_PASSWORD:-humo_dev_password}
+      POSTGRES_DB: ${HUMO_DB_NAME:-humo}
+    ports:
+      - "${HUMO_PG_PORT:-5433}:5432"
+    volumes:
+      - humo_pgdata:/var/lib/postgresql/data
+      - ./migrations/001_init_postgis.sql:/docker-entrypoint-initdb.d/001_init_postgis.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${HUMO_DB_USER:-humo} -d ${HUMO_DB_NAME:-humo}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  humo-engine:
+    build: .
+    container_name: humo_engine
+    depends_on:
+      postgis:
+        condition: service_healthy
+    environment:
+      HUMO_DATABASE_URL: postgresql+psycopg://${HUMO_DB_USER:-humo}:${HUMO_DB_PASSWORD:-humo_dev_password}@postgis:5432/${HUMO_DB_NAME:-humo}
+      FIRMS_KEY: ${FIRMS_KEY:-}
+      HUMO_BBOX: ${HUMO_BBOX:--72.3,-43.4,-70.5,-39.4}
+      HUMO_FIRMS_SOURCES: ${HUMO_FIRMS_SOURCES:-VIIRS_SNPP_SP,VIIRS_NOAA20_SP,VIIRS_NOAA21_SP,MODIS_SP}
+      HUMO_DATA_DIR: /app/data/platform
+    volumes:
+      - ./data:/app/data
+      - ./tests:/app/tests:ro
+
+volumes:
+  humo_pgdata:

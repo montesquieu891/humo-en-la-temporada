@@ -1,0 +1,229 @@
+{
+  "generated_at_utc": "2026-12-24T19:39:47.037163+00:00",
+  "quantitative": {
+    "v1_0_0": {
+      "detections_total": 17672,
+      "events_total": 158,
+      "events_canonical": 140,
+      "events_merged": 18,
+      "events_by_tier_canonical": {
+        "single_detection_unconfirmed": 68,
+        "confirmed_wildfire": 39,
+        "probable_wildfire": 25,
+        "static_or_volcanic": 5,
+        "low_confidence_anomaly": 3
+      },
+      "events_by_status_all": {
+        "closed": 135,
+        "merged": 18,
+        "cooling": 3,
+        "candidate": 1,
+        "active": 1
+      },
+      "detections_per_canonical_event_quantiles": {
+        "min": 1.0,
+        "p10": 1.0,
+        "p25": 1.0,
+        "p50": 2.0,
+        "p75": 3.25,
+        "p90": 35.300000000000026,
+        "p95": 302.6999999999994,
+        "max": 4991.0
+      },
+      "frp_detection_mw_quantiles": {
+        "min": 0.0,
+        "p25": 2.42,
+        "p50": 6.685,
+        "p75": 21.36,
+        "p90": 60.58,
+        "p99": 258.77,
+        "max": 599.88
+      },
+      "frp_event_total_mw_quantiles": {
+        "min": 0.32,
+        "p25": 2.625,
+        "p50": 5.72,
+        "p75": 35.403,
+        "p90": 775.562,
+        "max": 135483.13
+      },
+      "detections_by_year_month": {
+        "2023-11": 40,
+        "2023-12": 94,
+        "2024-01": 593,
+        "2024-02": 430,
+        "2024-03": 41,
+        "2024-04": 24,
+        "2024-05": 22,
+        "2024-07": 1,
+        "2024-08": 3,
+        "2024-09": 2,
+        "2024-10": 8,
+        "2024-11": 2,
+        "2024-12": 295,
+        "2025-01": 1931,
+        "2025-02": 4841,
+        "2025-03": 1,
+        "2025-04": 3,
+        "2025-05": 5,
+        "2025-06": 4,
+        "2025-07": 1,
+        "2025-08": 1,
+        "2025-09": 5,
+        "2025-10": 8,
+        "2025-11": 31,
+        "2025-12": 730,
+        "2026-01": 7378,
+        "2026-02": 1176,
+        "2026-03": 2
+      },
+      "detections_by_daynight": {
+        "N": 9700,
+        "D": 7972
+      },
+      "detections_by_confidence_tier": {
+        "nominal": 14939,
+        "high": 1770,
+        "low": 963
+      },
+      "detections_by_source_class": {
+        "presumed_vegetation": 17186,
+        "active_volcano": 329,
+        "offshore_water": 157
+      },
+      "ten_min_bucket_split_events_count": 5,
+      "ten_min_bucket_split_events_upgraded_to_confirmed_from_1_true_pass": [
+        {
+          "event_id": "EVT-20251118-4217S-7142W-41f3c923",
+          "reported_overpass_count": 2,
+          "true_overpass_count_30min": 1,
+          "active_detection_count": 24,
+          "evidence_tier": "confirmed_wildfire"
+        }
+      ]
+    },
+    "v1_0_0_multisensor_pilot": {
+      "detections_total": 1605,
+      "detections_by_source": {
+        "VIIRS_NOAA20_SP": 517,
+        "VIIRS_SNPP_SP": 516,
+        "VIIRS_NOAA21_SP": 447,
+        "MODIS_SP": 125
+      },
+      "detections_by_satellite": {
+        "N20": 517,
+        "N": 516,
+        "N21": 447,
+        "Aqua": 66,
+        "Terra": 59
+      },
+      "events_total": 4,
+      "events_canonical": 3,
+      "events_by_tier_canonical": {
+        "confirmed_wildfire": 2,
+        "static_or_volcanic": 1
+      }
+    }
+  },
+  "recovered_54_summary": {
+    "total_recovered_lt50": 54,
+    "confirmed_count": 29,
+    "probable_count": 25,
+    "villarrica_leakage_count": 5,
+    "possible_reignition_or_split_count": 7,
+    "overpass_10min_bucket_artifact_count": 1,
+    "peri_urban_low_frp_count": 9,
+    "low_obs_le5_count": 41,
+    "high_frp_ge50mw_count": 8,
+    "detections_le_2_count": 23
+  },
+  "villarrica_summary": {
+    "total_events_within_10km": 15,
+    "by_evidence_tier": {
+      "static_or_volcanic": 5,
+      "single_detection_unconfirmed": 5,
+      "confirmed_wildfire": 5
+    },
+    "total_detections_within_10km": 381
+  },
+  "esquel_summary": {
+    "event_id": "EVT-20260220-4317S-7166W-b38d2321",
+    "lifecycle_status": "cooling",
+    "evidence_tier": "confirmed_wildfire",
+    "first_seen_utc": "2026-02-20 05:40:00+00:00",
+    "last_seen_utc": "2026-02-25 05:46:00+00:00",
+    "duration_hours": 120.1,
+    "active_detection_count": 26,
+    "overpass_count": 4,
+    "true_overpass_count_30min": 4,
+    "frp_total_mw": 167.8,
+    "frp_max_mw": 15.02,
+    "frp_mean_mw": 6.454,
+    "thermal_envelope_km2": 5.652,
+    "nearest_locality": "Trevelin",
+    "nearest_locality_km": 16.982,
+    "dist_to_cholila_megafire_centroid_km": 55.64,
+    "days_after_cholila_last_seen": 10.01,
+    "lat_span_deg": 0.01261,
+    "lon_span_deg": 0.04152,
+    "passes": [
+      {
+        "acq_date": "2026-02-20",
+        "acq_time_hhmm": "0540",
+        "count": 2,
+        "frp_sum_mw": 6.46,
+        "frp_max_mw": 3.23,
+        "confidence": {
+          "n": 2
+        },
+        "scan_max": 0.39,
+        "daynight": [
+          "N"
+        ]
+      },
+      {
+        "acq_date": "2026-02-24",
+        "acq_time_hhmm": "0425",
+        "count": 11,
+        "frp_sum_mw": 72.86,
+        "frp_max_mw": 15.02,
+        "confidence": {
+          "n": 10,
+          "h": 1
+        },
+        "scan_max": 0.74,
+        "daynight": [
+          "N"
+        ]
+      },
+      {
+        "acq_date": "2026-02-24",
+        "acq_time_hhmm": "0605",
+        "count": 11,
+        "frp_sum_mw": 86.68,
+        "frp_max_mw": 11.41,
+        "confidence": {
+          "n": 11
+        },
+        "scan_max": 0.5,
+        "daynight": [
+          "N"
+        ]
+      },
+      {
+        "acq_date": "2026-02-25",
+        "acq_time_hhmm": "0546",
+        "count": 2,
+        "frp_sum_mw": 1.8,
+        "frp_max_mw": 0.9,
+        "confidence": {
+          "n": 2
+        },
+        "scan_max": 0.38,
+        "daynight": [
+          "N"
+        ]
+      }
+    ]
+  }
+}

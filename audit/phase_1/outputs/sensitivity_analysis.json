@@ -1,0 +1,200 @@
+[
+  {
+    "base_assoc_km": 1.5,
+    "max_gap_hours": 120.0,
+    "elapsed_sec": 16.62,
+    "events_total": 246,
+    "events_canonical": 154,
+    "merges_total": 92,
+    "recovered_lt50": 59,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 5,
+      "single_detection_unconfirmed": 75,
+      "confirmed_wildfire": 42,
+      "probable_wildfire": 29,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 99.29,
+    "detections_changing_evidence_tier": 25
+  },
+  {
+    "base_assoc_km": 2.0,
+    "max_gap_hours": 120.0,
+    "elapsed_sec": 17.21,
+    "events_total": 200,
+    "events_canonical": 146,
+    "merges_total": 54,
+    "recovered_lt50": 58,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 5,
+      "single_detection_unconfirmed": 70,
+      "confirmed_wildfire": 40,
+      "probable_wildfire": 28,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 100.0,
+    "detections_changing_evidence_tier": 10
+  },
+  {
+    "base_assoc_km": 2.5,
+    "max_gap_hours": 120.0,
+    "elapsed_sec": 15.62,
+    "events_total": 188,
+    "events_canonical": 144,
+    "merges_total": 44,
+    "recovered_lt50": 57,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 5,
+      "single_detection_unconfirmed": 69,
+      "confirmed_wildfire": 39,
+      "probable_wildfire": 28,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 100.0,
+    "detections_changing_evidence_tier": 9
+  },
+  {
+    "base_assoc_km": 3.5,
+    "max_gap_hours": 120.0,
+    "elapsed_sec": 15.16,
+    "events_total": 158,
+    "events_canonical": 140,
+    "merges_total": 18,
+    "recovered_lt50": 54,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 5,
+      "single_detection_unconfirmed": 68,
+      "confirmed_wildfire": 39,
+      "probable_wildfire": 25,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 100.0,
+    "detections_changing_evidence_tier": 0
+  },
+  {
+    "base_assoc_km": 5.0,
+    "max_gap_hours": 120.0,
+    "elapsed_sec": 15.76,
+    "events_total": 142,
+    "events_canonical": 136,
+    "merges_total": 6,
+    "recovered_lt50": 51,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 5,
+      "single_detection_unconfirmed": 67,
+      "confirmed_wildfire": 36,
+      "probable_wildfire": 25,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 97.14,
+    "detections_changing_evidence_tier": 1
+  },
+  {
+    "base_assoc_km": 7.0,
+    "max_gap_hours": 120.0,
+    "elapsed_sec": 17.08,
+    "events_total": 136,
+    "events_canonical": 133,
+    "merges_total": 3,
+    "recovered_lt50": 49,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 5,
+      "single_detection_unconfirmed": 66,
+      "confirmed_wildfire": 34,
+      "probable_wildfire": 25,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 95.0,
+    "detections_changing_evidence_tier": 2
+  },
+  {
+    "base_assoc_km": 3.5,
+    "max_gap_hours": 24.0,
+    "elapsed_sec": 11.37,
+    "events_total": 337,
+    "events_canonical": 284,
+    "merges_total": 53,
+    "recovered_lt50": 92,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 41,
+      "single_detection_unconfirmed": 117,
+      "confirmed_wildfire": 86,
+      "probable_wildfire": 35,
+      "low_confidence_anomaly": 5
+    },
+    "baseline_canon_id_retention_pct": 100.0,
+    "detections_changing_evidence_tier": 102
+  },
+  {
+    "base_assoc_km": 3.5,
+    "max_gap_hours": 48.0,
+    "elapsed_sec": 15.3,
+    "events_total": 222,
+    "events_canonical": 193,
+    "merges_total": 29,
+    "recovered_lt50": 70,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 24,
+      "single_detection_unconfirmed": 82,
+      "confirmed_wildfire": 56,
+      "probable_wildfire": 28,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 100.0,
+    "detections_changing_evidence_tier": 20
+  },
+  {
+    "base_assoc_km": 3.5,
+    "max_gap_hours": 72.0,
+    "elapsed_sec": 16.9,
+    "events_total": 182,
+    "events_canonical": 164,
+    "merges_total": 18,
+    "recovered_lt50": 60,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 15,
+      "single_detection_unconfirmed": 76,
+      "confirmed_wildfire": 43,
+      "probable_wildfire": 27,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 100.0,
+    "detections_changing_evidence_tier": 12
+  },
+  {
+    "base_assoc_km": 3.5,
+    "max_gap_hours": 168.0,
+    "elapsed_sec": 17.48,
+    "events_total": 145,
+    "events_canonical": 127,
+    "merges_total": 18,
+    "recovered_lt50": 51,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 2,
+      "single_detection_unconfirmed": 61,
+      "confirmed_wildfire": 38,
+      "probable_wildfire": 23,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 90.71,
+    "detections_changing_evidence_tier": 14
+  },
+  {
+    "base_assoc_km": 2.0,
+    "max_gap_hours": 72.0,
+    "elapsed_sec": 19.71,
+    "events_total": 227,
+    "events_canonical": 172,
+    "merges_total": 55,
+    "recovered_lt50": 65,
+    "tier_counts_canonical": {
+      "static_or_volcanic": 15,
+      "single_detection_unconfirmed": 79,
+      "confirmed_wildfire": 43,
+      "probable_wildfire": 32,
+      "low_confidence_anomaly": 3
+    },
+    "baseline_canon_id_retention_pct": 100.0,
+    "detections_changing_evidence_tier": 27
+  }
+]

@@ -1,0 +1,136 @@
+{
+  "generated_at_utc": "2026-12-24T19:40:25.498537+00:00",
+  "exp_a_two_nearby_fires": {
+    "sep_2.0km": {
+      "actual_dist_km": 2.0,
+      "events_total": 1,
+      "events_canonical": 1,
+      "merges": 0
+    },
+    "sep_3.0km": {
+      "actual_dist_km": 3.0,
+      "events_total": 1,
+      "events_canonical": 1,
+      "merges": 0
+    },
+    "sep_3.5km": {
+      "actual_dist_km": 3.5,
+      "events_total": 1,
+      "events_canonical": 1,
+      "merges": 0
+    },
+    "sep_3.8km": {
+      "actual_dist_km": 3.8,
+      "events_total": 2,
+      "events_canonical": 2,
+      "merges": 0
+    },
+    "sep_4.5km": {
+      "actual_dist_km": 4.5,
+      "events_total": 2,
+      "events_canonical": 2,
+      "merges": 0
+    }
+  },
+  "exp_b_progressive_and_spatial_magnet": {
+    "progressive_8d_1_5km_per_day": {
+      "events_canonical": 1,
+      "duration_hours": 168.0
+    },
+    "spatial_magnet_unrelated_ignition_23km_from_active_front": {
+      "dist_to_day0_pixel_km": 3.0,
+      "dist_to_day20_active_front_km": 23.0,
+      "events_canonical": 1,
+      "bug_absorbed_unrelated_fire": true
+    }
+  },
+  "exp_c_intermittent_120h_boundary": {
+    "gap_119_5h_events_canonical": 1,
+    "gap_120_5h_events_canonical": 2,
+    "gap_120_5h_tiers": [
+      "confirmed_wildfire",
+      "single_detection_unconfirmed"
+    ]
+  },
+  "exp_d_late_arriving_detections": {
+    "batch_event_id": "EVT-20250220-4290S-7160W-38974c7b",
+    "inc_day2_first_event_id": "EVT-20250221-4291S-7161W-5143d17d",
+    "inc_after_day1_arrives_event_id": "EVT-20250220-4290S-7160W-38974c7b",
+    "batch_equals_incremental": true,
+    "initial_event_id_of_day2_after_late_day1": "EVT-20250221-4291S-7161W-5143d17d",
+    "current_event_id_of_day2_after_late_day1": "EVT-20250220-4290S-7160W-38974c7b",
+    "dangling_initial_event_id_not_in_output_events": true
+  },
+  "exp_e_chaining_and_transitive_merge": {
+    "chaining_14km_12days": {
+      "total_span_km": 14.0,
+      "events_canonical": 1,
+      "evidence_tier": "confirmed_wildfire"
+    },
+    "transitive_merge_C_into_B_then_B_into_A": {
+      "idA": "EVT-20250201-4250S-7150W-fb16886f",
+      "idB": "EVT-20250201-4255S-7150W-ced546d6",
+      "idC": "EVT-20250201-4260S-7150W-36f8aed3",
+      "C_event_canonical_event_id": "EVT-20250201-4255S-7150W-ced546d6",
+      "C_detection_link_current_event_id": "EVT-20250201-4250S-7150W-fb16886f",
+      "B_event_canonical_event_id": "EVT-20250201-4250S-7150W-fb16886f",
+      "lineage_inconsistent_C_points_to_B_while_links_point_to_A": true,
+      "C_event_detection_count": 1,
+      "B_event_detection_count": 3,
+      "A_event_detection_count": 5,
+      "sum_detection_counts_across_all_rows": 9
+    }
+  },
+  "exp_f_splitting_fronts_convex_hull": {
+    "events_canonical": 1,
+    "reported_thermal_envelope_km2": 4.8285,
+    "stored_polygon_utm19s_km2": 11.6804,
+    "inflation_ratio": 2.42
+  },
+  "exp_g_offnadir_modis_temporary_merge": {
+    "fire_separation_km": 4.3,
+    "viirs_only_canonical_events": 2,
+    "with_offnadir_modis_canonical_events": 1,
+    "with_offnadir_modis_merges": 1,
+    "modis_footprint_radius_km": 0.9682,
+    "effective_assoc_radius_km": 4.4682
+  },
+  "exp_h_sensor_switching": {
+    "h1_same_10min_bucket_snpp_and_n20_overpass_count": 1,
+    "h1_evidence_tier": "probable_wildfire",
+    "h2_snpp_plus_n20_sensor_count": 2,
+    "h2_uncertainty_flags": [
+      "no_burned_area_sentinel2_validation",
+      "no_meteorological_smoke_dispersion_data"
+    ],
+    "h2_missing_multi_sensor_corroborated_flag": true,
+    "h3_viirs_plus_modis_type2_events_count": 2,
+    "h3_event_tiers": [
+      "confirmed_wildfire",
+      "static_or_volcanic"
+    ]
+  },
+  "exp_i_temporal_window_boundaries": {
+    "i1_single_pass_0539_0540_overpass_count": 2,
+    "i1_single_pass_0539_0540_evidence_tier": "confirmed_wildfire",
+    "i2_single_pass_utc_midnight_overpass_count": 2,
+    "i2_single_pass_utc_midnight_evidence_tier": "confirmed_wildfire"
+  },
+  "exp_j_antimeridian": {
+    "antimeridian_haversine_km": 2.127,
+    "antimeridian_events_count": 1,
+    "antimeridian_centroid_lon_arithmetic_mean": 0.0,
+    "antimeridian_reported_km2": 0.8779
+  },
+  "merged_event_double_counting_and_explain": {
+    "sum_detection_count_all_158_rows": 17760,
+    "sum_detection_count_140_canonical": 17672,
+    "double_counted_detections_in_fire_events_table": 88,
+    "sum_frp_all_158_rows": 413641.02,
+    "sum_frp_140_canonical": 412159.6,
+    "double_counted_frp_mw": 1481.42,
+    "sample_merged_event_id": "EVT-20260126-4268S-7141W-5cbd6df5",
+    "sample_merged_event_stored_detection_count": 44,
+    "sample_merged_event_links_with_current_event_id": 0
+  }
+}

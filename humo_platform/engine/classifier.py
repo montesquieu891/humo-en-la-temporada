@@ -1,0 +1,250 @@
+"""Evidence-based thermal anomaly & wildfire classification with external confirmation gate."""
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Iterable, Optional
+
+import numpy as np
+
+from humo_platform.engine.geo import circular_mean_lon, haversine_km
+from humo_platform.engine.reference_sources import match_reference_volcano
+from humo_platform.models.domain import (
+    EvidenceTier,
+    ExternalConfirmationStatus,
+    ExternalEvidenceRecord,
+    ThermalPersistenceTier,
+)
+
+
+@dataclass
+class ClassificationResult:
+    evidence_tier: EvidenceTier
+    thermal_persistence_tier: ThermalPersistenceTier
+    external_confirmation_status: ExternalConfirmationStatus
+    overpass_count: int
+    frp_max_overpass_sum_mw: float
+    uncertainty_flags: list[str]
+    corroboration_flags: list[str]
+    classification_rationale: dict
+
+
+def count_independent_overpasses(
+    detections: Iterable[object],
+    overpass_gap_minutes: float = 30.0,
+) -> tuple[int, list[dict]]:
+    """
+    Group detections into satellite overpasses by (satellite, instrument) and continuous
+    temporal proximity (gap <= overpass_gap_minutes). Avoids artificial 10-minute
+    bucket splitting across :x9/:(x+1)0 or UTC midnight boundaries.
+    """
+    dets = list(detections)
+    if not dets:
+        return 0, []
+
+    by_sat: dict[tuple[str, str], list[object]] = {}
+    for d in dets:
+        key = (str(d.satellite).strip().upper(), str(d.instrument).strip().upper())
+        by_sat.setdefault(key, []).append(d)
+
+    overpasses: list[dict] = []
+    gap_sec = overpass_gap_minutes * 60.0
+
+    for (sat, instr), grp in sorted(by_sat.items()):
+        grp_sorted = sorted(grp, key=lambda x: x.acq_datetime_utc)
+        cur = [grp_sorted[0]]
+        for d in grp_sorted[1:]:
+            if (d.acq_datetime_utc - cur[-1].acq_datetime_utc).total_seconds() <= gap_sec:
+                cur.append(d)
+            else:
+                overpasses.append({
+                    "satellite": sat,
+                    "instrument": instr,
+                    "start_utc": cur[0].acq_datetime_utc.isoformat(),
+                    "end_utc": cur[-1].acq_datetime_utc.isoformat(),
+                    "detection_count": len(cur),
+                    "frp_sum_mw": round(sum(float(x.frp_mw) for x in cur), 3),
+                })
+                cur = [d]
+        overpasses.append({
+            "satellite": sat,
+            "instrument": instr,
+            "start_utc": cur[0].acq_datetime_utc.isoformat(),
+            "end_utc": cur[-1].acq_datetime_utc.isoformat(),
+            "detection_count": len(cur),
+            "frp_sum_mw": round(sum(float(x.frp_mw) for x in cur), 3),
+        })
+
+    return len(overpasses), overpasses
+
+
+def classify_event_evidence(
+    detections: Iterable[object],
+    external_evidence: Optional[list[ExternalEvidenceRecord]] = None,
+    overpass_gap_minutes: float = 30.0,
+) -> ClassificationResult:
+    """
+    Classify an event separating:
+    1) Thermal persistence tier (sensor/overpass evidence only)
+    2) Semantic phenomenon tier (requires external evidence for 'externally_confirmed_wildfire')
+    3) Volcanic/persistent source detection via FIRMS type OR cataloged volcano edifice match
+    """
+    dets = [d for d in detections if getattr(d, "superseded_by", None) is None]
+    if not dets:
+        dets = list(detections)
+
+    n = len(dets)
+    static_count = sum(1 for d in dets if d.source_class in {"active_volcano", "other_static"})
+    volcano_type_count = sum(1 for d in dets if d.source_class == "active_volcano")
+    water_count = sum(1 for d in dets if d.source_class == "offshore_water")
+    nrt_unknown_count = sum(1 for d in dets if d.source_class == "unknown_nrt")
+
+    nom_high = sum(1 for d in dets if d.confidence_tier in {"nominal", "high"})
+    low_only = sum(1 for d in dets if d.confidence_tier == "low")
+    frp_max = max(float(d.frp_mw) for d in dets)
+
+    n_overpasses, overpass_summaries = count_independent_overpasses(dets, overpass_gap_minutes=overpass_gap_minutes)
+    frp_max_op_sum = max((o["frp_sum_mw"] for o in overpass_summaries), default=0.0)
+
+    sensors = {d.sensor_family for d in dets}
+    satellites = {d.satellite for d in dets}
+
+    # Spatial spread & cataloged volcano check (consistent across SP and NRT)
+    c_lat = float(np.mean([float(d.latitude) for d in dets]))
+    c_lon = circular_mean_lon([float(d.longitude) for d in dets])
+    max_radius_from_centroid_km = max(
+        haversine_km(c_lat, c_lon, float(d.latitude), float(d.longitude)) for d in dets
+    )
+    volcano_match = match_reference_volcano(c_lat, c_lon)
+    catalog_volcano_name = volcano_match[0].name if volcano_match else None
+    catalog_volcano_dist_km = volcano_match[1] if volcano_match else None
+    within_volcano_edifice = bool(
+        volcano_match is not None
+        and volcano_match[1] <= volcano_match[0].edifice_radius_km
+        and max_radius_from_centroid_km <= volcano_match[0].caution_radius_km
+    )
+
+    # 1. Thermal persistence tier (strictly observational)
+    if len(sensors) > 1:
+        persistence_tier: ThermalPersistenceTier = "multi_sensor_corroborated"
+    elif n == 1:
+        persistence_tier = "single_detection"
+    elif nom_high == 0 and low_only >= 2:
+        persistence_tier = "low_confidence_cluster"
+    elif n_overpasses >= 2:
+        persistence_tier = "multi_overpass_persistent"
+    else:
+        persistence_tier = "single_overpass_cluster"
+
+    # 2. External confirmation status
+    ext_records = external_evidence or []
+    confirmed_ext = [
+        e for e in ext_records
+        if e.status == "confirmed" and bool(e.source_agency.strip()) and bool(e.record_id.strip())
+    ]
+    refuted_ext = [e for e in ext_records if e.status == "refuted"]
+    if confirmed_ext:
+        ext_status: ExternalConfirmationStatus = "externally_confirmed"
+    elif refuted_ext:
+        ext_status = "externally_refuted"
+    else:
+        ext_status = "unverified"
+
+    # 3. Semantic EvidenceTier (no 'confirmed_wildfire' without verifiable external evidence)
+    static_share = static_count / n
+    if ext_status == "externally_confirmed":
+        tier: EvidenceTier = "externally_confirmed_wildfire"
+        rule_id = "R1_EXTERNAL_CONFIRMATION"
+    elif ext_status == "externally_refuted":
+        tier = "other_thermal_anomaly"
+        rule_id = "R2_EXTERNALLY_REFUTED"
+    elif static_share > 0.5 or within_volcano_edifice:
+        tier = "volcanic_or_persistent_source"
+        rule_id = "R3_VOLCANIC_OR_STATIC_SOURCE"
+    elif water_count > n / 2.0 or (nom_high == 0 and low_only >= 2):
+        tier = "other_thermal_anomaly"
+        rule_id = "R4_WATER_OR_LOW_CONF_ANOMALY"
+    elif n == 1:
+        tier = "thermal_detection"
+        rule_id = "R5_SINGLE_THERMAL_DETECTION"
+    elif (n_overpasses >= 2 and nom_high >= 2) or (nom_high >= 5 and frp_max >= 25.0):
+        tier = "probable_wildfire"
+        rule_id = "R6_PROBABLE_WILDFIRE_MULTI_OVERPASS_OR_HIGH_FRP"
+    elif nom_high >= 2 or (n >= 3 and n_overpasses >= 2):
+        tier = "suspected_wildfire"
+        rule_id = "R7_SUSPECTED_WILDFIRE"
+    else:
+        tier = "unclassified"
+        rule_id = "R8_UNCLASSIFIED_ANOMALY"
+
+    # 4. Separate uncertainty flags from positive corroboration flags
+    uncertainty_flags: list[str] = []
+    if ext_status != "externally_confirmed":
+        uncertainty_flags.append("no_external_wildfire_confirmation")
+    uncertainty_flags.extend([
+        "no_burned_area_sentinel2_validation",
+        "no_meteorological_smoke_dispersion_data",
+    ])
+    if len(satellites) == 1:
+        uncertainty_flags.append("single_satellite_only")
+    if n_overpasses == 1:
+        uncertainty_flags.append("single_overpass_only")
+    if nrt_unknown_count > 0:
+        uncertainty_flags.append("contains_nrt_without_static_source_type")
+    if water_count > 0:
+        uncertainty_flags.append("contains_type3_water_edge_detections")
+    if low_only > 0 and low_only / n >= 0.3:
+        uncertainty_flags.append("high_share_low_confidence_detections")
+
+    times = sorted(d.acq_datetime_utc for d in dets)
+    if len(times) >= 2:
+        max_gap_h = max((b - a).total_seconds() / 3600.0 for a, b in zip(times, times[1:]))
+        if max_gap_h >= 48.0:
+            uncertainty_flags.append("multi_day_observation_gap_possible_cloud_occlusion")
+
+    # Sensor-specific off-nadir threshold (VIIRS >= 0.65 km, MODIS >= 1.75 km)
+    off_nadir = any(
+        d.scan_km is not None
+        and (float(d.scan_km) >= (1.75 if d.sensor_family == "MODIS" else 0.65))
+        for d in dets
+    )
+    if off_nadir:
+        uncertainty_flags.append("high_off_nadir_scan_angle_pixel_growth")
+
+    corroboration_flags: list[str] = []
+    if len(satellites) > 1:
+        corroboration_flags.append("multi_satellite_corroborated")
+    if len(sensors) > 1:
+        corroboration_flags.append("multi_sensor_corroborated")
+    if n_overpasses >= 2:
+        corroboration_flags.append("multi_overpass_corroborated")
+    if catalog_volcano_name is not None:
+        corroboration_flags.append("cataloged_volcano_proximity")
+
+    rationale = {
+        "rule_id": rule_id,
+        "detection_count_active": n,
+        "overpass_count": n_overpasses,
+        "nominal_high_count": nom_high,
+        "low_conf_count": low_only,
+        "static_share": round(static_share, 4),
+        "volcano_type_count": volcano_type_count,
+        "catalog_volcano_match": catalog_volcano_name,
+        "catalog_volcano_dist_km": catalog_volcano_dist_km,
+        "within_volcano_edifice": within_volcano_edifice,
+        "spatial_spread_radius_km": round(max_radius_from_centroid_km, 3),
+        "frp_max_mw": round(frp_max, 3),
+        "frp_max_overpass_sum_mw": round(frp_max_op_sum, 3),
+        "external_confirmation_status": ext_status,
+        "external_evidence_count": len(ext_records),
+    }
+
+    return ClassificationResult(
+        evidence_tier=tier,
+        thermal_persistence_tier=persistence_tier,
+        external_confirmation_status=ext_status,
+        overpass_count=n_overpasses,
+        frp_max_overpass_sum_mw=round(frp_max_op_sum, 3),
+        uncertainty_flags=uncertainty_flags,
+        corroboration_flags=corroboration_flags,
+        classification_rationale=rationale,
+    )

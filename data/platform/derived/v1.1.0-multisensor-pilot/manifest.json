@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "v1.1.0-multisensor-pilot",
+  "engine_version": "1.1.0",
+  "config_hash": "7a014da620b942d6",
+  "created_at_utc": "2026-12-24T19:58:53Z",
+  "crs": "EPSG:4326",
+  "geometry_semantics": "thermal_detection_envelope_not_burned_area",
+  "geometry_representation": "multipolygon_sensor_footprint_union",
+  "counts": {
+    "detections": 1605,
+    "fire_events": 3,
+    "fire_events_canonical": 2,
+    "event_detection_links": 1605,
+    "event_merges": 1
+  },
+  "files": {
+    "detections.parquet": {
+      "bytes": 210827,
+      "sha256": "35840dcf9db86e7af02765d1e89b9529a7aac4f5d3196ee27d7049fc86f0b4aa",
+      "content_sha256": "379ce8d91ef8af2ab59e5c54c544bc09caa45c801a00624b2e47cec2c74953fb"
+    },
+    "fire_events.parquet": {
+      "bytes": 93726,
+      "sha256": "870526b3d5e6f80dc68bbdd587e6c024c05205fcf60301c2a621487f4a1566e3",
+      "content_sha256": "85d199ac56b3ca07f464a4e7a3dce22b1fb450f7a44cdf9dbc5ba9da58bf36ec"
+    },
+    "event_detection_links.parquet": {
+      "bytes": 63698,
+      "sha256": "e82e8f332d7a13cdb6b3e280faa120e177ca318ac7ebf21ff19cb26bea525961",
+      "content_sha256": "e56cd6f216a9d37d6d7a6574dfffccfec4d2bbbcb074e085b448bb828e1bed08"
+    },
+    "event_merges.parquet": {
+      "bytes": 5482,
+      "sha256": "dd858a774d369cd26db73dbf230392529101de7c153323dacf387c4edb9ba987",
+      "content_sha256": "bc1ab044a97283a7437e71d67b381afc9ccba66d14c53d8fc61ef88457de7fc4"
+    }
+  }
+}

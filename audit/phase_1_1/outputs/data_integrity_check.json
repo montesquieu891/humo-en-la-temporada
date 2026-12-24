@@ -1,0 +1,26 @@
+{
+  "generated_at_utc": "2026-12-24T20:00:28.552351+00:00",
+  "fk_initial_event_id_ok": true,
+  "fk_current_event_id_ok": true,
+  "fk_merges_ok": true,
+  "transitive_merge_clean": true,
+  "zero_double_count_detections": true,
+  "zero_double_count_frp": true,
+  "all_geoms_valid_geoparquet": true,
+  "postgis_v1_1_0_counts": {
+    "ingestion_runs": 2,
+    "detections": 17672,
+    "fire_events": 164,
+    "event_detection_links": 17672,
+    "event_merges": 22,
+    "event_snapshots": 164
+  },
+  "postgis_v1_1_0_all_valid": true,
+  "postgis_v1_1_0_gist_indexes": 3,
+  "content_sha256_match_postgis_vs_clean_sqlite": {
+    "detections.parquet": true,
+    "fire_events.parquet": true,
+    "event_detection_links.parquet": true,
+    "event_merges.parquet": true
+  }
+}

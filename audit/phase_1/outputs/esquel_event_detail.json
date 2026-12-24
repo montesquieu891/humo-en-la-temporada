@@ -1,0 +1,80 @@
+{
+  "event_id": "EVT-20260220-4317S-7166W-b38d2321",
+  "lifecycle_status": "cooling",
+  "evidence_tier": "confirmed_wildfire",
+  "first_seen_utc": "2026-02-20 05:40:00+00:00",
+  "last_seen_utc": "2026-02-25 05:46:00+00:00",
+  "duration_hours": 120.1,
+  "active_detection_count": 26,
+  "overpass_count": 4,
+  "true_overpass_count_30min": 4,
+  "frp_total_mw": 167.8,
+  "frp_max_mw": 15.02,
+  "frp_mean_mw": 6.454,
+  "thermal_envelope_km2": 5.652,
+  "nearest_locality": "Trevelin",
+  "nearest_locality_km": 16.982,
+  "dist_to_cholila_megafire_centroid_km": 55.64,
+  "days_after_cholila_last_seen": 10.01,
+  "lat_span_deg": 0.01261,
+  "lon_span_deg": 0.04152,
+  "passes": [
+    {
+      "acq_date": "2026-02-20",
+      "acq_time_hhmm": "0540",
+      "count": 2,
+      "frp_sum_mw": 6.46,
+      "frp_max_mw": 3.23,
+      "confidence": {
+        "n": 2
+      },
+      "scan_max": 0.39,
+      "daynight": [
+        "N"
+      ]
+    },
+    {
+      "acq_date": "2026-02-24",
+      "acq_time_hhmm": "0425",
+      "count": 11,
+      "frp_sum_mw": 72.86,
+      "frp_max_mw": 15.02,
+      "confidence": {
+        "n": 10,
+        "h": 1
+      },
+      "scan_max": 0.74,
+      "daynight": [
+        "N"
+      ]
+    },
+    {
+      "acq_date": "2026-02-24",
+      "acq_time_hhmm": "0605",
+      "count": 11,
+      "frp_sum_mw": 86.68,
+      "frp_max_mw": 11.41,
+      "confidence": {
+        "n": 11
+      },
+      "scan_max": 0.5,
+      "daynight": [
+        "N"
+      ]
+    },
+    {
+      "acq_date": "2026-02-25",
+      "acq_time_hhmm": "0546",
+      "count": 2,
+      "frp_sum_mw": 1.8,
+      "frp_max_mw": 0.9,
+      "confidence": {
+        "n": 2
+      },
+      "scan_max": 0.38,
+      "daynight": [
+        "N"
+      ]
+    }
+  ]
+}

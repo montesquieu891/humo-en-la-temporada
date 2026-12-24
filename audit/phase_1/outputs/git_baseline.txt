@@ -1,0 +1,53 @@
+﻿=== GIT STATUS ===
+## main...origin/main
+?? AUDITORIA_INTEGRAL.md
+?? DATA_INVENTORY.md
+?? Dockerfile
+?? METHODOLOGY_AUDIT.md
+?? PRODUCT_OPPORTUNITIES.md
+?? VALIDATION_ROADMAP.md
+?? audit/
+?? "data/estadisiticas sobre bariloche/"
+?? "data/estadisticas sobre el hoyo/"
+?? data/insumos/
+?? data/platform/
+?? data/processed/alerces_maps_cobertura_ventanas_2026.csv
+?? data/processed/brecha_ingresos_esquel_2026.csv
+?? data/processed/esquel_escenarios_escala_ciudad.csv
+?? data/processed/esquel_escenarios_tarifa_bahia_rosales.csv
+?? data/processed/esquel_ocupacion_historica.csv
+?? data/processed/esquel_ocupacion_mensual_2025_2026.csv
+?? data/processed/estudio_turismo/
+?? docker-compose.yml
+?? docs/brecha_ingresos_esquel_2026.md
+?? docs/comparacion_historica_turismo_esquel.md
+?? docs/contraste_turistico_el_hoyo_bariloche.md
+?? docs/estudio_impacto_turistico.md
+?? docs/figs/actividad_turistica_verano_2026.png
+?? docs/figs/esquel_ocupacion_historica_verano.png
+?? docs/figs/proximidad_turismo_2026.png
+?? docs/pedidos_datos_impacto_turistico.md
+?? docs/platform/
+?? docs/proximidad_turismo_2026.md
+?? humo_platform.egg-info/
+?? humo_platform/
+?? migrations/
+?? pyproject.toml
+?? src/brecha_ingresos_esquel.py
+?? src/estudio_turismo.py
+?? src/proximidad_turismo.py
+?? tests/
+
+=== GIT LOG ===
+d216d8f Informe con gráficos: lo hecho, resultados, conclusiones y apuestas
+994a25c Fuentes abiertas: Parques solo por región y CEP hasta nov-2023; sin efectos
+32d80db Pre-registro y script de validación con fuentes abiertas (Parques, CEP, OEDE)
+d0fdcf2 Test pre-registrado Alerces 2025: no superado (tendencias previas rechazadas)
+fb4dfd0 Muestra final de Maps con el crédito restante: 75 fichas elegibles
+ee672eb Pre-registro v2: los tres episodios de Los Alerces apilados como análisis secundario
+4528ec8 Verificación FIRMS para apilar los episodios 2024, 2025 y 2026 de Los Alerces
+346644e Muestra completa de Maps preparada: catálogo completo, prefiltro y varias cuentas
+ad0ed0a Piloto de Maps: reseñas de 14 fichas, diagnóstico, potencia y reglas fijadas
+9c2cabf Catálogo del piloto de Maps (314 fichas, USD 1,29) y selección de 14 fichas
+
+=== GIT DIFF STAT ===
