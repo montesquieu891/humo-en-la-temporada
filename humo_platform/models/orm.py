@@ -5,8 +5,10 @@ from datetime import datetime
 from typing import Optional
 
 from geoalchemy2 import Geometry
-from sqlalchemy import DateTime, Float, ForeignKey, Integer, String, Text
+from sqlalchemy import Float, ForeignKey, Integer, String, Text
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
+
+from humo_platform.time_utils import UTCDateTime
 
 
 class Base(DeclarativeBase):
@@ -23,8 +25,8 @@ class IngestionRunORM(Base):
     __tablename__ = "ingestion_runs"
 
     run_id: Mapped[str] = mapped_column(String, primary_key=True)
-    started_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
-    finished_at_utc: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
+    started_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
+    finished_at_utc: Mapped[Optional[datetime]] = mapped_column(UTCDateTime(), nullable=True)
     status: Mapped[str] = mapped_column(String, nullable=False)
     mode: Mapped[str] = mapped_column(String, nullable=False)
     sources_json: Mapped[str] = mapped_column(Text, nullable=False)
@@ -55,7 +57,7 @@ class DetectionORM(Base):
     geom: Mapped[str] = mapped_column(PointGeom, nullable=False)
     acq_date: Mapped[str] = mapped_column(String, nullable=False)
     acq_time_hhmm: Mapped[str] = mapped_column(String, nullable=False)
-    acq_datetime_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, index=True)
+    acq_datetime_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False, index=True)
     acq_datetime_local: Mapped[str] = mapped_column(String, nullable=False)
     brightness_primary_k: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     brightness_secondary_k: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
@@ -71,7 +73,7 @@ class DetectionORM(Base):
     superseded_by: Mapped[Optional[str]] = mapped_column(String, nullable=True, index=True)
     raw_file_or_url: Mapped[str] = mapped_column(Text, nullable=False)
     raw_metadata_json: Mapped[str] = mapped_column(Text, nullable=False, default="{}")
-    ingested_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    ingested_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
 
 
 class FireEventORM(Base):
@@ -85,8 +87,8 @@ class FireEventORM(Base):
     external_confirmation_status: Mapped[str] = mapped_column(String, nullable=False, default="unverified")
     external_evidence_json: Mapped[str] = mapped_column(Text, nullable=False, default="[]")
     canonical_event_id: Mapped[Optional[str]] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=True)
-    first_seen_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
-    last_seen_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, index=True)
+    first_seen_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
+    last_seen_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False, index=True)
     duration_hours: Mapped[float] = mapped_column(Float, nullable=False)
     detection_count: Mapped[int] = mapped_column(Integer, nullable=False)
     active_detection_count: Mapped[int] = mapped_column(Integer, nullable=False)
@@ -115,7 +117,7 @@ class FireEventORM(Base):
     corroboration_flags_json: Mapped[str] = mapped_column(Text, nullable=False, default="[]")
     classification_rationale_json: Mapped[str] = mapped_column(Text, nullable=False, default="{}")
     engine_version: Mapped[str] = mapped_column(String, nullable=False)
-    updated_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    updated_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
 
 
 class EventDetectionLinkORM(Base):
@@ -124,7 +126,7 @@ class EventDetectionLinkORM(Base):
     detection_uid: Mapped[str] = mapped_column(String, ForeignKey("detections.detection_uid"), primary_key=True)
     initial_event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False)
     current_event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False, index=True)
-    associated_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    associated_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
     association_distance_km: Mapped[float] = mapped_column(Float, nullable=False)
     time_since_prev_hours: Mapped[float] = mapped_column(Float, nullable=False)
     association_reason: Mapped[str] = mapped_column(String, nullable=False)
@@ -136,7 +138,7 @@ class EventMergeORM(Base):
     merge_id: Mapped[str] = mapped_column(String, primary_key=True)
     merged_event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False)
     canonical_event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False)
-    merged_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    merged_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
     trigger_detection_uid: Mapped[str] = mapped_column(String, ForeignKey("detections.detection_uid"), nullable=False)
     merge_distance_km: Mapped[float] = mapped_column(Float, nullable=False)
     reason: Mapped[str] = mapped_column(String, nullable=False)
@@ -148,7 +150,7 @@ class EventSnapshotORM(Base):
     snapshot_id: Mapped[str] = mapped_column(String, primary_key=True)
     event_id: Mapped[str] = mapped_column(String, ForeignKey("fire_events.event_id"), nullable=False, index=True)
     run_id: Mapped[str] = mapped_column(String, ForeignKey("ingestion_runs.run_id"), nullable=False)
-    captured_at_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    captured_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
     lifecycle_status: Mapped[str] = mapped_column(String, nullable=False)
     evidence_tier: Mapped[str] = mapped_column(String, nullable=False)
     detection_count: Mapped[int] = mapped_column(Integer, nullable=False)

@@ -28,6 +28,38 @@ from humo_platform.models.orm import (
     FireEventORM,
     IngestionRunORM,
 )
+from humo_platform.time_utils import ensure_utc
+
+TRACKED_PROVIDER_FIELDS: tuple[str, ...] = (
+    "frp_mw",
+    "confidence_raw",
+    "confidence_tier",
+    "firms_type",
+    "source_class",
+    "version",
+    "brightness_primary_k",
+    "brightness_secondary_k",
+)
+
+
+def reconstruct_detection_state(raw_metadata_json: str, revision_index: int = 0) -> dict:
+    """Reconstruct tracked detection attributes at original state (0) or after N provider revisions."""
+    meta = json.loads(raw_metadata_json or "{}")
+    orig = meta.get("original_state")
+    history = list(meta.get("revision_history", []))
+    if not orig:
+        return {"revision_index": 0, "total_revisions": 0, "values": {}, "has_revisions": False}
+    state = dict(orig.get("values", {}))
+    upto = len(history) if revision_index < 0 else min(revision_index, len(history))
+    for rev in history[:upto]:
+        for field_name, delta in rev.get("changes", {}).items():
+            state[field_name] = delta.get("new")
+    return {
+        "revision_index": upto,
+        "total_revisions": len(history),
+        "values": state,
+        "has_revisions": True,
+    }
 
 
 class EventRepository:
@@ -130,24 +162,67 @@ class EventRepository:
         return int(after_count - before_count)
 
     def apply_provider_updates(self, updates: list[DetectionRecord]) -> int:
-        """Apply controlled provider attribute corrections (FRP, confidence, type, brightness) preserving detection_uid."""
+        """Apply controlled provider attribute corrections preserving full revision_history in raw_metadata_json."""
         if not updates:
             return 0
         count = 0
         with self.SessionLocal.begin() as session:
             for rec in updates:
                 row = session.get(DetectionORM, rec.detection_uid)
-                if row is not None:
-                    row.frp_mw = rec.frp_mw
-                    row.confidence_raw = rec.confidence_raw
-                    row.confidence_tier = rec.confidence_tier
-                    row.firms_type = rec.firms_type
-                    row.source_class = rec.source_class
-                    row.version = rec.version
-                    row.brightness_primary_k = rec.brightness_primary_k
-                    row.brightness_secondary_k = rec.brightness_secondary_k
-                    row.raw_metadata_json = rec.raw_metadata_json
-                    count += 1
+                if row is None:
+                    continue
+                changes: dict[str, dict[str, object]] = {}
+                for field_name in TRACKED_PROVIDER_FIELDS:
+                    old_val = getattr(row, field_name)
+                    new_val = getattr(rec, field_name)
+                    if field_name in {"brightness_primary_k", "brightness_secondary_k"}:
+                        if (old_val is None) != (new_val is None) or (
+                            old_val is not None and abs(float(new_val) - float(old_val)) > 1e-4
+                        ):
+                            changes[field_name] = {"previous": old_val, "new": new_val}
+                    elif old_val != new_val:
+                        changes[field_name] = {"previous": old_val, "new": new_val}
+                if not changes:
+                    continue
+
+                old_meta = json.loads(row.raw_metadata_json or "{}")
+                new_meta = json.loads(rec.raw_metadata_json or "{}")
+                if "original_state" not in old_meta:
+                    old_meta["original_state"] = {
+                        "recorded_from_run_id": row.run_id,
+                        "source_product": row.source_product,
+                        "source_file_or_url": row.raw_file_or_url,
+                        "ingested_at_utc": ensure_utc(row.ingested_at_utc).isoformat(),
+                        "values": {f: getattr(row, f) for f in TRACKED_PROVIDER_FIELDS},
+                    }
+                history = list(old_meta.get("revision_history", []))
+                history.append(
+                    {
+                        "revision_number": len(history) + 1,
+                        "received_at_utc": ensure_utc(rec.ingested_at_utc).isoformat(),
+                        "run_id": rec.run_id,
+                        "source_product": rec.source_product,
+                        "source_file_or_url": rec.raw_file_or_url,
+                        "changes": changes,
+                    }
+                )
+                merged_meta = dict(old_meta)
+                for k, v in new_meta.items():
+                    if k not in {"original_state", "revision_history"}:
+                        merged_meta[k] = v
+                merged_meta["original_state"] = old_meta["original_state"]
+                merged_meta["revision_history"] = history
+
+                row.frp_mw = rec.frp_mw
+                row.confidence_raw = rec.confidence_raw
+                row.confidence_tier = rec.confidence_tier
+                row.firms_type = rec.firms_type
+                row.source_class = rec.source_class
+                row.version = rec.version
+                row.brightness_primary_k = rec.brightness_primary_k
+                row.brightness_secondary_k = rec.brightness_secondary_k
+                row.raw_metadata_json = json.dumps(merged_meta, sort_keys=True)
+                count += 1
         return count
 
     def mark_nrt_superseded(self, updates: list[tuple[str, str]]) -> int:

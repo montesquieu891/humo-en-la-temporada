@@ -117,10 +117,32 @@ def classify_event_evidence(
     volcano_match = match_reference_volcano(c_lat, c_lon)
     catalog_volcano_name = volcano_match[0].name if volcano_match else None
     catalog_volcano_dist_km = volcano_match[1] if volcano_match else None
+    edifice_det_share = 0.0
+    outside_edifice_non_volcanic = 0
+    max_dist_to_volcano = 0.0
+    if volcano_match is not None:
+        volc = volcano_match[0]
+        dists_to_volcano = [
+            haversine_km(volc.latitude, volc.longitude, float(d.latitude), float(d.longitude)) for d in dets
+        ]
+        edifice_det_share = sum(1 for dist in dists_to_volcano if dist <= volc.edifice_radius_km) / n
+        outside_edifice_non_volcanic = sum(
+            1 for d, dist in zip(dets, dists_to_volcano)
+            if dist > volc.edifice_radius_km and d.source_class != "active_volcano"
+        )
+        max_dist_to_volcano = max(dists_to_volcano)
+
     within_volcano_edifice = bool(
         volcano_match is not None
         and volcano_match[1] <= volcano_match[0].edifice_radius_km
+        and edifice_det_share >= 0.8
         and max_radius_from_centroid_km <= volcano_match[0].caution_radius_km
+    )
+    is_mixed_volcanic_ambiguous = bool(
+        volcano_match is not None
+        and (volcano_type_count > 0 or edifice_det_share > 0.0)
+        and outside_edifice_non_volcanic >= 2
+        and (max_dist_to_volcano > volcano_match[0].caution_radius_km or static_count / n <= 0.5)
     )
 
     # 1. Thermal persistence tier (strictly observational)
@@ -157,6 +179,9 @@ def classify_event_evidence(
     elif ext_status == "externally_refuted":
         tier = "other_thermal_anomaly"
         rule_id = "R2_EXTERNALLY_REFUTED"
+    elif is_mixed_volcanic_ambiguous:
+        tier = "unclassified"
+        rule_id = "R3B_MIXED_VOLCANIC_AND_NON_VOLCANIC_AMBIGUOUS"
     elif static_share > 0.5 or within_volcano_edifice:
         tier = "volcanic_or_persistent_source"
         rule_id = "R3_VOLCANIC_OR_STATIC_SOURCE"
@@ -194,6 +219,13 @@ def classify_event_evidence(
         uncertainty_flags.append("contains_type3_water_edge_detections")
     if low_only > 0 and low_only / n >= 0.3:
         uncertainty_flags.append("high_share_low_confidence_detections")
+    if is_mixed_volcanic_ambiguous:
+        uncertainty_flags.append("mixed_volcanic_and_vegetation_thermal_signal")
+    any_det_near_volcano = volcano_match is not None or any(
+        match_reference_volcano(float(d.latitude), float(d.longitude)) is not None for d in dets
+    )
+    if any_det_near_volcano and tier != "volcanic_or_persistent_source":
+        uncertainty_flags.append("proximity_to_cataloged_volcano_requires_verification")
 
     times = sorted(d.acq_datetime_utc for d in dets)
     if len(times) >= 2:
@@ -231,6 +263,8 @@ def classify_event_evidence(
         "catalog_volcano_match": catalog_volcano_name,
         "catalog_volcano_dist_km": catalog_volcano_dist_km,
         "within_volcano_edifice": within_volcano_edifice,
+        "edifice_det_share": round(edifice_det_share, 4),
+        "outside_edifice_non_volcanic_count": outside_edifice_non_volcanic,
         "spatial_spread_radius_km": round(max_radius_from_centroid_km, 3),
         "frp_max_mw": round(frp_max, 3),
         "frp_max_overpass_sum_mw": round(frp_max_op_sum, 3),

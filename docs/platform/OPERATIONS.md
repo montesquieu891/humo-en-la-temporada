@@ -23,9 +23,9 @@ docker compose run --rm humo-engine status
 ```
 
 ## 4. Comandos CLI (`humo-engine` / `python -X utf8 -m humo_platform.cli`)
-- **Reconstrucción histórica v1.1.0 (read-only sobre `data/raw/firms_crudo_sp*.csv`):**
+- **Reconstrucción histórica v1.1.1 (read-only sobre `data/raw/firms_crudo_sp*.csv`):**
 ```powershell
-python -X utf8 -m humo_platform.cli reconstruct-history --export-version 1.1.0
+python -X utf8 -m humo_platform.cli reconstruct-history --export-version 1.1.1
 ```
 - **Ingesta incremental multisensor desde NASA FIRMS API:**
 ```powershell
@@ -46,6 +46,6 @@ python -X utf8 -m humo_platform.cli status
 
 ## 5. Ejecución de Pruebas Automatizadas (`pytest`)
 ```powershell
-$env:HUMO_TEST_POSTGIS_URL='postgresql+psycopg://humo:humo_dev_password@localhost:5433/humo'
+$env:HUMO_TEST_POSTGIS_URL='postgresql+psycopg://humo:humo_dev_password@localhost:5433/humo_v1_1_1'
 python -X utf8 -m pytest -v
 ```

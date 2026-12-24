@@ -1,0 +1,50 @@
+{
+  "generated_at_utc": "2026-12-24T23:01:52.145515+00:00",
+  "dataset_detections": 17672,
+  "v1_0_0_reference_sec": 15.16,
+  "v1_1_0_benchmark": {
+    "imported_from": "C:\\Temp\\humo_bench_v110_3fzfe9fb\\humo_platform\\__init__.py",
+    "runs_sec": [
+      61.8652,
+      61.0979,
+      61.156
+    ],
+    "median_sec": 61.156,
+    "min_sec": 61.0979,
+    "events_total": 164,
+    "events_canonical": 142,
+    "merges_total": 22
+  },
+  "v1_1_1_benchmark": {
+    "runs_sec": [
+      5.5808,
+      5.5364,
+      5.4744
+    ],
+    "median_sec": 5.5364,
+    "min_sec": 5.4744,
+    "events_total": 164,
+    "events_canonical": 142,
+    "merges_total": 22,
+    "profile_cumtime_sec": {
+      "associator.py:associate_detections": 7.6734,
+      "geo.py:compute_thermal_envelope": 2.6488,
+      "associator.py:min_distance_within_gap": 2.2298,
+      "ops.py:unary_union": 2.0903,
+      "classifier.py:classify_event_evidence": 0.9549
+    }
+  },
+  "speedup_vs_v1_1_0": 11.05,
+  "ratio_vs_v1_0_0": 0.365,
+  "semantic_equivalence": {
+    "v1_1_0_canonical": 142,
+    "v1_1_1_canonical": 142,
+    "common_canonical_ids": 142,
+    "exact_link_tuples_equal": true,
+    "link_tuple_diffs": 0,
+    "max_thermal_envelope_km2_rel_diff": 0.0,
+    "evidence_tier_diffs": [],
+    "total_owned_detections_v111": 17672,
+    "total_owned_frp_v111": 412159.6
+  }
+}

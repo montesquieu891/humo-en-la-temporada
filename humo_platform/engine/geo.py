@@ -6,9 +6,10 @@ from functools import lru_cache
 from typing import Iterable
 
 import numpy as np
+import shapely
 from pyproj import CRS, Transformer
 from shapely import transform as shapely_transform
-from shapely.geometry import MultiPolygon, Point, Polygon
+from shapely.geometry import MultiPolygon, Polygon
 from shapely.ops import unary_union
 
 EARTH_RADIUS_KM = 6371.0
@@ -67,14 +68,20 @@ def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     return 2.0 * EARTH_RADIUS_KM * math.asin(math.sqrt(a))
 
 
+def haversine_vec_km(lat: float, lon: float, lats: np.ndarray, lons: np.ndarray) -> np.ndarray:
+    if len(lats) == 0:
+        return np.empty(0, dtype=float)
+    la1, lo1 = math.radians(lat), math.radians(lon)
+    la2, lo2 = np.radians(lats), np.radians(lons)
+    a = np.sin((la2 - la1) / 2.0) ** 2 + math.cos(la1) * np.cos(la2) * np.sin((lo2 - lo1) / 2.0) ** 2
+    a = np.clip(a, 0.0, 1.0)
+    return 2.0 * EARTH_RADIUS_KM * np.arcsin(np.sqrt(a))
+
+
 def haversine_min_vec(lat: float, lon: float, lats: np.ndarray, lons: np.ndarray) -> float:
     if len(lats) == 0:
         return float("inf")
-    la1, lo1 = math.radians(lat), math.radians(lon)
-    la2, lo2 = np.radians(lats), np.radians(lons)
-    a = np.sin((la2 - la1) / 2.0) ** 2 + np.cos(la1) * np.cos(la2) * np.sin((lo2 - lo1) / 2.0) ** 2
-    a = np.clip(a, 0.0, 1.0)
-    return float((2.0 * EARTH_RADIUS_KM * np.arcsin(np.sqrt(a))).min())
+    return float(haversine_vec_km(lat, lon, lats, lons).min())
 
 
 def nearest_reference_locality(lat: float, lon: float) -> tuple[str, float]:
@@ -120,19 +127,14 @@ def compute_thermal_envelope(points_with_radius: Iterable[tuple[float, float, fl
         epsg_used = choose_local_utm_epsg(c_lat, c_lon)
         to_proj, to_wgs = _utm_transformers(epsg_used)
 
-    def _proj(coords: np.ndarray) -> np.ndarray:
-        x, y = to_proj.transform(coords[:, 0], coords[:, 1])
-        return np.column_stack([x, y])
+    xs, ys = to_proj.transform(np.asarray(lons, dtype=float), np.asarray(lats, dtype=float))
+    radii_m = np.maximum(np.asarray([p[2] for p in pts], dtype=float), 0.05) * 1000.0
+    pts_geom = shapely.points(xs, ys)
+    proj_buffers = shapely.buffer(pts_geom, radii_m, quad_segs=16)
 
     def _unproj(coords: np.ndarray) -> np.ndarray:
         x, y = to_wgs.transform(coords[:, 0], coords[:, 1])
         return np.column_stack([x, y])
-
-    proj_buffers = []
-    for lat, lon, radius_km in pts:
-        p_proj = shapely_transform(Point(lon, lat), _proj)
-        r_m = max(float(radius_km), 0.05) * 1000.0
-        proj_buffers.append(p_proj.buffer(r_m, quad_segs=16))
 
     merged_proj = unary_union(proj_buffers)
     area_km2 = merged_proj.area / 1_000_000.0

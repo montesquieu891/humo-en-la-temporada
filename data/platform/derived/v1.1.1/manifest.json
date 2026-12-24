@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "v1.1.1",
+  "engine_version": "1.1.1",
+  "config_hash": "c09ac74e72f3b522",
+  "created_at_utc": "2026-12-24T23:07:57Z",
+  "crs": "EPSG:4326",
+  "geometry_semantics": "thermal_detection_envelope_not_burned_area",
+  "geometry_representation": "multipolygon_sensor_footprint_union",
+  "counts": {
+    "detections": 17672,
+    "fire_events": 164,
+    "fire_events_canonical": 142,
+    "event_detection_links": 17672,
+    "event_merges": 22
+  },
+  "files": {
+    "detections.parquet": {
+      "bytes": 1896213,
+      "sha256": "b6261995d514a2d3f3cfbd497f6e0d4fbe3aaae2bc41545272ac25eb8a267867",
+      "content_sha256": "4ab1c96773f9b087d29c6a60516de34d25eebf20edcf12267a1247597ad9eb73"
+    },
+    "fire_events.parquet": {
+      "bytes": 2443993,
+      "sha256": "b40774936999a9c0d46f61716d3b20667321b05851eae551832b81f500cdd065",
+      "content_sha256": "c0582d673264ed6760904d9e1669d400b5f4ee884ea8b93add3f574ebb84cfce"
+    },
+    "event_detection_links.parquet": {
+      "bytes": 591316,
+      "sha256": "fbfd49dfaca70f67ac5bff4bae25215e32473b75ae111cba9c76a79e80ce8d1b",
+      "content_sha256": "359c654cf25e63cf298ea5f3be07d4d4846bb14b651aea4083a83bff82ca9085"
+    },
+    "event_merges.parquet": {
+      "bytes": 7560,
+      "sha256": "20ff811ef930b05111ceb061667cd1f7a376ff29ec65c0981ef411379ab8f476",
+      "content_sha256": "c1697085ac3246dc23e6894526aa82772d238fb942d56de314d1ed19c3b6b183"
+    }
+  }
+}

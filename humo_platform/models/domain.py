@@ -4,7 +4,9 @@ from __future__ import annotations
 from datetime import datetime
 from typing import Literal, Optional
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
+
+from humo_platform.time_utils import ensure_utc
 
 ProcessingTier = Literal["SP", "NRT"]
 ConfidenceTier = Literal["low", "nominal", "high"]
@@ -52,6 +54,11 @@ class ExternalEvidenceRecord(BaseModel):
     status: Literal["confirmed", "refuted", "inconclusive"]
     notes: str = ""
 
+    @field_validator("verified_at_utc")
+    @classmethod
+    def _validate_utc(cls, v: datetime) -> datetime:
+        return ensure_utc(v, allow_naive_utc=False)
+
 
 class DetectionRecord(BaseModel):
     detection_uid: str
@@ -83,6 +90,11 @@ class DetectionRecord(BaseModel):
     raw_file_or_url: str
     raw_metadata_json: str = "{}"
     ingested_at_utc: datetime
+
+    @field_validator("acq_datetime_utc", "ingested_at_utc")
+    @classmethod
+    def _validate_utc(cls, v: datetime) -> datetime:
+        return ensure_utc(v, allow_naive_utc=False)
 
 
 class FireEventRecord(BaseModel):
@@ -125,6 +137,11 @@ class FireEventRecord(BaseModel):
     engine_version: str
     updated_at_utc: datetime
 
+    @field_validator("first_seen_utc", "last_seen_utc", "updated_at_utc")
+    @classmethod
+    def _validate_utc(cls, v: datetime) -> datetime:
+        return ensure_utc(v, allow_naive_utc=False)
+
 
 class EventDetectionLinkRecord(BaseModel):
     detection_uid: str
@@ -135,6 +152,11 @@ class EventDetectionLinkRecord(BaseModel):
     time_since_prev_hours: float = Field(ge=0.0)
     association_reason: str
 
+    @field_validator("associated_at_utc")
+    @classmethod
+    def _validate_utc(cls, v: datetime) -> datetime:
+        return ensure_utc(v, allow_naive_utc=False)
+
 
 class EventMergeRecord(BaseModel):
     merge_id: str
@@ -144,6 +166,11 @@ class EventMergeRecord(BaseModel):
     trigger_detection_uid: str
     merge_distance_km: float = Field(ge=0.0)
     reason: str
+
+    @field_validator("merged_at_utc")
+    @classmethod
+    def _validate_utc(cls, v: datetime) -> datetime:
+        return ensure_utc(v, allow_naive_utc=False)
 
 
 class IngestionRunRecord(BaseModel):
@@ -162,3 +189,13 @@ class IngestionRunRecord(BaseModel):
     engine_version: str
     config_hash: str
     error_message: Optional[str] = None
+
+    @field_validator("started_at_utc")
+    @classmethod
+    def _validate_started_utc(cls, v: datetime) -> datetime:
+        return ensure_utc(v, allow_naive_utc=False)
+
+    @field_validator("finished_at_utc")
+    @classmethod
+    def _validate_finished_utc(cls, v: Optional[datetime]) -> Optional[datetime]:
+        return ensure_utc(v, allow_naive_utc=False) if v is not None else None

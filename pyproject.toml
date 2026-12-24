@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "humo-platform"
-version = "1.1.0"
-description = "HUMO Wildfire Intelligence Platform — Phase 1.1: Data Foundation & Fire Detection Engine"
+version = "1.1.1"
+description = "HUMO Wildfire Intelligence Platform — Phase 1.1.1: Data Foundation & Fire Detection Engine"
 requires-python = ">=3.11"
 dependencies = [
     "pandas>=2.2",

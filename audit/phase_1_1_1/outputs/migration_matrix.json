@@ -1,0 +1,39 @@
+{
+  "generated_at_utc": "2026-12-24T23:07:01.210044+00:00",
+  "0_v110_pre_fix_repro": {
+    "passed_unexpectedly": false,
+    "expected_failure": true,
+    "error_excerpt": "ERROR:  check constraint \"fire_events_evidence_tier_check\" of relation \"fire_events\" is violated by some row"
+  },
+  "1_empty_db_001_plus_002": {
+    "ok": true,
+    "err": "CREATE EXTENSION\nCREATE TABLE\nCREATE TABLE\nCREATE INDEX\nCREATE INDEX\nCREATE INDEX\nCREATE INDEX\nCREATE TABLE\nCREATE INDEX\nCREATE INDEX\nCREATE INDEX\nCREATE INDEX\nCREATE TABLE\nCREATE INDEX\nCREATE TABLE\nCREATE TABLE\nCREATE INDEX\nNOTICE:  relation \"ix_detections_geom\" already exists, skipping\nNOTICE:  re"
+  },
+  "2_populated_v100_clone": {
+    "ok": true,
+    "fire_events_preserved": 158,
+    "tiers_after_migration": {
+      "other_thermal_anomaly": 3,
+      "probable_wildfire": 74,
+      "thermal_detection": 76,
+      "volcanic_or_persistent_source": 5
+    },
+    "rows_with_migration_provenance": 158,
+    "err": ""
+  },
+  "3_already_migrated_v110_clone": {
+    "ok": true,
+    "err": ""
+  },
+  "4_idempotent_rerun": {
+    "ok": true,
+    "err": "NOTICE:  column \"records_updated\" of relation \"ingestion_runs\" already exists, skipping\nNOTICE:  column \"thermal_persistence_tier\" of relation \"fire_events\" already exists, skipping\nNOTICE:  column \"external_confirmation_status\" of relation \"fire_events\" already exists, skipping\nNOTICE:  column \"ext"
+  },
+  "5_fresh_docker_compose": {
+    "ok": true,
+    "ready": true,
+    "v1_1_columns_present": 3,
+    "gist_indexes": 3,
+    "check_constraint": "CHECK ((evidence_tier = ANY (ARRAY['externally_confirmed_wildfire'::text, 'probable_wildfire'::text, 'suspected_wildfire'::text, 'thermal_detection'::text, 'volcanic_or_persistent_source'::text, 'other_thermal_anomaly'::text, 'unclassified'::text])))"
+  }
+}
