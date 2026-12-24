@@ -1,0 +1,58 @@
+{
+  "generated_at_utc": "2026-12-24T23:08:37.600165+00:00",
+  "databases": [
+    "humo",
+    "humo_v1_1_0",
+    "humo_v1_1_1",
+    "postgres"
+  ],
+  "summary": {
+    "humo": {
+      "detections": 17672,
+      "fire_events_total": 158,
+      "fire_events_canonical": 140,
+      "event_merges": 18,
+      "event_snapshots": 316,
+      "st_isvalid_count": 158,
+      "canonical_tiers": {
+        "confirmed_wildfire": 39,
+        "low_confidence_anomaly": 3,
+        "probable_wildfire": 25,
+        "single_detection_unconfirmed": 68,
+        "static_or_volcanic": 5
+      }
+    },
+    "humo_v1_1_0": {
+      "detections": 17672,
+      "fire_events_total": 164,
+      "fire_events_canonical": 142,
+      "event_merges": 22,
+      "event_snapshots": 164,
+      "st_isvalid_count": 164,
+      "canonical_tiers": {
+        "other_thermal_anomaly": 1,
+        "probable_wildfire": 37,
+        "suspected_wildfire": 26,
+        "thermal_detection": 71,
+        "unclassified": 2,
+        "volcanic_or_persistent_source": 5
+      }
+    },
+    "humo_v1_1_1": {
+      "detections": 17672,
+      "fire_events_total": 164,
+      "fire_events_canonical": 142,
+      "event_merges": 22,
+      "event_snapshots": 164,
+      "st_isvalid_count": 164,
+      "canonical_tiers": {
+        "other_thermal_anomaly": 1,
+        "probable_wildfire": 37,
+        "suspected_wildfire": 26,
+        "thermal_detection": 71,
+        "unclassified": 2,
+        "volcanic_or_persistent_source": 5
+      }
+    }
+  }
+}

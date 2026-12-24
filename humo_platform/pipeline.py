@@ -19,6 +19,7 @@ from humo_platform.logging_utils import get_logger
 from humo_platform.models.domain import DetectionRecord, IngestionRunRecord
 from humo_platform.storage.geoparquet import export_versioned_geoparquet
 from humo_platform.storage.repository import EventRepository
+from humo_platform.time_utils import ensure_utc
 
 
 def _orm_to_domain_detection(d) -> DetectionRecord:
@@ -35,9 +36,7 @@ def _orm_to_domain_detection(d) -> DetectionRecord:
         longitude=d.longitude,
         acq_date=d.acq_date,
         acq_time_hhmm=d.acq_time_hhmm,
-        acq_datetime_utc=d.acq_datetime_utc.replace(tzinfo=timezone.utc)
-        if d.acq_datetime_utc.tzinfo is None
-        else d.acq_datetime_utc,
+        acq_datetime_utc=ensure_utc(d.acq_datetime_utc),
         acq_datetime_local=d.acq_datetime_local,
         brightness_primary_k=d.brightness_primary_k,
         brightness_secondary_k=d.brightness_secondary_k,
@@ -53,9 +52,7 @@ def _orm_to_domain_detection(d) -> DetectionRecord:
         superseded_by=d.superseded_by,
         raw_file_or_url=d.raw_file_or_url,
         raw_metadata_json=d.raw_metadata_json,
-        ingested_at_utc=d.ingested_at_utc.replace(tzinfo=timezone.utc)
-        if d.ingested_at_utc.tzinfo is None
-        else d.ingested_at_utc,
+        ingested_at_utc=ensure_utc(d.ingested_at_utc),
     )
 
 
@@ -98,8 +95,8 @@ class HumoPipeline:
         try:
             existing_map = self.repo.get_existing_detections_map()
             existing_uids = set(existing_map.keys())
-            active_nrt = self.repo.get_active_nrt_detections()
-            active_sp = self.repo.get_active_sp_detections()
+            active_nrt = [_orm_to_domain_detection(d) for d in self.repo.get_active_nrt_detections()]
+            active_sp = [_orm_to_domain_detection(d) for d in self.repo.get_active_sp_detections()]
 
             dedup = deduplicate_and_reconcile(
                 incoming=incoming,
@@ -119,15 +116,12 @@ class HumoPipeline:
             all_orm = self.repo.load_all_detections_ordered()
             all_det = [_orm_to_domain_detection(d) for d in all_orm]
             existing_links = self.repo.load_all_links()
+            existing_merges = self.repo.load_all_merges()
             existing_events = {
                 e.event_id: {
                     "event_uuid": e.event_uuid,
-                    "first_seen_utc": e.first_seen_utc.replace(tzinfo=timezone.utc)
-                    if e.first_seen_utc.tzinfo is None
-                    else e.first_seen_utc,
-                    "last_seen_utc": e.last_seen_utc.replace(tzinfo=timezone.utc)
-                    if e.last_seen_utc.tzinfo is None
-                    else e.last_seen_utc,
+                    "first_seen_utc": ensure_utc(e.first_seen_utc),
+                    "last_seen_utc": ensure_utc(e.last_seen_utc),
                     "centroid_lat": e.centroid_lat,
                     "centroid_lon": e.centroid_lon,
                     "pre_merge_detection_count": e.pre_merge_detection_count or e.detection_count,
@@ -140,6 +134,7 @@ class HumoPipeline:
                 all_detections_ordered=all_det,
                 existing_links=existing_links,
                 existing_events_meta=existing_events,
+                existing_merges=existing_merges,
                 base_assoc_km=self.settings.base_assoc_km,
                 max_gap_hours=self.settings.max_gap_hours,
                 overpass_gap_minutes=self.settings.overpass_gap_minutes,
@@ -214,7 +209,7 @@ class HumoPipeline:
     def reconstruct_history(
         self,
         raw_glob: str = "data/raw/firms_crudo_sp*.csv",
-        export_version: Optional[str] = "1.1.0",
+        export_version: Optional[str] = "1.1.1",
         overwrite_export: bool = False,
     ) -> dict:
         """Read-only ingestion of historical FIRMS CSVs into persistent PostGIS/SQLite + GeoParquet."""

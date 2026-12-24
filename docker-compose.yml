@@ -1,7 +1,7 @@
 services:
   postgis:
     image: postgis/postgis:16-3.4
-    container_name: humo_postgis
+    container_name: ${HUMO_PG_CONTAINER_NAME:-humo_postgis}
     environment:
       POSTGRES_USER: ${HUMO_DB_USER:-humo}
       POSTGRES_PASSWORD: ${HUMO_DB_PASSWORD:-humo_dev_password}
@@ -11,6 +11,7 @@ services:
     volumes:
       - humo_pgdata:/var/lib/postgresql/data
       - ./migrations/001_init_postgis.sql:/docker-entrypoint-initdb.d/001_init_postgis.sql:ro
+      - ./migrations/002_v1_1_0_hardening.sql:/docker-entrypoint-initdb.d/002_v1_1_0_hardening.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${HUMO_DB_USER:-humo} -d ${HUMO_DB_NAME:-humo}"]
       interval: 5s
@@ -19,7 +20,7 @@ services:
 
   humo-engine:
     build: .
-    container_name: humo_engine
+    container_name: ${HUMO_ENGINE_CONTAINER_NAME:-humo_engine}
     depends_on:
       postgis:
         condition: service_healthy

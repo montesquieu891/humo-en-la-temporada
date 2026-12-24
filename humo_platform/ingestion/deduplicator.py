@@ -10,6 +10,7 @@ from scipy.optimize import linear_sum_assignment
 from humo_platform.engine.geo import haversine_km
 from humo_platform.ingestion.normalizer import canonicalize_satellite
 from humo_platform.models.domain import DetectionRecord
+from humo_platform.time_utils import ensure_utc
 
 
 @dataclass
@@ -110,7 +111,7 @@ def deduplicate_and_reconcile(
         has_edge = False
         for i, nrt in enumerate(nrts_sorted):
             for j, sp in enumerate(sps_sorted):
-                dt_sec = abs((sp.acq_datetime_utc - nrt.acq_datetime_utc).total_seconds())
+                dt_sec = abs((ensure_utc(sp.acq_datetime_utc) - ensure_utc(nrt.acq_datetime_utc)).total_seconds())
                 if dt_sec > time_tol_sec:
                     continue
                 dist = haversine_km(sp.latitude, sp.longitude, nrt.latitude, nrt.longitude)

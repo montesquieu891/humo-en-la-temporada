@@ -53,3 +53,25 @@
 ## ADR-013: Reconciliación Transaccional de Llegadas Tardías y Hash de Contenido Determinista
 - **Decisión (Phase 1.1):** Materializar eventos desplazados por llegadas tardías como `lifecycle_status='merged'` con `EventMergeRecord` dentro de una única transacción atómica, omitir `event_snapshots` en corridas idempotentes sin cambios, y registrar `content_sha256` determinista en `manifest.json`.
 - **Motivo:** Auditoría `AUD-003` y `AUD-011`.
+
+---
+
+## ADR-014: Política Estricta de Normalización UTC en Persistencia y Dominio (`VER-001`)
+- **Decisión (Phase 1.1.1):** Introducir `UTCDateTime` (`TypeDecorator`) en SQLAlchemy y `ensure_utc(allow_naive_utc=False)` en los modelos Pydantic y límites del pipeline. Todo `datetime` naive es rechazado explícitamente en escritura/validación; los valores `aware` se normalizan a UTC antes de persistir (en SQLite sin tzinfo en disco y re-adjuntando `timezone.utc` al leer).
+- **Motivo:** Phase 1.2 (`VER-001`) demostró que SQLite devuelve `datetime` naive y provocaba `TypeError` en conciliación incremental `NRT↔SP`.
+
+## ADR-015: Migración SQL No Destructiva e Idempotente (`VER-002`)
+- **Decisión (Phase 1.1.1):** Hacer `migrations/002_v1_1_0_hardening.sql` transaccional e idempotente para bases vacías, clones poblados `v1.0.0` (eliminando el `CHECK` legacy antes de mapear `confirmed_wildfire -> probable_wildfire`, `static_or_volcanic -> volcanic_or_persistent_source`, etc., preservando `legacy_evidence_tier` en `classification_rationale_json`) y montarla en `docker-compose.yml`.
+- **Motivo:** Phase 1.2 (`VER-002`) demostró falla de `CHECK constraint` sobre clones `v1.0.0` y ausencia de `002` en el arranque limpio de Docker.
+
+## ADR-016: Semántica Observacional de `merged_at_utc` y Contención Volcánica (`VER-003`, `VER-004`)
+- **Decisión (Phase 1.1.1):** En llegadas tardías, `merged_at_utc` se deriva del timestamp de asociación más temprano (`earliest.associated_at_utc`) y se preservan `existing_merges` en cadenas inversas (nunca `ref_now`). En asociación/clasificación volcánica, los eventos anclados en el cráter no absorben detecciones no volcánicas externas a `edifice_radius_km` y señales mixtas se clasifican como `unclassified` (`R3B_MIXED_VOLCANIC_AND_NON_VOLCANIC_AMBIGUOUS`).
+- **Motivo:** Phase 1.2 (`VER-003`, `VER-004`).
+
+## ADR-017: Historial Inmutable de Revisiones del Proveedor FIRMS (`VER-005`)
+- **Decisión (Phase 1.1.1):** `apply_provider_updates()` conserva `original_state` y anexa cada cambio en `revision_history` dentro de `raw_metadata_json`, habilitando reconstrucción determinística vía `reconstruct_detection_state()`.
+- **Motivo:** Phase 1.2 (`VER-005`).
+
+## ADR-018: Vectorización NumPy/GEOS del Motor Espacio-Temporal (`VER-007`)
+- **Decisión (Phase 1.1.1):** Reemplazar la iteración Python punto a punto por buffer NumPy podado por `max_gap_hours`, prefiltro latitudinal y `shapely.points`/`shapely.buffer` vectorizados (`quad_segs=16`), preservando equivalencia exacta respecto a `v1.1.0`.
+- **Motivo:** Phase 1.2 (`VER-007`) detectó regresión `4,44×` (`61–67 s` en `v1.1.0` vs `15,16 s` en `v1.0.0`), reducida a `5,54 s` en `v1.1.1`.

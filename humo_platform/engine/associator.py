@@ -15,8 +15,10 @@ from humo_platform.engine.geo import (
     circular_mean_lon,
     compute_thermal_envelope,
     haversine_km,
+    haversine_vec_km,
     nearest_reference_locality,
 )
+from humo_platform.engine.reference_sources import match_reference_volcano
 from humo_platform.models.domain import (
     GEOMETRY_REPRESENTATION_UNION,
     GEOMETRY_SEMANTICS_ENVELOPE,
@@ -26,6 +28,7 @@ from humo_platform.models.domain import (
     FireEventRecord,
     LifecycleStatus,
 )
+from humo_platform.time_utils import ensure_utc
 
 
 @dataclass
@@ -36,9 +39,18 @@ class _MutableEvent:
     last_seen_utc: datetime
     canonical_event_id: Optional[str] = None
     detections: list[object] = field(default_factory=list)
-    lats: list[float] = field(default_factory=list)
-    lons: list[float] = field(default_factory=list)
-    det_times: list[datetime] = field(default_factory=list)
+    _buf_lats: np.ndarray = field(default_factory=lambda: np.empty(0, dtype=float))
+    _buf_lons: np.ndarray = field(default_factory=lambda: np.empty(0, dtype=float))
+    _buf_ts: np.ndarray = field(default_factory=lambda: np.empty(0, dtype=float))
+    _pend_lats: list[float] = field(default_factory=list)
+    _pend_lons: list[float] = field(default_factory=list)
+    _pend_ts: list[float] = field(default_factory=list)
+    _buf_min_lat: float = 90.0
+    _buf_max_lat: float = -90.0
+    volcano_source_id: Optional[str] = None
+    volcano_lat: Optional[float] = None
+    volcano_lon: Optional[float] = None
+    volcano_edifice_km: float = 0.0
     pre_merge_detection_count: Optional[int] = None
     pre_merge_frp_total_mw: Optional[float] = None
     merged_into_later_reconcil: bool = False
@@ -46,14 +58,70 @@ class _MutableEvent:
     fallback_centroid_lon: Optional[float] = None
 
     def add(self, det: object) -> None:
+        dt = ensure_utc(det.acq_datetime_utc)
+        la = float(det.latitude)
+        lo = float(det.longitude)
+        ts = dt.timestamp()
         self.detections.append(det)
-        self.lats.append(float(det.latitude))
-        self.lons.append(float(det.longitude))
-        self.det_times.append(det.acq_datetime_utc)
-        if det.acq_datetime_utc < self.first_seen_utc:
-            self.first_seen_utc = det.acq_datetime_utc
-        if det.acq_datetime_utc > self.last_seen_utc:
-            self.last_seen_utc = det.acq_datetime_utc
+        self._pend_lats.append(la)
+        self._pend_lons.append(lo)
+        self._pend_ts.append(ts)
+        if la < self._buf_min_lat:
+            self._buf_min_lat = la
+        if la > self._buf_max_lat:
+            self._buf_max_lat = la
+        if dt < self.first_seen_utc:
+            self.first_seen_utc = dt
+        if dt > self.last_seen_utc:
+            self.last_seen_utc = dt
+
+    def flush_and_prune(self, cutoff_ts: float) -> None:
+        if self._pend_lats:
+            p_lats = np.asarray(self._pend_lats, dtype=float)
+            p_lons = np.asarray(self._pend_lons, dtype=float)
+            p_ts = np.asarray(self._pend_ts, dtype=float)
+            if len(self._buf_ts) == 0:
+                self._buf_lats, self._buf_lons, self._buf_ts = p_lats, p_lons, p_ts
+            else:
+                self._buf_lats = np.concatenate([self._buf_lats, p_lats])
+                self._buf_lons = np.concatenate([self._buf_lons, p_lons])
+                self._buf_ts = np.concatenate([self._buf_ts, p_ts])
+            self._pend_lats.clear()
+            self._pend_lons.clear()
+            self._pend_ts.clear()
+        if len(self._buf_ts) > 0 and float(self._buf_ts.min()) < cutoff_ts:
+            mask = self._buf_ts >= cutoff_ts
+            self._buf_lats = self._buf_lats[mask]
+            self._buf_lons = self._buf_lons[mask]
+            self._buf_ts = self._buf_ts[mask]
+            if len(self._buf_lats) > 0:
+                self._buf_min_lat = float(self._buf_lats.min())
+                self._buf_max_lat = float(self._buf_lats.max())
+            else:
+                self._buf_min_lat = 90.0
+                self._buf_max_lat = -90.0
+
+    def min_distance_within_gap(
+        self,
+        lat_in: float,
+        lon_in: float,
+        dt_ts: float,
+        cutoff_ts: float,
+        rad_km: float,
+    ) -> tuple[float, float]:
+        self.flush_and_prune(cutoff_ts)
+        if len(self._buf_ts) == 0:
+            return float("inf"), float("inf")
+        dlat_margin = rad_km / 110.574 + 0.01
+        if lat_in < self._buf_min_lat - dlat_margin or lat_in > self._buf_max_lat + dlat_margin:
+            return float("inf"), float("inf")
+        dists = haversine_vec_km(lat_in, lon_in, self._buf_lats, self._buf_lons)
+        min_idx = int(np.argmin(dists))
+        best_d = float(dists[min_idx])
+        if best_d <= rad_km:
+            best_pt_gap = max(0.0, (dt_ts - float(self._buf_ts[min_idx])) / 3600.0)
+            return best_d, best_pt_gap
+        return float("inf"), float("inf")
 
 
 @dataclass
@@ -104,12 +172,13 @@ def associate_detections(
     existing_links: Optional[dict[str, object]] = None,
     existing_events_meta: Optional[dict[str, dict | tuple]] = None,
     external_evidence_by_event: Optional[dict[str, list[ExternalEvidenceRecord]]] = None,
+    existing_merges: Optional[Iterable[object]] = None,
     base_assoc_km: float = 3.5,
     max_gap_hours: float = 120.0,
     overpass_gap_minutes: float = 30.0,
     cooling_hours: float = 24.0,
     close_hours: float = 168.0,
-    engine_version: str = "1.1.0",
+    engine_version: str = "1.1.1",
     reference_now_utc: Optional[datetime] = None,
 ) -> AssociationOutput:
     """
@@ -126,7 +195,7 @@ def associate_detections(
     dets = sorted(
         list(all_detections_ordered),
         key=lambda d: (
-            d.acq_datetime_utc,
+            ensure_utc(d.acq_datetime_utc),
             0 if d.processing_tier == "SP" else 1,
             d.detection_uid,
         ),
@@ -134,10 +203,12 @@ def associate_detections(
     if not dets:
         return AssociationOutput(events=[], links=[], merges=[])
 
-    ref_now = reference_now_utc or max(d.acq_datetime_utc for d in dets)
+    ref_now = ensure_utc(reference_now_utc) if reference_now_utc else max(ensure_utc(d.acq_datetime_utc) for d in dets)
     existing_links = existing_links or {}
     existing_events_meta = existing_events_meta or {}
     external_evidence_by_event = external_evidence_by_event or {}
+    prev_merges_by_merged = {m.merged_event_id: m for m in (existing_merges or ())}
+    max_gap_sec = max_gap_hours * 3600.0
 
     events_by_id: dict[str, _MutableEvent] = {}
     links_by_uid: dict[str, EventDetectionLinkRecord] = {}
@@ -154,7 +225,11 @@ def associate_detections(
         return make_event_uuid(eid)
 
     for det in dets:
-        dt_utc = det.acq_datetime_utc
+        dt_utc = ensure_utc(det.acq_datetime_utc)
+        dt_ts = dt_utc.timestamp()
+        cutoff_ts = dt_ts - max_gap_sec
+        lat_in = float(det.latitude)
+        lon_in = float(det.longitude)
         # Cap footprint radius contribution to 0.35 km so extreme off-nadir MODIS scans do not bridge distinct fires
         rad_km = base_assoc_km + min(float(det.footprint_radius_km), 0.35)
 
@@ -170,20 +245,11 @@ def associate_detections(
             still_active.append(eid)
             if ev_gap_h < 0:
                 continue
+            if ev.volcano_source_id is not None and getattr(det, "source_class", None) != "active_volcano":
+                if haversine_km(lat_in, lon_in, float(ev.volcano_lat), float(ev.volcano_lon)) > ev.volcano_edifice_km:
+                    continue
 
-            # Per-detection temporal gating: only match against detections still within max_gap_hours
-            best_d = float("inf")
-            best_pt_gap = float("inf")
-            lat_in = float(det.latitude)
-            lon_in = float(det.longitude)
-            for la, lo, t_prev in zip(ev.lats, ev.lons, ev.det_times):
-                pt_gap_h = (dt_utc - t_prev).total_seconds() / 3600.0
-                if 0.0 <= pt_gap_h <= max_gap_hours:
-                    d_km = haversine_km(lat_in, lon_in, la, lo)
-                    if d_km < best_d:
-                        best_d = d_km
-                        best_pt_gap = pt_gap_h
-
+            best_d, best_pt_gap = ev.min_distance_within_gap(lat_in, lon_in, dt_ts, cutoff_ts, rad_km)
             if best_d <= rad_km:
                 candidates.append((eid, best_d, best_pt_gap))
 
@@ -195,14 +261,24 @@ def associate_detections(
                 eid = prev_link.initial_event_id
                 euuid = _meta_uuid(eid)
             else:
-                eid = make_stable_event_id(dt_utc, float(det.latitude), float(det.longitude), det.detection_uid)
+                eid = make_stable_event_id(dt_utc, lat_in, lon_in, det.detection_uid)
                 euuid = make_event_uuid(eid)
 
+            v_match = match_reference_volcano(lat_in, lon_in)
+            is_volc_anchor = bool(
+                v_match is not None
+                and v_match[1] <= v_match[0].edifice_radius_km
+                and (getattr(det, "source_class", None) == "active_volcano" or v_match[1] <= 2.0)
+            )
             ev = _MutableEvent(
                 event_id=eid,
                 event_uuid=euuid,
                 first_seen_utc=dt_utc,
                 last_seen_utc=dt_utc,
+                volcano_source_id=v_match[0].source_id if is_volc_anchor else None,
+                volcano_lat=v_match[0].latitude if is_volc_anchor else None,
+                volcano_lon=v_match[0].longitude if is_volc_anchor else None,
+                volcano_edifice_km=v_match[0].edifice_radius_km if is_volc_anchor else 0.0,
             )
             ev.add(det)
             events_by_id[eid] = ev
@@ -218,6 +294,13 @@ def associate_detections(
                 association_reason="founding_detection",
             )
         else:
+            if getattr(det, "source_class", None) != "active_volcano":
+                non_volc_cands = [c for c in candidates if events_by_id[c[0]].volcano_source_id is None]
+                if non_volc_cands:
+                    v_det = match_reference_volcano(lat_in, lon_in)
+                    if v_det is None or v_det[1] > 2.0:
+                        candidates = non_volc_cands
+
             candidates.sort(key=lambda c: (events_by_id[c[0]].first_seen_utc, c[1], c[0]))
             canon_id, best_dist, best_gap = candidates[0]
             canon_ev = events_by_id[canon_id]
@@ -239,6 +322,8 @@ def associate_detections(
             for sec_id, sec_dist, _ in candidates[1:]:
                 sec_ev = events_by_id[sec_id]
                 if sec_ev.canonical_event_id is not None or sec_id == canon_id:
+                    continue
+                if (sec_ev.volcano_source_id is not None) != (canon_ev.volcano_source_id is not None):
                     continue
                 sec_active = [d for d in sec_ev.detections if getattr(d, "superseded_by", None) is None]
                 sec_eval = sec_active if sec_active else sec_ev.detections
@@ -280,6 +365,7 @@ def associate_detections(
 
     # Late-arrival reconciliation: ensure any previously persisted event_id superseded by an earlier detection
     # is explicitly materialized as 'merged' into its current canonical root (zero zombie rows / dangling FKs).
+    reconciled_pairs: list[tuple[str, str, list[EventDetectionLinkRecord]]] = []
     for old_eid, meta in existing_events_meta.items():
         if old_eid in events_by_id:
             continue
@@ -292,8 +378,8 @@ def associate_detections(
             target_id = events_by_id[target_id].canonical_event_id  # type: ignore[assignment]
 
         meta_dict = meta if isinstance(meta, dict) else {}
-        first_dt = meta_dict.get("first_seen_utc") or min(l.associated_at_utc for l in linked_now)
-        last_dt = meta_dict.get("last_seen_utc") or max(l.associated_at_utc for l in linked_now)
+        first_dt = ensure_utc(meta_dict["first_seen_utc"]) if meta_dict.get("first_seen_utc") else min(l.associated_at_utc for l in linked_now)
+        last_dt = ensure_utc(meta_dict["last_seen_utc"]) if meta_dict.get("last_seen_utc") else max(l.associated_at_utc for l in linked_now)
         c_lat = float(meta_dict.get("centroid_lat") or 0.0)
         c_lon = float(meta_dict.get("centroid_lon") or 0.0)
         pre_cnt = meta_dict.get("pre_merge_detection_count") or len(linked_now)
@@ -312,18 +398,38 @@ def associate_detections(
             fallback_centroid_lon=c_lon,
         )
         events_by_id[old_eid] = ev_reconciled
+        reconciled_pairs.append((old_eid, target_id, linked_now))
 
-        if (old_eid, target_id) not in seen_merges:
+    for old_eid, target_id, linked_now in reconciled_pairs:
+        prev_m = prev_merges_by_merged.get(old_eid)
+        if prev_m is not None and prev_m.canonical_event_id in events_by_id:
+            pair = (prev_m.merged_event_id, prev_m.canonical_event_id)
+            if pair not in seen_merges:
+                seen_merges.add(pair)
+                merges.append(
+                    EventMergeRecord(
+                        merge_id=prev_m.merge_id,
+                        merged_event_id=prev_m.merged_event_id,
+                        canonical_event_id=prev_m.canonical_event_id,
+                        merged_at_utc=ensure_utc(prev_m.merged_at_utc),
+                        trigger_detection_uid=prev_m.trigger_detection_uid,
+                        merge_distance_km=float(prev_m.merge_distance_km),
+                        reason=prev_m.reason,
+                    )
+                )
+        elif (old_eid, target_id) not in seen_merges:
             seen_merges.add((old_eid, target_id))
+            linked_sorted = sorted(linked_now, key=lambda l: (ensure_utc(l.associated_at_utc), l.detection_uid))
+            earliest = linked_sorted[0]
             merge_id = hashlib.sha256(f"{old_eid}->{target_id}".encode("utf-8")).hexdigest()[:20]
             merges.append(
                 EventMergeRecord(
                     merge_id=merge_id,
                     merged_event_id=old_eid,
                     canonical_event_id=target_id,
-                    merged_at_utc=ref_now,
-                    trigger_detection_uid=linked_now[0].detection_uid,
-                    merge_distance_km=0.0,
+                    merged_at_utc=ensure_utc(earliest.associated_at_utc),
+                    trigger_detection_uid=earliest.detection_uid,
+                    merge_distance_km=round(float(earliest.association_distance_km), 4),
                     reason="late_arrival_chronological_reconciliation",
                 )
             )
