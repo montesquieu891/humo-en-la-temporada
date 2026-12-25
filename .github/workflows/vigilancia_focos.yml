@@ -1,0 +1,92 @@
+# Vigilancia diaria de focos FIRMS. Guía y puesta en marcha: docs/vigilancia_github_actions.md
+name: Vigilancia de focos
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # 09:17: GitHub atrasa o descarta más corridas al inicio de cada hora
+      timezone: "America/Argentina/Buenos_Aires"
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Prueba: no guarda datos ni abre issues"
+        type: boolean
+        default: true
+      hasta:
+        description: "Último día UTC a consultar (AAAA-MM-DD). Vacío = hoy"
+        type: string
+        default: ""
+
+permissions:
+  contents: write # guarda los CSV en la rama vigilancia-datos
+  issues: write # abre la alerta
+
+concurrency:
+  group: vigilancia-focos
+  cancel-in-progress: false
+
+env:
+  RAMA: vigilancia-datos
+
+defaults:
+  run:
+    shell: bash # activa pipefail: un error del script no queda tapado por `tee`
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Abrir la rama de datos
+        run: |
+          estado=0
+          git ls-remote --exit-code --heads origin "$RAMA" > /dev/null || estado=$?
+          if [ "$estado" -eq 0 ]; then
+            git fetch --depth 1 origin "$RAMA"
+            git worktree add -B "$RAMA" datos FETCH_HEAD
+          elif [ "$estado" -eq 2 ]; then # 2 = la rama no existe: primera corrida
+            git worktree add --detach datos
+            git -C datos checkout --orphan "$RAMA"
+            git -C datos rm -rfq .
+          else
+            exit "$estado" # falla de red: no crear una rama vacía encima de los datos
+          fi
+
+      - name: Consultar FIRMS
+        env:
+          FIRMS_KEY: ${{ secrets.FIRMS_KEY }}
+          HASTA: ${{ inputs.hasta }}
+        run: |
+          python3 src/vigilancia_focos.py --salida datos --alerta "$RUNNER_TEMP/alerta.md" \
+            --fallas "$RUNNER_TEMP/fallas.txt" ${HASTA:+--hasta "$HASTA"} \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ -f "$RUNNER_TEMP/alerta.md" ]; then cat "$RUNNER_TEMP/alerta.md" >> "$GITHUB_STEP_SUMMARY"; fi
+
+      # Va antes de guardar: si falla, los focos no quedan como vistos y la próxima corrida vuelve a avisar.
+      - name: Abrir la alerta
+        if: ${{ !inputs.prueba }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f "$RUNNER_TEMP/alerta.md" ]; then
+            gh issue create --title "Focos de calor cerca de localidades ($(date -u +%F))" --body-file "$RUNNER_TEMP/alerta.md"
+          fi
+
+      - name: Guardar los datos
+        if: ${{ !inputs.prueba }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C datos add focos.csv estado_fuente.csv
+          git -C datos commit -m "datos: vigilancia $(date -u +%F)"
+          git push origin "$RAMA"
+
+      # Al final, para no perder lo que sí se descargó. Un job en rojo hace que GitHub avise por mail.
+      - name: Revisar que las fuentes sigan vivas
+        run: |
+          if [ -f "$RUNNER_TEMP/fallas.txt" ]; then
+            cat "$RUNNER_TEMP/fallas.txt"
+            echo "::error::Una fuente no entregó datos. No equivale a 'sin focos'. Ver docs/vigilancia_github_actions.md"
+            exit 1
+          fi
