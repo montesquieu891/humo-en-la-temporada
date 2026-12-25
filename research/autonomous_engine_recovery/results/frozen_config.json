@@ -1,0 +1,30 @@
+{
+ "version": "recovery-lab-0.1",
+ "fitted_on": "fire years 2012-2016",
+ "evaluated_on": "2016-07-01..2022-06-15",
+ "grouping": {
+  "algorithm": "st_components",
+  "event": {
+   "r_km": 3.5,
+   "T_d": 5
+  },
+  "front": {
+   "r_km": 2,
+   "T_d": 5
+  }
+ },
+ "recurrence": {
+  "radius_km": 1,
+  "window_months": 36,
+  "lag_days": 30,
+  "min_months": 3
+ },
+ "signal_model": {
+  "intercept": -2.743061,
+  "coef_log10_n": 2.599937,
+  "report_threshold": 0.5,
+  "calibration_ref": "recovery-lab-0.1/e4_signal_meaning",
+  "domain": "Barbera et al. 2025 study area (Argentine Andean Patagonia), VIIRS S-NPP SP"
+ },
+ "sha256": "d3a8ef65012d2e43f388bd4939f168b7b5566b5429a95eb048f4b59c54a67f43"
+}

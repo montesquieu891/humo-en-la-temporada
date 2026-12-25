@@ -59,3 +59,12 @@ Un algoritmo más complejo que no mejora en TEST se descarta. Una fuente que no 
 ## 8. Desvíos
 
 (vacío al sellar)
+
+*Agregado el 25/12/2026, después de E1–E7. Lo anterior no se modificó.*
+
+1. **Geometría:** los perímetros se amplían tras simplificarlos a 10 m, por tiempo de cálculo.
+2. **E2:** se agregó el F1 de complejos con ≥ 5 focos y A1 con los parámetros de producción. No cambian la decisión.
+3. **E4–E6:** la unidad es el evento de producción (A0), no el de un candidato, porque H2 falló.
+4. **E3:** el criterio de TEST (≤ 5 %) se cumple solo como estimación puntual (0 de 30; el límite superior es 11 %).
+5. **Análisis posteriores, no planificados:** `diag_missed.py` (incendios no detectados, vertedero, Cordón Caulle) y `posthoc_online_and_power.py` (primeras horas, precisión de la auditoría). Son exploratorios.
+6. **E8, agregado después de ver E6 y antes de correrlo.** Pregunta: ¿qué fracción de los eventos **sin** incendio de referencia puede resolver la prueba Sentinel-2? Muestra al azar simple de 40 eventos dentro del área de referencia, desde el 15/12/2018 hasta el fin de TEST, con la semilla del estudio. Se informa la proporción con cicatriz, sin cicatriz y no evaluable. **No hay criterio de éxito:** es descriptivo. Una cicatriz sin perímetro no es un error de nadie: puede ser un incendio menor de 10 ha.

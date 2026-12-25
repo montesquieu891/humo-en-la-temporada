@@ -1,0 +1,112 @@
+{
+ "online": {
+  "12h": {
+   "auc": 0.763,
+   "ap": 0.438,
+   "brier": 0.119,
+   "p>=0.5": {
+    "k": 6,
+    "n": 9,
+    "ci": [
+     0.3542,
+     0.8794
+    ]
+   },
+   "ref_events_reached": "6/30"
+  },
+  "24h": {
+   "auc": 0.8,
+   "ap": 0.538,
+   "brier": 0.1064,
+   "p>=0.5": {
+    "k": 9,
+    "n": 11,
+    "ci": [
+     0.523,
+     0.9486
+    ]
+   },
+   "ref_events_reached": "9/30"
+  },
+  "72h": {
+   "auc": 0.841,
+   "ap": 0.624,
+   "brier": 0.0953,
+   "p>=0.5": {
+    "k": 12,
+    "n": 14,
+    "ci": [
+     0.6006,
+     0.9599
+    ]
+   },
+   "ref_events_reached": "12/30"
+  },
+  "final": {
+   "auc": 0.838,
+   "ap": 0.624,
+   "brier": 0.0914,
+   "p>=0.5": {
+    "k": 13,
+    "n": 15,
+    "ci": [
+     0.6212,
+     0.9626
+    ]
+   },
+   "ref_events_reached": "13/30"
+  }
+ },
+ "power": {
+  "precision_like_if_all_64_resolved": {
+   "0.5": [
+    0.381,
+    0.619
+   ],
+   "0.7": [
+    0.582,
+    0.801
+   ],
+   "0.9": [
+    0.81,
+    0.956
+   ]
+  },
+  "if_only_25pct_resolved_n16": {
+   "0.5": [
+    0.28,
+    0.72
+   ],
+   "0.7": [
+    0.444,
+    0.858
+   ],
+   "0.9": [
+    0.64,
+    0.965
+   ]
+  },
+  "bounds_with_48_of_64_unresolved": "a proportion with 16 resolved (8 positive) is only known to lie in [8/64, 56/64] without assumptions",
+  "recall_ge10ha": {
+   "20": [
+    0.387,
+    0.781
+   ],
+   "40": [
+    0.446,
+    0.736
+   ],
+   "118": [
+    0.511,
+    0.686
+   ]
+  },
+  "n_for_halfwidth_0.10_at_p0.5": 97,
+  "n_for_halfwidth_0.05_at_p0.9": 139
+ },
+ "reference_fires_per_year": {
+  "mean": 11.8,
+  "min": 2,
+  "max": 29
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "population": 78,
+ "sample": 40,
+ "status": {
+  "no_scar_detected": 26,
+  "burn_scar_detected": 12,
+  "insufficient_clear_observations": 1,
+  "scar_signal_not_robust": 1
+ },
+ "scar": {
+  "k": 12,
+  "n": 40,
+  "ci": [
+   0.1807,
+   0.4543
+  ]
+ },
+ "scar_at_recurrent": {
+  "k": 0,
+  "n": 11,
+  "ci": [
+   0.0,
+   0.2588
+  ]
+ },
+ "scar_not_recurrent": {
+  "k": 12,
+  "n": 29,
+  "ci": [
+   0.2551,
+   0.5926
+  ]
+ },
+ "scar_by_tier": {
+  "probable_wildfire": {
+   "k": 4,
+   "n": 8,
+   "ci": [
+    0.2152,
+    0.7848
+   ]
+  },
+  "suspected_wildfire": {
+   "k": 4,
+   "n": 8,
+   "ci": [
+    0.2152,
+    0.7848
+   ]
+  },
+  "thermal_detection": {
+   "k": 3,
+   "n": 23,
+   "ci": [
+    0.0454,
+    0.3213
+   ]
+  },
+  "unclassified": {
+   "k": 1,
+   "n": 1,
+   "ci": [
+    0.2065,
+    1
+   ]
+  }
+ },
+ "scar_area_ha": [
+  1.0,
+  1.2,
+  1.5,
+  1.7,
+  2.3,
+  2.3,
+  3.8,
+  3.8,
+  5.0,
+  6.4,
+  52.0,
+  95.8
+ ],
+ "prototype": {
+  "reference_fires_signal_only": {
+   "thermal_anomaly_insufficient_information": 17,
+   "signal_consistent_with_fire_ge_10ha": 12
+  },
+  "reference_fires_with_s2": {
+   "burned_surface_observed": 24,
+   "thermal_anomaly_insufficient_information": 4,
+   "signal_consistent_with_fire_ge_10ha": 1
+  },
+  "unreferenced_signal_only": {
+   "thermal_anomaly_insufficient_information": 28,
+   "recurrent_source_to_verify": 11,
+   "signal_consistent_with_fire_ge_10ha": 1
+  },
+  "unreferenced_with_s2": {
+   "thermal_anomaly_insufficient_information": 17,
+   "burned_surface_observed": 12,
+   "recurrent_source_to_verify": 11
+  }
+ }
+}

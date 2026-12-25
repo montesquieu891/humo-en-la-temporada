@@ -1,0 +1,102 @@
+{
+ "n_for_p_0.5": 11.4,
+ "prototype_TEST": {
+  "recurrent_source_to_verify": {
+   "ref_fires": 0,
+   "n": 38,
+   "p": 0.0,
+   "ci": [
+    0,
+    0.0918
+   ]
+  },
+  "signal_consistent_with_fire_ge_10ha": {
+   "ref_fires": 13,
+   "n": 15,
+   "p": 0.867,
+   "ci": [
+    0.6212,
+    0.9626
+   ]
+  },
+  "thermal_anomaly_insufficient_information": {
+   "ref_fires": 17,
+   "n": 120,
+   "p": 0.142,
+   "ci": [
+    0.0904,
+    0.2152
+   ]
+  }
+ },
+ "current_TEST": {
+  "other_thermal_anomaly": {
+   "ref_fires": 0,
+   "n": 2,
+   "p": 0.0,
+   "ci": [
+    0,
+    0.6576
+   ]
+  },
+  "probable_wildfire": {
+   "ref_fires": 18,
+   "n": 38,
+   "p": 0.474,
+   "ci": [
+    0.3248,
+    0.6274
+   ]
+  },
+  "suspected_wildfire": {
+   "ref_fires": 7,
+   "n": 31,
+   "p": 0.226,
+   "ci": [
+    0.1139,
+    0.3981
+   ]
+  },
+  "thermal_detection": {
+   "ref_fires": 5,
+   "n": 100,
+   "p": 0.05,
+   "ci": [
+    0.0215,
+    0.1118
+   ]
+  },
+  "unclassified": {
+   "ref_fires": 0,
+   "n": 2,
+   "p": 0.0,
+   "ci": [
+    0,
+    0.6576
+   ]
+  }
+ },
+ "crosstab": {
+  "recurrent_source_to_verify": {
+   "other_thermal_anomaly": 2,
+   "probable_wildfire": 7,
+   "suspected_wildfire": 7,
+   "thermal_detection": 21,
+   "unclassified": 1
+  },
+  "signal_consistent_with_fire_ge_10ha": {
+   "other_thermal_anomaly": 0,
+   "probable_wildfire": 15,
+   "suspected_wildfire": 0,
+   "thermal_detection": 0,
+   "unclassified": 0
+  },
+  "thermal_anomaly_insufficient_information": {
+   "other_thermal_anomaly": 0,
+   "probable_wildfire": 16,
+   "suspected_wildfire": 24,
+   "thermal_detection": 79,
+   "unclassified": 1
+  }
+ }
+}

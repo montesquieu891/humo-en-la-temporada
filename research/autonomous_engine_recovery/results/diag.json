@@ -1,0 +1,147 @@
+{
+ "missed_ge100": [
+  {
+   "fire_id": "2014_603743496",
+   "area_ha": 117,
+   "window": [
+    "2013-09-29",
+    "2013-11-23"
+   ],
+   "detections_within_400d": {}
+  },
+  {
+   "fire_id": "2015_-1152954329",
+   "area_ha": 1458,
+   "window": [
+    "2015-01-22",
+    "2015-03-18"
+   ],
+   "detections_within_400d": {
+    "2015-05": 1
+   }
+  },
+  {
+   "fire_id": "2016_-665619614",
+   "area_ha": 448,
+   "window": [
+    "2015-09-12",
+    "2015-11-05"
+   ],
+   "detections_within_400d": {}
+  },
+  {
+   "fire_id": "2021_1071",
+   "area_ha": 245,
+   "window": [
+    "2021-02-24",
+    "2021-03-26"
+   ],
+   "detections_within_400d": {
+    "2021-01": 4
+   }
+  }
+ ],
+ "system_recall_probable_or_suspected": {
+  "10-25": {
+   "k": 13,
+   "n": 38,
+   "ci": [
+    0.2121,
+    0.5011
+   ]
+  },
+  "25-100": {
+   "k": 22,
+   "n": 40,
+   "ci": [
+    0.3983,
+    0.6929
+   ]
+  },
+  ">=100": {
+   "k": 36,
+   "n": 40,
+   "ci": [
+    0.7695,
+    0.9604
+   ]
+  },
+  "all": {
+   "k": 71,
+   "n": 118,
+   "ci": [
+    0.5115,
+    0.6855
+   ]
+  }
+ },
+ "system_recall_probable": {
+  "10-25": {
+   "k": 7,
+   "n": 38,
+   "ci": [
+    0.0922,
+    0.3342
+   ]
+  },
+  "25-100": {
+   "k": 19,
+   "n": 40,
+   "ci": [
+    0.3294,
+    0.625
+   ]
+  },
+  ">=100": {
+   "k": 35,
+   "n": 40,
+   "ci": [
+    0.7389,
+    0.9454
+   ]
+  },
+  "all": {
+   "k": 61,
+   "n": 118,
+   "ci": [
+    0.4277,
+    0.6051
+   ]
+  }
+ },
+ "bariloche_landfill_2km": {
+  "events": 41,
+  "labelled_probable_or_suspected": 18,
+  "flagged_recurrent_rec>=3": 34,
+  "wildfire_label_and_recurrent": 14,
+  "tiers": {
+   "thermal_detection": 23,
+   "probable_wildfire": 10,
+   "suspected_wildfire": 8
+  }
+ },
+ "cordon_caulle_vent_4km": {
+  "events": 61,
+  "labelled_probable_or_suspected": 9,
+  "flagged_recurrent_rec>=3": 57,
+  "wildfire_label_and_recurrent": 8,
+  "tiers": {
+   "volcanic_or_persistent_source": 44,
+   "thermal_detection": 8,
+   "probable_wildfire": 6,
+   "suspected_wildfire": 3
+  }
+ },
+ "caulle_vent_in_volcano_catalogue": false,
+ "caulle_distance_to_catalogue_point_km": 8.1,
+ "wildfire_labels_in_area_at_recurrent_sites": {
+  "DEV": [
+   7,
+   122
+  ],
+  "TEST": [
+   14,
+   69
+  ]
+ }
+}
