@@ -1,0 +1,411 @@
+[
+ {
+  "event_id": "EVT-20240126-4280S-7162W-cef0c04d",
+  "original_record_id": "APN-PNLA-2024-ARROYO-CENTINELA",
+  "original_agency": "APN / SNMF / SPMF Chubut",
+  "original_url": "https://www.argentina.gob.ar/",
+  "original_status": "confirmed",
+  "original_reported_ha": 5971.0,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "snmf_20240228#vegetation_fire",
+    "cls": "verified_primary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 6924.0,
+    "url": "https://www.argentina.gob.ar/sites/default/files/2024/01/reporte_diario_28-02-2024.pdf"
+   },
+   {
+    "record_id": "apn_415848#vegetation_fire",
+    "cls": "verified_primary_source",
+    "stance": "inconclusive",
+    "hypothesis": "vegetation_fire",
+    "ha": 8000.0,
+    "url": "https://www.argentina.gob.ar/node/415848"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20241226-4145S-7177W-bfc18728",
+  "original_record_id": "APN-PNNH-2024-LOS-MANZANOS",
+  "original_agency": "APN - PN Nahuel Huapi",
+  "original_url": "https://earthobservatory.nasa.gov/",
+  "original_status": "confirmed",
+  "original_reported_ha": 10000.0,
+  "review_class": "invalid_reference",
+  "reason": "La URL es la portada de otro organismo que el citado; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "snmf_2025_01#vegetation_fire",
+    "cls": "verified_primary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 3420.0,
+    "url": "https://www.argentina.gob.ar/sites/default/files/2018/05/enero_2025.pdf"
+   },
+   {
+    "record_id": "snmf_2025_03#vegetation_fire",
+    "cls": "verified_primary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 12600.0,
+    "url": "https://www.argentina.gob.ar/sites/default/files/2018/05/marzo_2025.pdf"
+   },
+   {
+    "record_id": "anb_97392#vegetation_fire",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 11475.0,
+    "url": "https://www.anbariloche.com.ar/noticias/2025/03/03/97392-el-gran-incendio-del-parque-nacional-nahuel-huapi-se-encuentra-detenido"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20250130-3952S-7133W-ab947cc0",
+  "original_record_id": "APN-PNL-2025-VALLE-MAGDALENA",
+  "original_agency": "APN / SNMF - PN Lanin",
+  "original_url": "https://www.argentina.gob.ar/",
+  "original_status": "confirmed",
+  "original_reported_ha": 19380.0,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "snmf_2025_03#vegetation_fire",
+    "cls": "verified_primary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 24100.0,
+    "url": "https://www.argentina.gob.ar/sites/default/files/2018/05/marzo_2025.pdf"
+   },
+   {
+    "record_id": "nqn_312470#vegetation_fire",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 19380.0,
+    "url": "https://www.noticiasnqn.com.ar/noticias/2025/04/23/312470-el-incendio-en-valle-magdalena-en-el-parque-nacional-lanin-esta-extinguido-tras-casi-tres-meses-de-combate"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20250115-4223S-7142W-64420528",
+  "original_record_id": "SPMF-2025-EPUYEN",
+  "original_agency": "SPMF Chubut / SNMF",
+  "original_url": "https://www.chubut.gob.ar/",
+  "original_status": "confirmed",
+  "original_reported_ha": 3530.0,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "anb_96949#vegetation_fire",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 3075.0,
+    "url": "https://www.anbariloche.com.ar/noticias/2025/01/27/96949-epuyen-el-fuego-consumio-mas-de-3-mil-hectareas-de-bosque"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20250131-4187S-7156W-bdd48865",
+  "original_record_id": "SPLIF-2025-CONFLUENCIA-EL-BOLSON",
+  "original_agency": "SPLIF Rio Negro / SNMF",
+  "original_url": "https://rionegro.gov.ar/",
+  "original_status": "confirmed",
+  "original_reported_ha": 3825.0,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "rn_52689#vegetation_fire",
+    "cls": "verified_primary_source",
+    "stance": "inconclusive",
+    "hypothesis": "vegetation_fire",
+    "ha": null,
+    "url": "https://rionegro.gov.ar/articulo/52689/gobierno-provincial-coordina-con-instituciones-por-el-incendio-confluencia"
+   },
+   {
+    "record_id": "rn_53087#vegetation_fire",
+    "cls": "verified_primary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 3892.0,
+    "url": "https://rionegro.gov.ar/articulo/53087/esta-controlado-el-incendio-en-el-bolson"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20250216-4306S-7130W-36dd5f06",
+  "original_record_id": "SPMF-2025-PIEDRA-HOLDICH-NAHUELPAN",
+  "original_agency": "SPMF Chubut",
+  "original_url": "https://www.chubut.gob.ar/",
+  "original_status": "confirmed",
+  "original_reported_ha": 2000.0,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "cho_2000ha#vegetation_fire",
+    "cls": "verified_secondary_source",
+    "stance": "inconclusive",
+    "hypothesis": "vegetation_fire",
+    "ha": 2000.0,
+    "url": "https://cholilaonline.ar/2025/02/incendio-trevelin-2000-hectareas.html"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20250220-4292S-7162W-0cf79300",
+  "original_record_id": "APN-PNLA-2025-BUSTAMANTE",
+  "original_agency": "APN - PN Los Alerces",
+  "original_url": "https://www.argentina.gob.ar/",
+  "original_status": "confirmed",
+  "original_reported_ha": 320.0,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "jor_390137#vegetation_fire",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 1046.0,
+    "url": "https://diariojornada.com.ar/390137/policiales/dieron_por_extinguido_el_incendio_de_ex_poblacion_bustamante"
+   },
+   {
+    "record_id": "cho_bust#vegetation_fire",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 320.0,
+    "url": "https://cholilaonline.ar/2025/02/incendio-en-parque.html"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20260105-4214S-7153W-823eb9a2",
+  "original_record_id": "SPMF-2026-PUERTO-PATRIADA-EPUYEN",
+  "original_agency": "SPMF Chubut / SNMF",
+  "original_url": "https://www.chubut.gob.ar/",
+  "original_status": "confirmed",
+  "original_reported_ha": 30600.0,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "rio_patr#vegetation_fire",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": 11970.0,
+    "url": "https://www.rionegro.com.ar/?p=4431857"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20260104-4270S-7190W-eda238b8",
+  "original_record_id": "APN-PNLA-2026-PUERTO-CAFE-CHOLILA",
+  "original_agency": "APN / SPMF Chubut / SNMF",
+  "original_url": "https://www.chubut.gob.ar/",
+  "original_status": "confirmed",
+  "original_reported_ha": null,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "apn_497937#vegetation_fire",
+    "cls": "verified_primary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": null,
+    "url": "https://www.argentina.gob.ar/node/497937"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20241209-4117S-7136W-ee7543ca",
+  "original_record_id": "BARILOCHE-VERTEDERO-RN40-20241209",
+  "original_agency": "Municipalidad de Bariloche / SPLIF",
+  "original_url": "https://www.bariloche.gov.ar/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "anb_96446#non_wildfire_origin",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "non_wildfire_origin",
+    "ha": null,
+    "url": "https://www.anbariloche.com.ar/noticias/2024/12/11/96446-una-manana-cubierta-de-humo-en-el-alto-de-bariloche"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20260107-4117S-7135W-abdb8535",
+  "original_record_id": "BARILOCHE-VERTEDERO-RN40-20260107",
+  "original_agency": "Municipalidad de Bariloche / SPLIF",
+  "original_url": "https://www.bariloche.gov.ar/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "anb_101723#non_wildfire_origin",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "non_wildfire_origin",
+    "ha": null,
+    "url": "https://www.anbariloche.com.ar/noticias/2026/01/07/101723-el-incendio-del-vertedero-se-encuentra-contenido"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20231103-3942S-7194W-e01d719f",
+  "original_record_id": "OVDAS-VILLARRICA-20231103",
+  "original_agency": "SERNAGEOMIN / OVDAS Chile",
+  "original_url": "https://www.senapred.cl/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "invalid_reference",
+  "reason": "La URL es la portada de otro organismo que el citado; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "eu_villarrica#non_wildfire_origin",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "non_wildfire_origin",
+    "ha": null,
+    "url": "https://eu-space.europa.eu/components/earth-observation-copernicus/image-of-day/yellow-alert-volcanic-activity-villarica-volcano"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20231121-3942S-7194W-2fd892d7",
+  "original_record_id": "OVDAS-VILLARRICA-20231121",
+  "original_agency": "SERNAGEOMIN / OVDAS Chile",
+  "original_url": "https://www.senapred.cl/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "invalid_reference",
+  "reason": "La URL es la portada de otro organismo que el citado; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "ddc_naranja#non_wildfire_origin",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "non_wildfire_origin",
+    "ha": null,
+    "url": "https://diariodecuyo.com.ar/mundo/Emiten-un-alerta-naranja-por-fuerte-actividad-en-el-volcan-Villarrica-en-el-limite-entre-Chile-y-Neuquen-20231225-0022.html"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20240501-3942S-7194W-ec7f1a5f",
+  "original_record_id": "OVDAS-VILLARRICA-20240501",
+  "original_agency": "SERNAGEOMIN / OVDAS Chile",
+  "original_url": "https://www.senapred.cl/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "invalid_reference",
+  "reason": "La URL es la portada de otro organismo que el citado; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": []
+ },
+ {
+  "event_id": "EVT-20240510-3942S-7194W-0a51b2b1",
+  "original_record_id": "OVDAS-VILLARRICA-20240510",
+  "original_agency": "SERNAGEOMIN / OVDAS Chile",
+  "original_url": "https://www.senapred.cl/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "invalid_reference",
+  "reason": "La URL es la portada de otro organismo que el citado; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": []
+ },
+ {
+  "event_id": "EVT-20240723-3942S-7194W-8ec5f229",
+  "original_record_id": "OVDAS-VILLARRICA-20240723",
+  "original_agency": "SERNAGEOMIN / OVDAS Chile",
+  "original_url": "https://www.senapred.cl/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "invalid_reference",
+  "reason": "La URL es la portada de otro organismo que el citado; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "rav13_2024#non_wildfire_origin",
+    "cls": "verified_primary_source",
+    "stance": "inconclusive",
+    "hypothesis": "non_wildfire_origin",
+    "ha": null,
+    "url": "https://rionegro.com.ar/wp-content/uploads/2024/07/RAV_20240720_LosRios_v13.pdf"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20241231-4117S-7135W-242f3664",
+  "original_record_id": "BARILOCHE-VERTEDERO-RN40-20241231",
+  "original_agency": "Municipalidad de Bariloche / SPLIF",
+  "original_url": "https://www.bariloche.gov.ar/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "anb_96698#non_wildfire_origin",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "non_wildfire_origin",
+    "ha": null,
+    "url": "https://www.anbariloche.com.ar/noticias/2025/01/06/96698-vecinos-preocupados-por-los-reiterados-incendios-en-el-vertedero"
+   },
+   {
+    "record_id": "anb_96698#vegetation_fire",
+    "cls": "verified_secondary_source",
+    "stance": "supports",
+    "hypothesis": "vegetation_fire",
+    "ha": null,
+    "url": "https://www.anbariloche.com.ar/noticias/2025/01/06/96698-vecinos-preocupados-por-los-reiterados-incendios-en-el-vertedero"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20260226-4117S-7135W-689269a9",
+  "original_record_id": "BARILOCHE-VERTEDERO-RN40-20260226",
+  "original_agency": "Municipalidad de Bariloche / SPLIF",
+  "original_url": "https://www.bariloche.gov.ar/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": [
+   {
+    "record_id": "rn_58055#non_wildfire_origin",
+    "cls": "verified_primary_source",
+    "stance": "supports",
+    "hypothesis": "non_wildfire_origin",
+    "ha": null,
+    "url": "https://rionegro.gov.ar/articulo/58055/parte-splif-se-sostienen-indices-elevados-por-riesgo-de-incendios"
+   }
+  ]
+ },
+ {
+  "event_id": "EVT-20240103-4117S-7135W-dcd989a5",
+  "original_record_id": "BARILOCHE-VERTEDERO-RN40-20240103",
+  "original_agency": "Municipalidad de Bariloche / SPLIF",
+  "original_url": "https://www.bariloche.gov.ar/",
+  "original_status": "refuted",
+  "original_reported_ha": null,
+  "review_class": "unverified_reference",
+  "reason": "La URL es la portada genérica del organismo; el identificador no figura en ninguna fuente pública localizada.",
+  "replacement": []
+ }
+]

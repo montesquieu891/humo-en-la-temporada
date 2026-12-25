@@ -1,8 +1,26 @@
-"""Reproducible statistical validation metrics (conditioned on verifiable events + Wilson 95% CI)."""
+"""Validation metrics v1.3.1: explicit denominators, site dependence and no pass/fail thresholds.
+
+Input rows (one per sampled event): event_id, evidence_tier (thermal, before evidence), detection_count, first_seen_utc,
+site_2km/site_5km/site_10km, inclusion_probability (or absent), documentary_label (fire | non_fire | conflicting | unverified),
+s2_status, mcd_status.
+"""
 from __future__ import annotations
 
 import math
-from typing import Any
+from typing import Any, Callable
+
+import numpy as np
+
+PREDICTED_FIRE = {"probable_wildfire", "suspected_wildfire"}
+S2_USABLE = {"burn_scar_detected", "no_scar_detected", "burn_scar_ambiguous_attribution", "scar_signal_not_robust"}
+MCD_USABLE = {"burn_area_detected", "no_burned_area_detected"}
+NOT_CALCULABLE = {
+    "sensitivity_recall": "No reference universe of fires: undetected fires are unknown.",
+    "false_negative_rate": "Complement of sensitivity: same missing denominator.",
+    "specificity": "No reference universe of non-fire places and times.",
+    "false_positive_rate": "Needs all true negatives as denominator. (1 - precision) is the false discovery rate, not the FPR.",
+    "f1": "Combines precision and sensitivity.",
+}
 
 
 def wilson_ci(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
@@ -16,112 +34,127 @@ def wilson_ci(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
     return round(max(0.0, center - half), 4), round(min(1.0, center + half), 4)
 
 
-def compute_validation_metrics(consolidated_events: list[dict[str, Any]]) -> dict[str, Any]:
-    """
-    Compute stratum confusion matrix, verifiability rate, conditional precision/FPR,
-    H1/H2/H3 hypothesis checks, and envelope-to-burned-area ratios.
-    """
-    total = len(consolidated_events)
-    verifiable = [
-        e for e in consolidated_events
-        if e["final_phenomenon_label"] not in {"unverifiable_cloud_occluded", "inconclusive"}
-    ]
-    unverifiable = [
-        e for e in consolidated_events
-        if e["final_phenomenon_label"] in {"unverifiable_cloud_occluded", "inconclusive"}
-    ]
+Row = dict[str, Any]
 
-    by_stratum: dict[str, dict[str, Any]] = {}
-    for e in consolidated_events:
-        st = str(e["stratum"])
-        slot = by_stratum.setdefault(
-            st,
-            {"total": 0, "verifiable": 0, "unverifiable": 0, "labels": {}},
-        )
-        slot["total"] += 1
-        lbl = str(e["final_phenomenon_label"])
-        slot["labels"][lbl] = slot["labels"].get(lbl, 0) + 1
-        if lbl in {"unverifiable_cloud_occluded", "inconclusive"}:
-            slot["unverifiable"] += 1
-        else:
-            slot["verifiable"] += 1
 
-    # Hypothesis checks
-    # H1: >= 85% of verifiable probable_wildfire >= 10 detections are confirmed wildfires
-    h1_pool = [e for e in consolidated_events if e["pre_evidence_tier"] == "probable_wildfire" and e["detection_count"] >= 10]
-    h1_ver = [e for e in h1_pool if e["final_phenomenon_label"] not in {"unverifiable_cloud_occluded", "inconclusive"}]
-    h1_conf = [e for e in h1_ver if e["final_phenomenon_label"] == "wildfire"]
-    h1_rate = (len(h1_conf) / len(h1_ver)) if h1_ver else 0.0
+def _proportion(
+    rows: list[Row], hit: Callable[[Row], bool], site_key: str, weighted: bool, reps: int = 2000, seed: int = 131
+) -> dict[str, Any]:
+    """Proportion of `hit` among `rows` (rows ARE the denominator), with event Wilson and site-cluster bootstrap intervals."""
+    n = len(rows)
+    if n == 0:
+        return {"k": 0, "n": 0, "estimate": None, "note": "empty denominator"}
+    y = np.array([bool(hit(r)) for r in rows], dtype=float)
+    w = np.array([1.0 / float(r["inclusion_probability"]) if weighted else 1.0 for r in rows])
+    sites = np.array([r[site_key] for r in rows])
+    uniq = np.unique(sites)
+    est = float((w * y).sum() / w.sum())
+    out: dict[str, Any] = {
+        "k": int(y.sum()), "n": n, "sites": int(len(uniq)), "estimate": round(est, 4), "weighted": weighted,
+        "unweighted_share": round(float(y.mean()), 4), "wilson_95_events": list(wilson_ci(int(y.sum()), n)),
+    }
+    if y.min() == y.max():
+        out["ci_95_site"] = list(wilson_ci(len(uniq) if y[0] else 0, len(uniq)))
+        out["ci_method"] = "wilson_n_sites (bootstrap degenerate)"
+    elif len(uniq) < 5:
+        out["ci_95_site"] = None
+        out["ci_method"] = "not reported: fewer than 5 sites"
+    else:
+        num = np.array([(w * y)[sites == s].sum() for s in uniq])
+        den = np.array([w[sites == s].sum() for s in uniq])
+        pick = np.random.default_rng(seed).integers(0, len(uniq), size=(reps, len(uniq)))
+        boot = num[pick].sum(axis=1) / den[pick].sum(axis=1)
+        out["ci_95_site"] = [round(float(q), 4) for q in np.percentile(boot, [2.5, 97.5])]
+        out["ci_method"] = f"site cluster bootstrap ({reps} reps, seed {seed})"
+    return out
 
-    # H2: 100% of volcanic_or_persistent_source (Villarrica) match volcanic activity
-    h2_pool = [e for e in consolidated_events if e["pre_evidence_tier"] == "volcanic_or_persistent_source"]
-    h2_volc = [e for e in h2_pool if e["final_phenomenon_label"] == "volcanic"]
-    h2_rate = (len(h2_volc) / len(h2_pool)) if h2_pool else 0.0
 
-    # H3: 1-2 detection events near localities have significant non-wildfire / false-positive rate
-    h3_pool = [
-        e for e in consolidated_events
-        if e["detection_count"] <= 2 and float(e.get("nearest_locality_km", 999.0)) <= 6.0
-    ]
-    h3_ver = [e for e in h3_pool if e["final_phenomenon_label"] not in {"unverifiable_cloud_occluded", "inconclusive"}]
-    h3_non_wf = [e for e in h3_ver if e["final_phenomenon_label"] != "wildfire"]
-    h3_rate = (len(h3_non_wf) / len(h3_ver)) if h3_ver else 0.0
+def _s2(r: Row) -> bool:
+    return r["s2_status"] == "burn_scar_detected"
 
-    # Overall wildfire precision on wildfire-predicted strata (probable + suspected)
-    pred_wf = [
-        e for e in verifiable
-        if e["pre_evidence_tier"] in {"probable_wildfire", "suspected_wildfire"}
-    ]
-    true_wf = [e for e in pred_wf if e["final_phenomenon_label"] == "wildfire"]
-    prec_wf = (len(true_wf) / len(pred_wf)) if pred_wf else 0.0
 
-    # Area ratio: thermal_envelope_ha / s2_burned_area_ha and / reported_burned_ha
-    s2_ratios = []
-    rep_ratios = []
-    for e in consolidated_events:
-        env_ha = float(e["thermal_envelope_km2"]) * 100.0
-        s2_ha = e.get("s2_burned_area_ha")
-        rep_ha = e.get("reported_burned_ha")
-        if s2_ha and float(s2_ha) > 0:
-            s2_ratios.append({"event_id": e["event_id"], "env_ha": round(env_ha, 2), "s2_ha": float(s2_ha), "ratio_env_to_s2": round(env_ha / float(s2_ha), 3)})
-        if rep_ha and float(rep_ha) > 0:
-            rep_ratios.append({"event_id": e["event_id"], "env_ha": round(env_ha, 2), "reported_ha": float(rep_ha), "ratio_env_to_reported": round(env_ha / float(rep_ha), 3)})
+def _mcd(r: Row) -> bool:
+    return r["mcd_status"] == "burn_area_detected"
 
+
+def _count(rows: list[Row], key: Callable[[Row], Any]) -> dict[str, int]:
+    out: dict[str, int] = {}
+    for r in rows:
+        out[str(key(r))] = out.get(str(key(r)), 0) + 1
+    return dict(sorted(out.items()))
+
+
+def documentary_precision(rows: list[Row], site_key: str = "site_5km", weighted: bool = False) -> dict[str, Any]:
+    """fire / (fire + non_fire) among events predicted as fire. Conditional on a verified document existing."""
+    pred = [r for r in rows if r["evidence_tier"] in PREDICTED_FIRE]
+    known = [r for r in pred if r["documentary_label"] in {"fire", "non_fire"}]
+    fire = sum(r["documentary_label"] == "fire" for r in pred)
+    non = sum(r["documentary_label"] == "non_fire" for r in pred)
+    res = _proportion(known, lambda r: r["documentary_label"] == "fire", site_key, weighted)
+    res.update(
+        predicted_events=len(pred), labels=_count(pred, lambda r: r["documentary_label"]), without_label=len(pred) - len(known),
+        bounds_all_predicted=[round(fire / len(pred), 4), round((len(pred) - non) / len(pred), 4)] if pred else None,
+        caveat="Events with a document are larger and better known: not an estimate for the whole catalogue.",
+    )
+    return res
+
+
+def compute_validation_report(rows: list[Row], sample: str, weighted: bool = False, site_key: str = "site_5km") -> dict[str, Any]:
+    if weighted and any(not r.get("inclusion_probability") for r in rows):
+        raise ValueError("A weighted report needs inclusion_probability for every event.")
+
+    def prop(sub: list[Row], hit: Callable[[Row], bool], key: str = site_key) -> dict[str, Any]:
+        return _proportion(sub, hit, key, weighted)
+
+    def usable(r: Row) -> bool:
+        return r["s2_status"] in S2_USABLE or r["mcd_status"] in MCD_USABLE
+
+    def corroborated(r: Row) -> bool:
+        return _s2(r) or _mcd(r)
+
+    def conclusive(r: Row) -> bool:
+        return r["documentary_label"] in {"fire", "non_fire"} or corroborated(r)
+
+    def block(sub: list[Row]) -> dict[str, Any]:
+        return {
+            "events": len(sub), "sites": len({r[site_key] for r in sub}),
+            "satellite_corroboration": prop([r for r in sub if usable(r)], corroborated),
+            "sentinel2_corroboration": prop([r for r in sub if r["s2_status"] in S2_USABLE], _s2),
+            "documentary_labels": _count(sub, lambda r: r["documentary_label"]),
+        }
+
+    def by(key: Callable[[Row], Any]) -> dict[str, Any]:
+        return {k: block([r for r in rows if str(key(r)) == k]) for k in sorted({str(key(r)) for r in rows})}
+
+    def season(r: Row) -> str:
+        y, m = int(str(r["first_seen_utc"])[:4]), int(str(r["first_seen_utc"])[5:7])
+        return f"{y}-{(y + 1) % 100:02d}" if m >= 7 else f"{y - 1}-{y % 100:02d}"
+
+    ge10 = [r for r in rows if r["evidence_tier"] == "probable_wildfire" and int(r["detection_count"]) >= 10]
+    volcanic = [r for r in rows if r["evidence_tier"] == "volcanic_or_persistent_source"]
+    small = [r for r in rows if int(r["detection_count"]) <= 2]
+    agreement = [r for r in rows if r["s2_status"] in S2_USABLE and r["mcd_status"] in MCD_USABLE]
     return {
-        "total_sample_events": total,
-        "verifiable_events": len(verifiable),
-        "unverifiable_events": len(unverifiable),
-        "verifiability_rate": round(len(verifiable) / total, 4) if total else 0.0,
-        "stratum_breakdown": by_stratum,
-        "conditional_wildfire_precision_probable_plus_suspected": {
-            "true_wildfires": len(true_wf),
-            "verifiable_predicted": len(pred_wf),
-            "precision": round(prec_wf, 4),
-            "wilson_95_ci": list(wilson_ci(len(true_wf), len(pred_wf))),
+        "sample": sample, "weighted": weighted, "events": len(rows), "sites": {k: len({r[k] for r in rows}) for k in ("site_2km", "site_5km", "site_10km")},
+        "coverage": {
+            "conclusive_any": prop(rows, conclusive),
+            "sentinel2_usable": prop(rows, lambda r: r["s2_status"] in S2_USABLE),
+            "mcd64a1_readable": prop(rows, lambda r: r["mcd_status"] in MCD_USABLE),
+            "verified_document": prop(rows, lambda r: r["documentary_label"] in {"fire", "non_fire", "conflicting"}),
         },
-        "hypotheses": {
-            "H1_probable_ge10_confirmed_rate": {
-                "confirmed": len(h1_conf),
-                "verifiable": len(h1_ver),
-                "total": len(h1_pool),
-                "rate": round(h1_rate, 4),
-                "wilson_95_ci": list(wilson_ci(len(h1_conf), len(h1_ver))),
-                "passed": h1_rate >= 0.85,
-            },
-            "H2_villarrica_volcanic_rate": {
-                "volcanic": len(h2_volc),
-                "total": len(h2_pool),
-                "rate": round(h2_rate, 4),
-                "passed": h2_rate == 1.0,
-            },
-            "H3_small_periurban_non_wildfire_rate": {
-                "non_wildfire": len(h3_non_wf),
-                "verifiable": len(h3_ver),
-                "total": len(h3_pool),
-                "rate": round(h3_rate, 4),
-                "wilson_95_ci": list(wilson_ci(len(h3_non_wf), len(h3_ver))),
-            },
+        "satellite_corroboration_overall": block(rows),
+        "satellite_corroboration_site_sensitivity": {k: prop([r for r in rows if usable(r)], corroborated, k) for k in ("site_2km", "site_5km", "site_10km")},
+        "by_thermal_class": by(lambda r: r["evidence_tier"]),
+        "by_locality_distance": by(lambda r: "near_le_5km" if float(r["nearest_locality_km"]) <= 5 else "far_gt_5km"),
+        "by_season": by(season),
+        "documentary_precision_probable_plus_suspected": documentary_precision(rows, site_key, weighted),
+        "status_counts": {"s2": _count(rows, lambda r: r["s2_status"]), "mcd64a1": _count(rows, lambda r: r["mcd_status"]), "documentary": _count(rows, lambda r: r["documentary_label"])},
+        "s2_vs_mcd64a1": _count(agreement, lambda r: f"s2_{'yes' if _s2(r) else 'no'}|mcd_{'yes' if _mcd(r) else 'no'}"),
+        "exploratory_hypotheses": {
+            "note": "Descriptive only: no pass/fail. H1 and H2 were written before the results; the sample was not random and the 6 km cut of H3 was post hoc.",
+            "H1_probable_ge10": block(ge10),
+            "H2_volcanic_class": block(volcanic),
+            "H3_le2_detections_no_distance_cut": block(small),
         },
-        "envelope_vs_s2_area_ratios": s2_ratios,
-        "envelope_vs_reported_area_ratios": rep_ratios,
+        "not_calculable": NOT_CALCULABLE,
     }

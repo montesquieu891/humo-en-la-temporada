@@ -1,0 +1,72 @@
+{
+ "catalogue_v1_1_1_vs_v1_3_1": {
+  "events": [
+   164,
+   164
+  ],
+  "same_ids": true,
+  "columns_equal": {
+   "centroid_lat": true,
+   "centroid_lon": true,
+   "detection_count": true,
+   "overpass_count": true,
+   "frp_max_mw": true,
+   "thermal_envelope_km2": true,
+   "evidence_tier": true,
+   "lifecycle_status": true,
+   "first_seen_utc": true,
+   "last_seen_utc": true
+  },
+  "geometry_equal": true,
+  "detection_links_equal": true
+ },
+ "status_v1_3_0": {
+  "unverified": 107,
+  "externally_confirmed": 25,
+  "externally_refuted": 10
+ },
+ "status_v1_3_1": {
+  "unverified": 100,
+  "externally_confirmed": 23,
+  "burned_area_supported": 13,
+  "externally_refuted": 5,
+  "conflicting": 1
+ },
+ "tier_v1_3_0": {
+  "thermal_detection": 67,
+  "externally_confirmed_wildfire": 25,
+  "suspected_wildfire": 22,
+  "probable_wildfire": 18,
+  "volcanic_or_persistent_source": 5,
+  "other_thermal_anomaly": 5
+ },
+ "tier_v1_3_1": {
+  "thermal_detection": 68,
+  "externally_confirmed_wildfire": 23,
+  "probable_wildfire": 21,
+  "suspected_wildfire": 20,
+  "volcanic_or_persistent_source": 5,
+  "other_thermal_anomaly": 4,
+  "unclassified": 1
+ },
+ "transitions": {
+  "unverified -> unverified": 94,
+  "externally_confirmed -> externally_confirmed": 16,
+  "externally_confirmed -> burned_area_supported": 7,
+  "unverified -> externally_confirmed": 7,
+  "unverified -> burned_area_supported": 6,
+  "externally_refuted -> externally_refuted": 5,
+  "externally_refuted -> unverified": 4,
+  "externally_confirmed -> unverified": 2,
+  "externally_refuted -> conflicting": 1
+ },
+ "upgrade_equals_fresh": {
+  "st": true,
+  "tier": true,
+  "detection_count": true,
+  "flags": false
+ },
+ "upgrade_flag_differences": {
+  "unverified_external_references_not_counted": 19
+ }
+}

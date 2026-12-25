@@ -1,0 +1,253 @@
+{
+ "event_id": "EVT-20240501-3942S-7194W-ec7f1a5f",
+ "s2": {
+  "event_id": "EVT-20240501-3942S-7194W-ec7f1a5f",
+  "evidence_type": "sentinel2_dnbr",
+  "hypothesis": "burned_surface",
+  "stance": "inconclusive",
+  "status": "insufficient_clear_observations",
+  "missing_side": [
+   "post"
+  ],
+  "scene_log": {
+   "pre": [
+    {
+     "day": "2024-04-29",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-27",
+     "clear_env": 0.0,
+     "clear_ring": 0.001,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-24",
+     "clear_env": 0.054,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-22",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-19",
+     "clear_env": 0.0,
+     "clear_ring": 0.005,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-17",
+     "clear_env": 0.022,
+     "clear_ring": 0.345,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-14",
+     "clear_env": 0.0,
+     "clear_ring": 0.018,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-12",
+     "clear_env": 0.533,
+     "clear_ring": 0.803,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-09",
+     "clear_env": 0.154,
+     "clear_ring": 0.8,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-07",
+     "clear_env": 0.036,
+     "clear_ring": 0.656,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-04",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-04-02",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-03-30",
+     "clear_env": 0.912,
+     "clear_ring": 0.554,
+     "result": "usable"
+    },
+    {
+     "day": "2024-03-28",
+     "clear_env": 0.96,
+     "clear_ring": 0.894,
+     "result": "usable"
+    }
+   ],
+   "post": [
+    {
+     "day": "2024-05-04",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-07",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-09",
+     "clear_env": 0.001,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-12",
+     "clear_env": 0.015,
+     "clear_ring": 0.01,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-14",
+     "clear_env": 0.014,
+     "clear_ring": 0.007,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-17",
+     "clear_env": 0.032,
+     "clear_ring": 0.01,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-19",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-22",
+     "clear_env": 0.018,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-24",
+     "clear_env": 0.015,
+     "clear_ring": 0.008,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-27",
+     "clear_env": 0.044,
+     "clear_ring": 0.002,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-05-29",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-01",
+     "clear_env": 0.012,
+     "clear_ring": 0.003,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-03",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-06",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-08",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-11",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-13",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-16",
+     "clear_env": 0.0,
+     "clear_ring": 0.003,
+     "result": "too_cloudy_or_masked"
+    }
+   ]
+  }
+ },
+ "mcd64a1": {
+  "event_id": "EVT-20240501-3942S-7194W-ec7f1a5f",
+  "evidence_type": "modis_mcd64a1",
+  "hypothesis": "burned_surface",
+  "product_doi": "10.5067/MODIS/MCD64A1.061",
+  "collection": "modis-64A1-061",
+  "pixel_area_ha": 21.466,
+  "queried_at_utc": "2026-12-25T05:07:16.108948+00:00",
+  "stance": "inconclusive",
+  "items": [
+   {
+    "item_id": "MCD64A1.A2024092.h12v12.061.2024162190109",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/12/2024092/MCD64A1.A2024092.h12v12.061.2024162190109_Burn_Date.tif",
+    "start": "2024-04-01T00:00:00.000000Z",
+    "end": "2024-04-30T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v12",
+    "pixels": 24,
+    "burned_any_date": 0
+   },
+   {
+    "item_id": "MCD64A1.A2024122.h12v12.061.2024187011608",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/12/2024122/MCD64A1.A2024122.h12v12.061.2024187011608_Burn_Date.tif",
+    "start": "2024-05-01T00:00:00.000000Z",
+    "end": "2024-05-31T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v12",
+    "pixels": 24,
+    "burned_any_date": 0
+   }
+  ],
+  "burned_pixels": 0,
+  "mcd64a1_burned_ha": 0.0,
+  "status": "inconclusive",
+  "burn_dates": null,
+  "burned_pixels_outside_time_window": 0,
+  "pixel_months_read": 48,
+  "pixel_months_missing": 26,
+  "partial_failures": []
+ }
+}

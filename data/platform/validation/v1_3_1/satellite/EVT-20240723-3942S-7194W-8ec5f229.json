@@ -1,0 +1,255 @@
+{
+ "event_id": "EVT-20240723-3942S-7194W-8ec5f229",
+ "s2": {
+  "event_id": "EVT-20240723-3942S-7194W-8ec5f229",
+  "evidence_type": "sentinel2_dnbr",
+  "hypothesis": "burned_surface",
+  "stance": "inconclusive",
+  "status": "insufficient_clear_observations",
+  "missing_side": [
+   "pre",
+   "post"
+  ],
+  "scene_log": {
+   "pre": [
+    {
+     "day": "2024-07-21",
+     "clear_env": 0.0,
+     "clear_ring": 0.056,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-18",
+     "clear_env": 0.0,
+     "clear_ring": 0.055,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-16",
+     "clear_env": 0.0,
+     "clear_ring": 0.051,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-13",
+     "clear_env": 0.0,
+     "clear_ring": 0.057,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-11",
+     "clear_env": 0.094,
+     "clear_ring": 0.056,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-08",
+     "clear_env": 0.0,
+     "clear_ring": 0.056,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-06",
+     "clear_env": 0.024,
+     "clear_ring": 0.037,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-03",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-01",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-28",
+     "clear_env": 0.0,
+     "clear_ring": 0.001,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-26",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-23",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-21",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-18",
+     "clear_env": 0.008,
+     "clear_ring": 0.003,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-16",
+     "clear_env": 0.0,
+     "clear_ring": 0.002,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-13",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-11",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-06-08",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    }
+   ],
+   "post": [
+    {
+     "day": "2024-07-26",
+     "clear_env": 0.0,
+     "clear_ring": 0.017,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-28",
+     "clear_env": 0.0,
+     "clear_ring": 0.005,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-07-31",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-02",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-05",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-07",
+     "clear_env": 0.0,
+     "clear_ring": 0.12,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-10",
+     "clear_env": 0.0,
+     "clear_ring": 0.002,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-12",
+     "clear_env": 0.0,
+     "clear_ring": 0.077,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-15",
+     "clear_env": 0.005,
+     "clear_ring": 0.023,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-17",
+     "clear_env": 0.0,
+     "clear_ring": 0.032,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-20",
+     "clear_env": 0.0,
+     "clear_ring": 0.119,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-22",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-25",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-27",
+     "clear_env": 0.0,
+     "clear_ring": 0.001,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-08-30",
+     "clear_env": 0.155,
+     "clear_ring": 0.119,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-09-01",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-09-04",
+     "clear_env": 0.0,
+     "clear_ring": 0.012,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-09-06",
+     "clear_env": 0.0,
+     "clear_ring": 0.001,
+     "result": "too_cloudy_or_masked"
+    }
+   ]
+  }
+ },
+ "mcd64a1": {
+  "event_id": "EVT-20240723-3942S-7194W-8ec5f229",
+  "evidence_type": "modis_mcd64a1",
+  "hypothesis": "burned_surface",
+  "product_doi": "10.5067/MODIS/MCD64A1.061",
+  "collection": "modis-64A1-061",
+  "pixel_area_ha": 21.466,
+  "queried_at_utc": "2026-12-25T05:10:42.527358+00:00",
+  "stance": "inconclusive",
+  "items": [],
+  "burned_pixels": null,
+  "mcd64a1_burned_ha": null,
+  "status": "no_items_found",
+  "burn_dates": null,
+  "burned_pixels_outside_time_window": 0,
+  "pixel_months_read": 0,
+  "pixel_months_missing": 0,
+  "partial_failures": []
+ }
+}

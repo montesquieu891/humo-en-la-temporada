@@ -1,0 +1,6792 @@
+{
+ "summary": {
+  "flag=True same_product=False -> indeterminate": 42,
+  "flag=True same_product=True -> indeterminate": 5,
+  "flag=True same_product=True -> offset_already_in_cog": 156,
+  "flag=True same_product=False -> offset_already_in_cog": 21,
+  "flag=False same_product=True -> offset_already_in_cog": 25,
+  "flag=True same_product=None -> not_in_planetary_computer": 1,
+  "flag=False same_product=None -> not_in_planetary_computer": 6
+ },
+ "scenes": [
+  {
+   "item_id": "S2A_18GYA_20231224_0_L2A",
+   "product_uri": "S2A_MSIL2A_20231224T143741_N0510_R096_T18GYA_20231224T201652.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20231224T143741_N0510_R096_T18GYA_20231224T214218.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 966.0,
+    "share_exact_1000": 0.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 5721,
+    "pc_dn_min": 6702
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 995.0,
+    "share_exact_1000": 0.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2929,
+    "pc_dn_min": 3926
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYS_20241003_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241003T141711_N0511_R010_T18GYS_20241004T093446.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241003T141711_N0511_R010_T18GYS_20241004T093446.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "swir22": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYS_20241016_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241016T142711_N0511_R053_T18GYS_20241016T190656.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241016T142711_N0511_R053_T18GYS_20241016T190656.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9988,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 915
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 19,
+    "pc_dn_min": 1019
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYT_20240120_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240120T142701_N0510_R053_T18GYT_20240120T200049.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240120T142701_N0510_R053_T18GYT_20240120T211216.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1002.0,
+    "share_exact_1000": 0.0054,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 877
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0432,
+    "share_exact_0": 0.0,
+    "es_dn_min": 16,
+    "pc_dn_min": 1016
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYT_20240219_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T18GYT_20240219T201247.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T18GYT_20240219T211348.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1003.0,
+    "share_exact_1000": 0.0055,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 922
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1001.0,
+    "share_exact_1000": 0.0338,
+    "share_exact_0": 0.0,
+    "es_dn_min": 19,
+    "pc_dn_min": 1019
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYT_20240320_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240320T142711_N0510_R053_T18GYT_20240320T213452.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240320T142711_N0510_R053_T18GYT_20240320T224826.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 979.0,
+    "share_exact_1000": 0.0007,
+    "share_exact_0": 0.0001,
+    "es_dn_min": 446,
+    "pc_dn_min": 1426
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.6024,
+    "share_exact_0": 0.0,
+    "es_dn_min": 73,
+    "pc_dn_min": 1074
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYT_20240409_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240409T142711_N0510_R053_T18GYT_20240409T221254.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240409T142711_N0510_R053_T18GYT_20240410T155931.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1010.0,
+    "share_exact_1000": 0.0068,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 850
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1003.0,
+    "share_exact_1000": 0.0409,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 965
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYT_20241016_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241016T142711_N0511_R053_T18GYT_20241016T190656.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241016T142711_N0511_R053_T18GYT_20241016T190656.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9999,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 865
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 999
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYT_20241026_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241026T142711_N0511_R053_T18GYT_20241026T200453.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241026T142711_N0511_R053_T18GYT_20241026T200453.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9966,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 714
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 1001
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYT_20250104_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T18GYT_20250104T195156.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T18GYT_20250104T195156.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9961,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 903
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 56,
+    "pc_dn_min": 1056
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYT_20250605_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250605T142811_N0511_R053_T18GYT_20250605T210913.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250605T142811_N0511_R053_T18GYT_20250605T210913.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9885,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 881
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9824,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 961
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYU_20231231_0_L2A",
+   "product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T18GYU_20231231T200850.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T18GYU_20231231T211341.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 966.0,
+    "share_exact_1000": 0.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1379,
+    "pc_dn_min": 2338
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.1156,
+    "share_exact_0": 0.0,
+    "es_dn_min": 484,
+    "pc_dn_min": 1482
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYU_20240110_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T18GYU_20240110T195056.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T18GYU_20240110T210745.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0224,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 937
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1141,
+    "share_exact_0": 0.0,
+    "es_dn_min": 52,
+    "pc_dn_min": 1051
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYU_20240209_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240209T142711_N0510_R053_T18GYU_20240209T200459.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240209T142711_N0510_R053_T18GYU_20240209T222009.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 992.0,
+    "share_exact_1000": 0.0147,
+    "share_exact_0": 0.0,
+    "es_dn_min": 29,
+    "pc_dn_min": 1041
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.2263,
+    "share_exact_0": 0.0,
+    "es_dn_min": 100,
+    "pc_dn_min": 1097
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYU_20240219_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T18GYU_20240219T201247.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T18GYU_20240219T211349.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0186,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 903
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0838,
+    "share_exact_0": 0.0,
+    "es_dn_min": 51,
+    "pc_dn_min": 1050
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYU_20240229_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240229T142711_N0510_R053_T18GYU_20240229T190551.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240229T142711_N0510_R053_T18GYU_20240229T201316.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0453,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 951
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.2019,
+    "share_exact_0": 0.0,
+    "es_dn_min": 79,
+    "pc_dn_min": 1073
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYU_20241225_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T18GYU_20241225T195551.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T18GYU_20241225T195551.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9982,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 888
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 58,
+    "pc_dn_min": 1058
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYU_20250104_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T18GYU_20250104T195156.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T18GYU_20250104T195156.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9988,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 935
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 52,
+    "pc_dn_min": 1052
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYV_20231231_0_L2A",
+   "product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T18GYV_20231231T200850.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T18GYV_20231231T211154.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 998.0,
+    "share_exact_1000": 0.0093,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 789
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0834,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 986
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYV_20240110_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T18GYV_20240110T195056.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T18GYV_20240110T210727.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 995.0,
+    "share_exact_1000": 0.0079,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 692
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.058,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 977
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYV_20240120_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240120T142701_N0510_R053_T18GYV_20240120T200049.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240120T142701_N0510_R053_T18GYV_20240120T213154.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 996.0,
+    "share_exact_1000": 0.0074,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 831
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0511,
+    "share_exact_0": 0.0,
+    "es_dn_min": 7,
+    "pc_dn_min": 1008
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_18GYV_20241205_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241205T142711_N0511_R053_T18GYV_20241205T200300.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241205T142711_N0511_R053_T18GYV_20241205T200300.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 5222,
+    "pc_dn_min": 6222
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1124,
+    "pc_dn_min": 2124
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYV_20241215_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241215T142711_N0511_R053_T18GYV_20241215T195951.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241215T142711_N0511_R053_T18GYV_20241215T195951.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9903,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 814
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 16,
+    "pc_dn_min": 1016
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYV_20241225_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T18GYV_20241225T195551.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T18GYV_20241225T195551.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9882,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 823
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 19,
+    "pc_dn_min": 1019
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18GYV_20250104_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T18GYV_20250104T195156.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T18GYV_20250104T195156.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9865,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 819
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 4,
+    "pc_dn_min": 1004
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_18HYB_20241009_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241009T143741_N0511_R096_T18HYB_20241009T215851.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241009T143741_N0511_R096_T18HYB_20241009T215851.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9999,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 968
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9998,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 997
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBP_20231231_0_L2A",
+   "product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T19GBP_20231231T200850.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T19GBP_20231231T211352.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 961.0,
+    "share_exact_1000": 0.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1669,
+    "pc_dn_min": 2638
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 998.0,
+    "share_exact_1000": 0.0006,
+    "share_exact_0": 0.0,
+    "es_dn_min": 736,
+    "pc_dn_min": 1734
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_19GBP_20240110_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T19GBP_20240110T195056.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T19GBP_20240110T211047.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.0172,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 831
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1013,
+    "share_exact_0": 0.0,
+    "es_dn_min": 17,
+    "pc_dn_min": 1017
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_19GBP_20240209_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240209T142711_N0510_R053_T19GBP_20240209T200459.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240209T142711_N0510_R053_T19GBP_20240209T222001.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 991.0,
+    "share_exact_1000": 0.0072,
+    "share_exact_0": 0.0,
+    "es_dn_min": 414,
+    "pc_dn_min": 1420
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.2753,
+    "share_exact_0": 0.0,
+    "es_dn_min": 244,
+    "pc_dn_min": 1244
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_19GBP_20240219_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T19GBP_20240219T201247.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T19GBP_20240219T210622.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.015,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 874
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0775,
+    "share_exact_0": 0.0,
+    "es_dn_min": 18,
+    "pc_dn_min": 1017
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBP_20240229_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240229T142711_N0510_R053_T19GBP_20240229T190551.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240229T142711_N0510_R053_T19GBP_20240229T201314.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0135,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 935
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0787,
+    "share_exact_0": 0.0,
+    "es_dn_min": 11,
+    "pc_dn_min": 1012
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBP_20241225_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T19GBP_20241225T195551.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T19GBP_20241225T195551.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9978,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 859
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 20,
+    "pc_dn_min": 1020
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBP_20250104_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T19GBP_20250104T195156.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T19GBP_20250104T195156.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9986,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 830
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 14,
+    "pc_dn_min": 1014
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBQ_20231231_0_L2A",
+   "product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T19GBQ_20231231T200850.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T19GBQ_20231231T211348.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0103,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 801
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0924,
+    "share_exact_0": 0.0,
+    "es_dn_min": 24,
+    "pc_dn_min": 1024
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBQ_20240110_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T19GBQ_20240110T195056.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T19GBQ_20240110T211051.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 998.0,
+    "share_exact_1000": 0.0064,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 827
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0646,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 989
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_19GBQ_20240120_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240120T142701_N0510_R053_T19GBQ_20240120T200049.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240120T142701_N0510_R053_T19GBQ_20240120T211212.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.01,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 543
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.079,
+    "share_exact_0": 0.0,
+    "es_dn_min": 26,
+    "pc_dn_min": 1027
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBQ_20241205_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241205T142711_N0511_R053_T19GBQ_20241205T200300.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241205T142711_N0511_R053_T19GBQ_20241205T200300.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 5325,
+    "pc_dn_min": 6325
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1126,
+    "pc_dn_min": 2126
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBQ_20241215_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241215T142711_N0511_R053_T19GBQ_20241215T195951.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241215T142711_N0511_R053_T19GBQ_20241215T195951.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 111,
+    "pc_dn_min": 1111
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 54,
+    "pc_dn_min": 1054
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBQ_20241225_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T19GBQ_20241225T195551.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T19GBQ_20241225T195551.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9995,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 826
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 43,
+    "pc_dn_min": 1043
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBQ_20250104_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T19GBQ_20250104T195156.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T19GBQ_20250104T195156.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9994,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 852
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 24,
+    "pc_dn_min": 1024
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GBR_20231224_0_L2A",
+   "product_uri": "S2A_MSIL2A_20231224T143741_N0510_R096_T19GBR_20231224T201652.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20231224T143741_N0510_R096_T19GBR_20231224T213955.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0149,
+    "share_exact_0": 0.0,
+    "es_dn_min": 213,
+    "pc_dn_min": 1205
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1167,
+    "share_exact_0": 0.0,
+    "es_dn_min": 95,
+    "pc_dn_min": 1099
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCM_20241003_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241003T141711_N0511_R010_T19GCM_20241004T093446.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241003T141711_N0511_R010_T19GCM_20241004T093446.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 287,
+    "pc_dn_min": 1287
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 247,
+    "pc_dn_min": 1247
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCM_20241016_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241016T142711_N0511_R053_T19GCM_20241016T190656.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241016T142711_N0511_R053_T19GCM_20241016T190656.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 360,
+    "pc_dn_min": 1360
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 131,
+    "pc_dn_min": 1131
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCM_20250722_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250722T142051_N0511_R010_T19GCM_20250722T205916.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250722T142051_N0511_R010_T19GCM_20250722T205916.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 587
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 144,
+    "pc_dn_min": 1144
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCN_20240107_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240107T141711_N0510_R010_T19GCN_20240107T200553.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240107T141711_N0510_R010_T19GCN_20240107T211317.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1014.0,
+    "share_exact_1000": 0.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2782,
+    "pc_dn_min": 3793
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1001.0,
+    "share_exact_1000": 0.0234,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1842,
+    "pc_dn_min": 2843
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_19GCN_20240110_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T19GCN_20240110T195056.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T19GCN_20240110T211042.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1411,
+    "share_exact_0": 0.0,
+    "es_dn_min": 893,
+    "pc_dn_min": 1831
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1729,
+    "share_exact_0": 0.0,
+    "es_dn_min": 583,
+    "pc_dn_min": 1572
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCN_20240219_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T19GCN_20240219T201247.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T19GCN_20240219T210620.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0461,
+    "share_exact_0": 0.0,
+    "es_dn_min": 763,
+    "pc_dn_min": 1693
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0598,
+    "share_exact_0": 0.0,
+    "es_dn_min": 540,
+    "pc_dn_min": 1526
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCN_20241003_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241003T141711_N0511_R010_T19GCN_20241004T093446.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241003T141711_N0511_R010_T19GCN_20241004T093446.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 714,
+    "pc_dn_min": 1714
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 648,
+    "pc_dn_min": 1648
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCN_20241016_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241016T142711_N0511_R053_T19GCN_20241016T190656.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241016T142711_N0511_R053_T19GCN_20241016T190656.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 772,
+    "pc_dn_min": 1772
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 698,
+    "pc_dn_min": 1698
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCN_20250605_1_L2A",
+   "product_uri": "S2A_MSIL2A_20250605T142811_N0511_R053_T19GCN_20250605T210913.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250605T142811_N0511_R053_T19GCN_20250605T210913.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 86,
+    "pc_dn_min": 1086
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 156,
+    "pc_dn_min": 1156
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCN_20250722_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250722T142051_N0511_R010_T19GCN_20250722T205916.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250722T142051_N0511_R010_T19GCN_20250722T205916.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 21,
+    "pc_dn_min": 1021
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 113,
+    "pc_dn_min": 1113
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCP_20231231_0_L2A",
+   "product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T19GCP_20231231T200850.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T19GCP_20231231T211343.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 994.0,
+    "share_exact_1000": 0.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2591,
+    "pc_dn_min": 3588
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.2585,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1830,
+    "pc_dn_min": 2830
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_19GCP_20240209_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240209T142711_N0510_R053_T19GCP_20240209T200459.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240209T142711_N0510_R053_T19GCP_20240209T222008.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.0366,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1454,
+    "pc_dn_min": 2391
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.0187,
+    "share_exact_0": 0.0,
+    "es_dn_min": 570,
+    "pc_dn_min": 1571
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_19GCP_20240219_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T19GCP_20240219T201247.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240219T142711_N0510_R053_T19GCP_20240219T211347.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.039,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1318,
+    "pc_dn_min": 2250
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0715,
+    "share_exact_0": 0.0,
+    "es_dn_min": 548,
+    "pc_dn_min": 1546
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_19GCP_20240229_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240229T142711_N0510_R053_T19GCP_20240229T190551.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240229T142711_N0510_R053_T19GCP_20240229T201312.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1138,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1160,
+    "pc_dn_min": 2094
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1402,
+    "share_exact_0": 0.0,
+    "es_dn_min": 464,
+    "pc_dn_min": 1464
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCP_20240906_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240906T142711_N0511_R053_T19GCP_20240906T211917.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240906T142711_N0511_R053_T19GCP_20240906T211917.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 703,
+    "pc_dn_min": 1703
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 673,
+    "pc_dn_min": 1673
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCP_20250104_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T19GCP_20250104T195156.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T19GCP_20250104T195156.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1614,
+    "pc_dn_min": 2614
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 315,
+    "pc_dn_min": 1315
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCQ_20231231_0_L2A",
+   "product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T19GCQ_20231231T200850.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20231231T142711_N0510_R053_T19GCQ_20231231T211342.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1783,
+    "share_exact_0": 0.0,
+    "es_dn_min": 276,
+    "pc_dn_min": 1276
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.2338,
+    "share_exact_0": 0.0,
+    "es_dn_min": 201,
+    "pc_dn_min": 1201
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCQ_20240110_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T19GCQ_20240110T195056.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240110T142711_N0510_R053_T19GCQ_20240110T210728.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0671,
+    "share_exact_0": 0.0,
+    "es_dn_min": 298,
+    "pc_dn_min": 1305
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0877,
+    "share_exact_0": 0.0,
+    "es_dn_min": 183,
+    "pc_dn_min": 1183
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCQ_20240120_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240120T142701_N0510_R053_T19GCQ_20240120T200049.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240120T142701_N0510_R053_T19GCQ_20240120T213513.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0636,
+    "share_exact_0": 0.0,
+    "es_dn_min": 377,
+    "pc_dn_min": 1384
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.0563,
+    "share_exact_0": 0.0,
+    "es_dn_min": 199,
+    "pc_dn_min": 1200
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2A_19GCQ_20240817_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240817T142711_N0511_R053_T19GCQ_20240817T210053.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240817T142711_N0511_R053_T19GCQ_20240817T210053.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 219,
+    "pc_dn_min": 1219
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 188,
+    "pc_dn_min": 1188
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCQ_20240906_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240906T142711_N0511_R053_T19GCQ_20240906T211917.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240906T142711_N0511_R053_T19GCQ_20240906T211917.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 187,
+    "pc_dn_min": 1187
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 194,
+    "pc_dn_min": 1194
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCQ_20241205_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241205T142711_N0511_R053_T19GCQ_20241205T200300.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241205T142711_N0511_R053_T19GCQ_20241205T200300.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 802,
+    "pc_dn_min": 1802
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 633,
+    "pc_dn_min": 1633
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCQ_20241215_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241215T142711_N0511_R053_T19GCQ_20241215T195951.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241215T142711_N0511_R053_T19GCQ_20241215T195951.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 534,
+    "pc_dn_min": 1534
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 689,
+    "pc_dn_min": 1689
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCQ_20241225_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T19GCQ_20241225T195551.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241225T142711_N0511_R053_T19GCQ_20241225T195551.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 539,
+    "pc_dn_min": 1539
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 729,
+    "pc_dn_min": 1729
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCQ_20250104_0_L2A",
+   "product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T19GCQ_20250104T195156.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250104T142711_N0511_R053_T19GCQ_20250104T195156.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 535,
+    "pc_dn_min": 1535
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 756,
+    "pc_dn_min": 1756
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCQ_20250913_1_L2A",
+   "product_uri": "S2A_MSIL2A_20250913T142801_N0511_R053_T19GCQ_20250913T223914.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20250913T142801_N0511_R053_T19GCQ_20250913T223914.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 276,
+    "pc_dn_min": 1276
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 334,
+    "pc_dn_min": 1334
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCR_20240409_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240409T142711_N0510_R053_T19GCR_20240409T221254.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240409T142711_N0510_R053_T19GCR_20240410T155748.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0478,
+    "share_exact_0": 0.0,
+    "es_dn_min": 469,
+    "pc_dn_min": 1475
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0501,
+    "share_exact_0": 0.0,
+    "es_dn_min": 255,
+    "pc_dn_min": 1239
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCR_20240509_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240509T142721_N0510_R053_T19GCR_20240509T211100.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240509T142721_N0510_R053_T19GCR_20240509T221233.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0834,
+    "share_exact_0": 0.0,
+    "es_dn_min": 216,
+    "pc_dn_min": 1217
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1311,
+    "share_exact_0": 0.0,
+    "es_dn_min": 119,
+    "pc_dn_min": 1116
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCR_20240817_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240817T142711_N0511_R053_T19GCR_20240817T210053.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240817T142711_N0511_R053_T19GCR_20240817T210053.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 196,
+    "pc_dn_min": 1196
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 217,
+    "pc_dn_min": 1217
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19GCR_20240827_0_L2A",
+   "product_uri": "S2A_MSIL2A_20240827T142711_N0511_R053_T19GCR_20240827T203549.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20240827T142711_N0511_R053_T19GCR_20240827T203549.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 232,
+    "pc_dn_min": 1232
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 253,
+    "pc_dn_min": 1253
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2A_19HBS_20241009_0_L2A",
+   "product_uri": "S2A_MSIL2A_20241009T143741_N0511_R096_T19HBS_20241009T215851.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2A_MSIL2A_20241009T143741_N0511_R096_T19HBS_20241009T215851.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 955
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 60,
+    "pc_dn_min": 1060
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYA_20231206_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231206T142709_N0509_R053_T18GYA_20231206T184640.SAFE",
+   "processing_baseline": "05.09",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231206T142709_N0510_R053_T18GYA_20241114T085658.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1033.0,
+    "share_exact_1000": 0.0061,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 831
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1007.0,
+    "share_exact_1000": 0.0276,
+    "share_exact_0": 0.0,
+    "es_dn_min": 62,
+    "pc_dn_min": 1061
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYA_20250129_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T18GYA_20250129T175835.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T18GYA_20250129T175835.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 938
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 69,
+    "pc_dn_min": 1069
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20240125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240125T142709_N0510_R053_T18GYT_20240125T181245.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240125T142709_N0510_R053_T18GYT_20240125T201112.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1004.0,
+    "share_exact_1000": 0.0137,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 973
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1296,
+    "share_exact_0": 0.0,
+    "es_dn_min": 55,
+    "pc_dn_min": 1057
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYT_20240204_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240204T142709_N0510_R053_T18GYT_20240204T183751.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240204T142709_N0510_R053_T18GYT_20240204T201408.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1002.0,
+    "share_exact_1000": 0.0079,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 889
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1001.0,
+    "share_exact_1000": 0.0408,
+    "share_exact_0": 0.0,
+    "es_dn_min": 28,
+    "pc_dn_min": 1028
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYT_20241031_0_L2A",
+   "product_uri": "S2B_MSIL2A_20241031T142709_N0511_R053_T18GYT_20241031T183232.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20241031T142709_N0511_R053_T18GYT_20241031T183232.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9944,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 838
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9999,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 991
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20241130_0_L2A",
+   "product_uri": "S2B_MSIL2A_20241130T142719_N0511_R053_T18GYT_20241130T182214.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20241130T142719_N0511_R053_T18GYT_20241130T182214.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9934,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 861
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 37,
+    "pc_dn_min": 1037
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20250109_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250109T142709_N0511_R053_T18GYT_20250109T194508.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250109T142709_N0511_R053_T18GYT_20250109T194508.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 22,
+    "pc_dn_min": 1022
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 91,
+    "pc_dn_min": 1091
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20250310_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250310T142719_N0511_R053_T18GYT_20250310T180003.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250310T142719_N0511_R053_T18GYT_20250310T180003.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9915,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 935
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 17,
+    "pc_dn_min": 1017
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20250608_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250608T142709_N0511_R053_T18GYT_20250608T180623.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250608T142709_N0511_R053_T18GYT_20250608T180623.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9869,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 894
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9799,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 958
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20250708_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250708T142719_N0511_R053_T18GYT_20250708T175652.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250708T142719_N0511_R053_T18GYT_20250708T175652.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9889,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 806
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9826,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 962
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20250817_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250817T142719_N0511_R053_T18GYT_20250817T194820.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250817T142719_N0511_R053_T18GYT_20250817T194820.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9989,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 967
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 37,
+    "pc_dn_min": 1037
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20250906_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250906T142709_N0511_R053_T18GYT_20250906T180107.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250906T142709_N0511_R053_T18GYT_20250906T180107.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9865,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 890
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9999,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 970
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20251105_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251105T142709_N0511_R053_T18GYT_20251105T181349.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251105T142709_N0511_R053_T18GYT_20251105T181349.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9853,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 863
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 8,
+    "pc_dn_min": 1008
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20251125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T18GYT_20251125T180610.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T18GYT_20251125T180610.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.986,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 869
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 12,
+    "pc_dn_min": 1012
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20251225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T18GYT_20251225T180724.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T18GYT_20251225T180724.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "swir22": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYT_20251225_1_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T18GYT_20251225T175545.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T18GYT_20251225T175545.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2117,
+    "pc_dn_min": 3117
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1528,
+    "pc_dn_min": 2528
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T18GYT_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T18GYT_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9869,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 890
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 23,
+    "pc_dn_min": 1023
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20260213_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T18GYT_20260213T180907.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T18GYT_20260213T180907.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9855,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 901
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 15,
+    "pc_dn_min": 1015
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYT_20260305_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260305T142749_N0512_R053_T18GYT_20260305T192326.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260305T142749_N0512_R053_T18GYT_20260305T192326.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.986,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 913
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 5,
+    "pc_dn_min": 1005
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYU_20231206_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231206T142709_N0509_R053_T18GYU_20231206T184640.SAFE",
+   "processing_baseline": "05.09",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231206T142709_N0510_R053_T18GYU_20241114T085658.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1024.0,
+    "share_exact_1000": 0.0083,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 853
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1005.0,
+    "share_exact_1000": 0.0383,
+    "share_exact_0": 0.0,
+    "es_dn_min": 52,
+    "pc_dn_min": 1052
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYU_20231226_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T18GYU_20231226T183323.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T18GYU_20231226T201059.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1001.0,
+    "share_exact_1000": 0.0073,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 860
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.0667,
+    "share_exact_0": 0.0,
+    "es_dn_min": 33,
+    "pc_dn_min": 1031
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYU_20240214_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T18GYU_20240214T183402.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T18GYU_20240214T201044.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 998.0,
+    "share_exact_1000": 0.0124,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 943
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0599,
+    "share_exact_0": 0.0,
+    "es_dn_min": 26,
+    "pc_dn_min": 1026
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYU_20250129_1_L2A",
+   "product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T18GYU_20250129T193442.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T18GYU_20250129T193442.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9978,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 876
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 15,
+    "pc_dn_min": 1015
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYU_20250208_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T18GYU_20250208T181509.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T18GYU_20250208T181509.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9982,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 896
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 13,
+    "pc_dn_min": 1013
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYU_20251125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T18GYU_20251125T180610.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T18GYU_20251125T180610.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9967,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 861
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 34,
+    "pc_dn_min": 1034
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYU_20251225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T18GYU_20251225T175545.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T18GYU_20251225T175545.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "swir22": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYU_20251225_1_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T18GYU_20251225T180724.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T18GYU_20251225T180724.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 3267,
+    "pc_dn_min": 4267
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1669,
+    "pc_dn_min": 2669
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYU_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T18GYU_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T18GYU_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9993,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 918
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 49,
+    "pc_dn_min": 1049
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYU_20260124_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T18GYU_20260124T180904.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T18GYU_20260124T180904.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9996,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 911
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 42,
+    "pc_dn_min": 1042
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYU_20260213_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T18GYU_20260213T180907.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T18GYU_20260213T180907.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 333,
+    "pc_dn_min": 1333
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 266,
+    "pc_dn_min": 1266
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYV_20231206_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231206T142709_N0509_R053_T18GYV_20231206T184640.SAFE",
+   "processing_baseline": "05.09",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231206T142709_N0510_R053_T18GYV_20241114T085658.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1038.0,
+    "share_exact_1000": 0.0048,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 798
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1008.0,
+    "share_exact_1000": 0.028,
+    "share_exact_0": 0.0,
+    "es_dn_min": 8,
+    "pc_dn_min": 1006
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYV_20231226_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T18GYV_20231226T183323.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T18GYV_20231226T201056.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 995.0,
+    "share_exact_1000": 0.0086,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 824
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0676,
+    "share_exact_0": 0.0,
+    "es_dn_min": 4,
+    "pc_dn_min": 1004
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYV_20240204_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240204T142709_N0510_R053_T18GYV_20240204T183751.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240204T142709_N0510_R053_T18GYV_20240204T201145.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 997.0,
+    "share_exact_1000": 0.0072,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 843
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0413,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 1000
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_18GYV_20240214_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T18GYV_20240214T183402.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T18GYV_20240214T201045.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0097,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 884
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0579,
+    "share_exact_0": 0.0,
+    "es_dn_min": 6,
+    "pc_dn_min": 1006
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYV_20250208_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T18GYV_20250208T181509.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T18GYV_20250208T181509.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9902,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 894
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 998
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYV_20251125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T18GYV_20251125T180610.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T18GYV_20251125T180610.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9838,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 803
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9999,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 992
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYV_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T18GYV_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T18GYV_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9904,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 868
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 12,
+    "pc_dn_min": 1012
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYV_20260124_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T18GYV_20260124T180904.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T18GYV_20260124T180904.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9856,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 826
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 992
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18GYV_20260305_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260305T142749_N0512_R053_T18GYV_20260305T192326.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260305T142749_N0512_R053_T18GYV_20260305T192326.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9901,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 690
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 973
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18HYB_20241001_0_L2A",
+   "product_uri": "S2B_MSIL2A_20241001T142719_N0511_R053_T18HYB_20241001T201212.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20241001T142719_N0511_R053_T18HYB_20241001T201212.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 29,
+    "pc_dn_min": 1029
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 1000
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_18HYB_20250129_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T18HYB_20250129T175835.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T18HYB_20250129T175835.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.8601,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 941
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9706,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 993
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBP_20231206_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231206T142709_N0509_R053_T19GBP_20231206T184640.SAFE",
+   "processing_baseline": "05.09",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231206T142709_N0510_R053_T19GBP_20241114T085658.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1030.0,
+    "share_exact_1000": 0.0062,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 849
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1006.0,
+    "share_exact_1000": 0.0313,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 981
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GBP_20231226_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T19GBP_20231226T183323.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T19GBP_20231226T201057.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.0178,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 893
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0908,
+    "share_exact_0": 0.0,
+    "es_dn_min": 12,
+    "pc_dn_min": 1013
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GBP_20240214_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T19GBP_20240214T183402.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T19GBP_20240214T201044.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 998.0,
+    "share_exact_1000": 0.0097,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 930
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0541,
+    "share_exact_0": 0.0,
+    "es_dn_min": 15,
+    "pc_dn_min": 1016
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GBP_20250129_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19GBP_20250129T193442.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19GBP_20250129T193442.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9984,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 887
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 6,
+    "pc_dn_min": 1006
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBP_20250208_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T19GBP_20250208T181509.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T19GBP_20250208T181509.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9987,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 888
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 11,
+    "pc_dn_min": 1011
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBP_20251125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GBP_20251125T180610.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GBP_20251125T180610.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9976,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 857
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 7,
+    "pc_dn_min": 1007
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBP_20251225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GBP_20251225T175545.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GBP_20251225T175545.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "swir22": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GBP_20251225_1_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GBP_20251225T180724.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GBP_20251225T180724.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 3213,
+    "pc_dn_min": 4213
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1625,
+    "pc_dn_min": 2625
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBP_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GBP_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GBP_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9993,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 928
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 21,
+    "pc_dn_min": 1021
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBP_20260124_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T19GBP_20260124T180904.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T19GBP_20260124T180904.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9997,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 932
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 24,
+    "pc_dn_min": 1024
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBP_20260213_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T19GBP_20260213T180907.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T19GBP_20260213T180907.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 407,
+    "pc_dn_min": 1407
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 257,
+    "pc_dn_min": 1257
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBQ_20231206_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231206T142709_N0509_R053_T19GBQ_20231206T184640.SAFE",
+   "processing_baseline": "05.09",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231206T142709_N0510_R053_T19GBQ_20241114T085658.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1041.0,
+    "share_exact_1000": 0.0042,
+    "share_exact_0": 0.0,
+    "es_dn_min": 123,
+    "pc_dn_min": 1076
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1006.0,
+    "share_exact_1000": 0.0341,
+    "share_exact_0": 0.0,
+    "es_dn_min": 32,
+    "pc_dn_min": 1034
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GBQ_20231226_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T19GBQ_20231226T183323.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T19GBQ_20231226T201058.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 998.0,
+    "share_exact_1000": 0.0074,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 893
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0801,
+    "share_exact_0": 0.0,
+    "es_dn_min": 61,
+    "pc_dn_min": 1062
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GBQ_20240204_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240204T142709_N0510_R053_T19GBQ_20240204T183751.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240204T142709_N0510_R053_T19GBQ_20240204T201145.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1001.0,
+    "share_exact_1000": 0.0103,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 947
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0653,
+    "share_exact_0": 0.0,
+    "es_dn_min": 42,
+    "pc_dn_min": 1042
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GBQ_20240214_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T19GBQ_20240214T183402.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T19GBQ_20240214T201044.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1001.0,
+    "share_exact_1000": 0.0071,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 979
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0455,
+    "share_exact_0": 0.0,
+    "es_dn_min": 66,
+    "pc_dn_min": 1067
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GBQ_20250208_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T19GBQ_20250208T181509.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T19GBQ_20250208T181509.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9997,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 880
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 34,
+    "pc_dn_min": 1034
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBQ_20251125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GBQ_20251125T180610.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GBQ_20251125T180610.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9988,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 801
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 19,
+    "pc_dn_min": 1019
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBQ_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GBQ_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GBQ_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9999,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 899
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 69,
+    "pc_dn_min": 1069
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBQ_20260124_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T19GBQ_20260124T180904.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T19GBQ_20260124T180904.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9993,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 892
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 25,
+    "pc_dn_min": 1025
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBQ_20260305_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260305T142749_N0512_R053_T19GBQ_20260305T192326.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260305T142749_N0512_R053_T19GBQ_20260305T192326.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9997,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 933
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 25,
+    "pc_dn_min": 1025
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GBR_20231206_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231206T142709_N0509_R053_T19GBR_20231206T184640.SAFE",
+   "processing_baseline": "05.09",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231206T142709_N0510_R053_T19GBR_20241114T085658.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1045.0,
+    "share_exact_1000": 0.0035,
+    "share_exact_0": 0.0,
+    "es_dn_min": 109,
+    "pc_dn_min": 1104
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1008.0,
+    "share_exact_1000": 0.0232,
+    "share_exact_0": 0.0,
+    "es_dn_min": 38,
+    "pc_dn_min": 1042
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GBR_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GBR_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GBR_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 125,
+    "pc_dn_min": 1125
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 96,
+    "pc_dn_min": 1096
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCM_20240401_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240401T141709_N0510_R010_T19GCM_20240401T175915.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240401T141709_N0510_R010_T19GCM_20240401T204005.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1004.0,
+    "share_exact_1000": 0.0048,
+    "share_exact_0": 0.0,
+    "es_dn_min": 569,
+    "pc_dn_min": 1568
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.3786,
+    "share_exact_0": 0.0,
+    "es_dn_min": 744,
+    "pc_dn_min": 1745
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GCM_20240411_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240411T141709_N0510_R010_T19GCM_20240411T181100.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240411T141709_N0510_R010_T19GCM_20240411T191953.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0222,
+    "share_exact_0": 0.0,
+    "es_dn_min": 97,
+    "pc_dn_min": 1085
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0251,
+    "share_exact_0": 0.0,
+    "es_dn_min": 346,
+    "pc_dn_min": 1350
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCM_20250608_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250608T142709_N0511_R053_T19GCM_20250608T180623.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250608T142709_N0511_R053_T19GCM_20250608T180623.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 141,
+    "pc_dn_min": 1141
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 302,
+    "pc_dn_min": 1302
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCM_20250708_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250708T142719_N0511_R053_T19GCM_20250708T175652.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250708T142719_N0511_R053_T19GCM_20250708T175652.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 23,
+    "pc_dn_min": 1023
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 24,
+    "pc_dn_min": 1024
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20240125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240125T142709_N0510_R053_T19GCN_20240125T181245.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240125T142709_N0510_R053_T19GCN_20240125T201109.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 999.0,
+    "share_exact_1000": 0.056,
+    "share_exact_0": 0.0,
+    "es_dn_min": 447,
+    "pc_dn_min": 1462
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.0744,
+    "share_exact_0": 0.0,
+    "es_dn_min": 487,
+    "pc_dn_min": 1478
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GCN_20240401_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240401T141709_N0510_R010_T19GCN_20240401T175915.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240401T141709_N0510_R010_T19GCN_20240401T204001.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1003.0,
+    "share_exact_1000": 0.0015,
+    "share_exact_0": 0.0,
+    "es_dn_min": 598,
+    "pc_dn_min": 1601
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.5522,
+    "share_exact_0": 0.0,
+    "es_dn_min": 468,
+    "pc_dn_min": 1468
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GCN_20240411_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240411T141709_N0510_R010_T19GCN_20240411T181100.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240411T141709_N0510_R010_T19GCN_20240411T191948.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1001.0,
+    "share_exact_1000": 0.0728,
+    "share_exact_0": 0.0,
+    "es_dn_min": 352,
+    "pc_dn_min": 1350
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.103,
+    "share_exact_0": 0.0,
+    "es_dn_min": 312,
+    "pc_dn_min": 1301
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GCN_20250119_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250119T142709_N0511_R053_T19GCN_20250119T194952.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "result": "not_in_planetary_computer"
+  },
+  {
+   "item_id": "S2B_19GCN_20250129_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19GCN_20250129T193442.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19GCN_20250129T193442.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 863,
+    "pc_dn_min": 1863
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 707,
+    "pc_dn_min": 1707
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20250608_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250608T142709_N0511_R053_T19GCN_20250608T180623.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250608T142709_N0511_R053_T19GCN_20250608T180623.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 94,
+    "pc_dn_min": 1094
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 152,
+    "pc_dn_min": 1152
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20250708_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250708T142719_N0511_R053_T19GCN_20250708T175652.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250708T142719_N0511_R053_T19GCN_20250708T175652.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 39,
+    "pc_dn_min": 1039
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 74,
+    "pc_dn_min": 1074
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20250817_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250817T142719_N0511_R053_T19GCN_20250817T194820.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250817T142719_N0511_R053_T19GCN_20250817T194820.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 424,
+    "pc_dn_min": 1424
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 441,
+    "pc_dn_min": 1441
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20250906_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250906T142709_N0511_R053_T19GCN_20250906T180107.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250906T142709_N0511_R053_T19GCN_20250906T180107.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 404,
+    "pc_dn_min": 1404
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 472,
+    "pc_dn_min": 1472
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20251125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GCN_20251125T180610.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GCN_20251125T180610.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 929,
+    "pc_dn_min": 1929
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 777,
+    "pc_dn_min": 1777
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20251225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GCN_20251225T180724.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GCN_20251225T180724.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 260,
+    "pc_dn_min": 1260
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 294,
+    "pc_dn_min": 1294
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20251225_1_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GCN_20251225T175545.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GCN_20251225T175545.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 533,
+    "pc_dn_min": 1533
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 588,
+    "pc_dn_min": 1588
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GCN_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GCN_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 900,
+    "pc_dn_min": 1900
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 760,
+    "pc_dn_min": 1760
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCN_20260213_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T19GCN_20260213T180907.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T19GCN_20260213T180907.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 739,
+    "pc_dn_min": 1739
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 662,
+    "pc_dn_min": 1662
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20231206_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231206T142709_N0509_R053_T19GCP_20231206T184640.SAFE",
+   "processing_baseline": "05.09",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231206T142709_N0510_R053_T19GCP_20241114T085658.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1309,
+    "share_exact_0": 0.0,
+    "es_dn_min": 949,
+    "pc_dn_min": 1940
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1001.0,
+    "share_exact_1000": 0.1103,
+    "share_exact_0": 0.0,
+    "es_dn_min": 894,
+    "pc_dn_min": 1893
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GCP_20240125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240125T142709_N0510_R053_T19GCP_20240125T181245.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240125T142709_N0510_R053_T19GCP_20240125T191926.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.159,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1417,
+    "pc_dn_min": 2418
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1686,
+    "share_exact_0": 0.0,
+    "es_dn_min": 560,
+    "pc_dn_min": 1560
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20240204_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240204T142709_N0510_R053_T19GCP_20240204T183751.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240204T142709_N0510_R053_T19GCP_20240204T201143.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.2307,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1501,
+    "pc_dn_min": 2501
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.3023,
+    "share_exact_0": 0.0,
+    "es_dn_min": 727,
+    "pc_dn_min": 1731
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20240214_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T19GCP_20240214T183402.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240214T142719_N0510_R053_T19GCP_20240214T201044.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.187,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1535,
+    "pc_dn_min": 2470
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.2119,
+    "share_exact_0": 0.0,
+    "es_dn_min": 609,
+    "pc_dn_min": 1605
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20240911_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240911T142719_N0511_R053_T19GCP_20240911T183029.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240911T142719_N0511_R053_T19GCP_20240911T183029.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 645,
+    "pc_dn_min": 1645
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 670,
+    "pc_dn_min": 1670
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20250129_1_L2A",
+   "product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19GCP_20250129T193442.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19GCP_20250129T193442.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1479,
+    "pc_dn_min": 2479
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 577,
+    "pc_dn_min": 1577
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20250208_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T19GCP_20250208T181509.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T19GCP_20250208T181509.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1466,
+    "pc_dn_min": 2466
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 522,
+    "pc_dn_min": 1522
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20250906_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250906T142709_N0511_R053_T19GCP_20250906T180107.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250906T142709_N0511_R053_T19GCP_20250906T180107.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 440,
+    "pc_dn_min": 1440
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 609,
+    "pc_dn_min": 1609
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20251125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GCP_20251125T180610.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GCP_20251125T180610.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1365,
+    "pc_dn_min": 2365
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 695,
+    "pc_dn_min": 1695
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20251225_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GCP_20251225T175545.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GCP_20251225T175545.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "swir22": {
+    "n_px": 0,
+    "dn_diff_median": null,
+    "share_exact_1000": null,
+    "share_exact_0": null,
+    "es_dn_min": null,
+    "pc_dn_min": null
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GCP_20251225_1_L2A",
+   "product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GCP_20251225T180724.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251225T142709_N0511_R053_T19GCP_20251225T180724.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1293,
+    "pc_dn_min": 2293
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 707,
+    "pc_dn_min": 1707
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GCP_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GCP_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1575,
+    "pc_dn_min": 2575
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 650,
+    "pc_dn_min": 1650
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCP_20260213_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T19GCP_20260213T180907.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260213T142709_N0512_R053_T19GCP_20260213T180907.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 736,
+    "pc_dn_min": 1736
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 491,
+    "pc_dn_min": 1491
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20231206_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231206T142709_N0509_R053_T19GCQ_20231206T184640.SAFE",
+   "processing_baseline": "05.09",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231206T142709_N0510_R053_T19GCQ_20241114T085658.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1012.0,
+    "share_exact_1000": 0.0246,
+    "share_exact_0": 0.0,
+    "es_dn_min": 187,
+    "pc_dn_min": 1194
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1008.0,
+    "share_exact_1000": 0.0312,
+    "share_exact_0": 0.0,
+    "es_dn_min": 128,
+    "pc_dn_min": 1132
+   },
+   "result": "indeterminate"
+  },
+  {
+   "item_id": "S2B_19GCQ_20231226_0_L2A",
+   "product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T19GCQ_20231226T183323.SAFE",
+   "processing_baseline": "05.10",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20231226T142719_N0510_R053_T19GCQ_20231226T201056.SAFE",
+   "same_product": false,
+   "pc_baseline": "05.10",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.1822,
+    "share_exact_0": 0.0,
+    "es_dn_min": 360,
+    "pc_dn_min": 1360
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.2323,
+    "share_exact_0": 0.0,
+    "es_dn_min": 193,
+    "pc_dn_min": 1193
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20240802_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240802T142719_N0511_R053_T19GCQ_20240802T182950.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240802T142719_N0511_R053_T19GCQ_20240802T182950.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 188,
+    "pc_dn_min": 1188
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 119,
+    "pc_dn_min": 1119
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20240911_0_L2A",
+   "product_uri": "S2B_MSIL2A_20240911T142719_N0511_R053_T19GCQ_20240911T183029.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20240911T142719_N0511_R053_T19GCQ_20240911T183029.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 250,
+    "pc_dn_min": 1250
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 148,
+    "pc_dn_min": 1148
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20250208_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T19GCQ_20250208T181509.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250208T142719_N0511_R053_T19GCQ_20250208T181509.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 481,
+    "pc_dn_min": 1481
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 783,
+    "pc_dn_min": 1783
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20250906_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250906T142709_N0511_R053_T19GCQ_20250906T180107.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250906T142709_N0511_R053_T19GCQ_20250906T180107.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 239,
+    "pc_dn_min": 1239
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 159,
+    "pc_dn_min": 1159
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20250926_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250926T142709_N0511_R053_T19GCQ_20250926T180054.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250926T142709_N0511_R053_T19GCQ_20250926T180054.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 324,
+    "pc_dn_min": 1324
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 173,
+    "pc_dn_min": 1173
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20251125_0_L2A",
+   "product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GCQ_20251125T180610.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20251125T142709_N0511_R053_T19GCQ_20251125T180610.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 536,
+    "pc_dn_min": 1536
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 211,
+    "pc_dn_min": 1211
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GCQ_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GCQ_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 664,
+    "pc_dn_min": 1664
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 474,
+    "pc_dn_min": 1474
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20260124_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T19GCQ_20260124T180904.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260124T142709_N0511_R053_T19GCQ_20260124T180904.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 338,
+    "pc_dn_min": 1338
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 180,
+    "pc_dn_min": 1180
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20260223_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260223T142709_N0512_R053_T19GCQ_20260223T194653.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260223T142709_N0512_R053_T19GCQ_20260223T194653.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 253,
+    "pc_dn_min": 1253
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 208,
+    "pc_dn_min": 1208
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCQ_20260305_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260305T142749_N0512_R053_T19GCQ_20260305T192326.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260305T142749_N0512_R053_T19GCQ_20260305T192326.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 406,
+    "pc_dn_min": 1406
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 157,
+    "pc_dn_min": 1157
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19GCR_20260104_0_L2A",
+   "product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GCR_20260104T194048.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20260104T142709_N0511_R053_T19GCR_20260104T194048.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 805,
+    "pc_dn_min": 1805
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 379,
+    "pc_dn_min": 1379
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19HBS_20241001_0_L2A",
+   "product_uri": "S2B_MSIL2A_20241001T142719_N0511_R053_T19HBS_20241001T201212.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20241001T142719_N0511_R053_T19HBS_20241001T201212.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 328,
+    "pc_dn_min": 1328
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 108,
+    "pc_dn_min": 1108
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19HBS_20250129_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19HBS_20250129T175835.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19HBS_20250129T175835.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9998,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 911
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 54,
+    "pc_dn_min": 1054
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2B_19HCS_20250129_0_L2A",
+   "product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19HCS_20250129T175835.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2B_MSIL2A_20250129T142719_N0511_R053_T19HCS_20250129T175835.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 282,
+    "pc_dn_min": 1282
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 159,
+    "pc_dn_min": 1159
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYA_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18GYA_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18GYA_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 915
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 89,
+    "pc_dn_min": 1089
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20250213_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T18GYT_20250213T175756.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T18GYT_20250213T175756.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.992,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 930
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 45,
+    "pc_dn_min": 1045
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18GYT_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18GYT_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 905,
+    "pc_dn_min": 1905
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 401,
+    "pc_dn_min": 1401
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20250524_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250524T142811_N0511_R053_T18GYT_20250524T210614.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250524T142811_N0511_R053_T18GYT_20250524T210614.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9921,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 758
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 32,
+    "pc_dn_min": 1032
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20251021_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251021T142721_N0511_R053_T18GYT_20251021T174713.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251021T142721_N0511_R053_T18GYT_20251021T174713.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.985,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 865
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 39,
+    "pc_dn_min": 1039
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20251230_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T18GYT_20251230T180410.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T18GYT_20251230T180410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 5485,
+    "pc_dn_min": 6485
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2760,
+    "pc_dn_min": 3760
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20260109_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T18GYT_20260109T180225.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T18GYT_20260109T180225.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9874,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 899
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 48,
+    "pc_dn_min": 1048
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20260129_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260129T142711_N0511_R053_T18GYT_20260129T174410.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260129T142711_N0511_R053_T18GYT_20260129T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9883,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 914
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 40,
+    "pc_dn_min": 1040
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20260208_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260208T142711_N0512_R053_T18GYT_20260208T191511.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260208T142711_N0512_R053_T18GYT_20260208T191511.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 994
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 91,
+    "pc_dn_min": 1091
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20260218_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T18GYT_20260218T174410.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T18GYT_20260218T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9938,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 921
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 38,
+    "pc_dn_min": 1038
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYT_20260228_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260228T142751_N0512_R053_T18GYT_20260228T191412.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260228T142751_N0512_R053_T18GYT_20260228T191412.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 914,
+    "pc_dn_min": 1914
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 318,
+    "pc_dn_min": 1318
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYU_20250213_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T18GYU_20250213T175756.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T18GYU_20250213T175756.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9989,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 806
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 27,
+    "pc_dn_min": 1027
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYU_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18GYU_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18GYU_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2309,
+    "pc_dn_min": 3309
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1015,
+    "pc_dn_min": 2015
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYU_20251110_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251110T142801_N0511_R053_T18GYU_20251110T175915.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251110T142801_N0511_R053_T18GYU_20251110T175915.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9988,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 863
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 56,
+    "pc_dn_min": 1056
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYU_20251230_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T18GYU_20251230T180410.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T18GYU_20251230T180410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1991,
+    "pc_dn_min": 2991
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 731,
+    "pc_dn_min": 1731
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYU_20260109_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T18GYU_20260109T180225.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T18GYU_20260109T180225.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9984,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 877
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 54,
+    "pc_dn_min": 1054
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYU_20260129_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260129T142711_N0511_R053_T18GYU_20260129T174410.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260129T142711_N0511_R053_T18GYU_20260129T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 989
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 42,
+    "pc_dn_min": 1042
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYU_20260218_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T18GYU_20260218T174410.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T18GYU_20260218T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9997,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 941
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 61,
+    "pc_dn_min": 1061
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYV_20241205_1_L2A",
+   "product_uri": "S2C_MSIL2A_20241205T142821_N0511_R053_T18GYV_20260607T060005.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "result": "not_in_planetary_computer"
+  },
+  {
+   "item_id": "S2C_18GYV_20241215_1_L2A",
+   "product_uri": "S2C_MSIL2A_20241215T142821_N0511_R053_T18GYV_20260503T224749.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "result": "not_in_planetary_computer"
+  },
+  {
+   "item_id": "S2C_18GYV_20250213_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T18GYV_20250213T175756.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T18GYV_20250213T175756.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9926,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 607
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 36,
+    "pc_dn_min": 1036
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYV_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18GYV_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18GYV_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9956,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 899
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 27,
+    "pc_dn_min": 1027
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYV_20251130_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251130T142721_N0511_R053_T18GYV_20251130T180209.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251130T142721_N0511_R053_T18GYV_20251130T180209.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2383,
+    "pc_dn_min": 3383
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1084,
+    "pc_dn_min": 2084
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYV_20260109_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T18GYV_20260109T180225.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T18GYV_20260109T180225.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.999,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 924
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 27,
+    "pc_dn_min": 1027
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYV_20260119_1_L2A",
+   "product_uri": "S2C_MSIL2A_20260119T142711_N0511_R053_T18GYV_20260119T181417.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260119T142711_N0511_R053_T18GYV_20260119T181417.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9868,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 865
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 26,
+    "pc_dn_min": 1026
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYV_20260208_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260208T142711_N0512_R053_T18GYV_20260208T191511.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260208T142711_N0512_R053_T18GYV_20260208T191511.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9982,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 955
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 54,
+    "pc_dn_min": 1054
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18GYV_20260218_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T18GYV_20260218T174410.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T18GYV_20260218T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 1000
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 77,
+    "pc_dn_min": 1077
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_18HYB_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18HYB_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T18HYB_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9095,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 967
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9968,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 994
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBP_20250213_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GBP_20250213T175756.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GBP_20250213T175756.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9991,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 908
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 32,
+    "pc_dn_min": 1032
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBP_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19GBP_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19GBP_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2360,
+    "pc_dn_min": 3360
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1060,
+    "pc_dn_min": 2060
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBP_20251110_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251110T142801_N0511_R053_T19GBP_20251110T175915.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251110T142801_N0511_R053_T19GBP_20251110T175915.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9997,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 893
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 94,
+    "pc_dn_min": 1094
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBP_20251230_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T19GBP_20251230T180410.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T19GBP_20251230T180410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 92,
+    "pc_dn_min": 1092
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 65,
+    "pc_dn_min": 1065
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBP_20260109_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GBP_20260109T180225.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GBP_20260109T180225.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9987,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 840
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 32,
+    "pc_dn_min": 1032
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBP_20260129_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260129T142711_N0511_R053_T19GBP_20260129T174410.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260129T142711_N0511_R053_T19GBP_20260129T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9999,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 977
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 41,
+    "pc_dn_min": 1041
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBP_20260218_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GBP_20260218T174410.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GBP_20260218T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9999,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 942
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 45,
+    "pc_dn_min": 1045
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBQ_20241205_1_L2A",
+   "product_uri": "S2C_MSIL2A_20241205T142821_N0511_R053_T19GBQ_20260607T060005.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "result": "not_in_planetary_computer"
+  },
+  {
+   "item_id": "S2C_19GBQ_20241215_1_L2A",
+   "product_uri": "S2C_MSIL2A_20241215T142821_N0511_R053_T19GBQ_20260503T224749.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "result": "not_in_planetary_computer"
+  },
+  {
+   "item_id": "S2C_19GBQ_20250213_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GBQ_20250213T175756.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GBQ_20250213T175756.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9997,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 928
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 48,
+    "pc_dn_min": 1048
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBQ_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19GBQ_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19GBQ_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9996,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 953
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 27,
+    "pc_dn_min": 1027
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBQ_20251130_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251130T142721_N0511_R053_T19GBQ_20251130T180209.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251130T142721_N0511_R053_T19GBQ_20251130T180209.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1638,
+    "pc_dn_min": 2638
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 309,
+    "pc_dn_min": 1309
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBQ_20260109_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GBQ_20260109T180225.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GBQ_20260109T180225.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2,
+    "pc_dn_min": 1002
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 50,
+    "pc_dn_min": 1050
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBQ_20260119_1_L2A",
+   "product_uri": "S2C_MSIL2A_20260119T142711_N0511_R053_T19GBQ_20260119T181417.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260119T142711_N0511_R053_T19GBQ_20260119T181417.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9996,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 883
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 54,
+    "pc_dn_min": 1054
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBQ_20260208_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260208T142711_N0512_R053_T19GBQ_20260208T191511.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260208T142711_N0512_R053_T19GBQ_20260208T191511.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 0.9998,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 965
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 57,
+    "pc_dn_min": 1057
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBQ_20260218_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GBQ_20260218T174410.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GBQ_20260218T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 35,
+    "pc_dn_min": 1035
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 83,
+    "pc_dn_min": 1083
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GBR_20251230_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T19GBR_20251230T180410.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T19GBR_20251230T180410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 4290,
+    "pc_dn_min": 5290
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 2133,
+    "pc_dn_min": 3133
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCM_20250710_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250710T142101_N0511_R010_T19GCM_20250710T190913.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250710T142101_N0511_R010_T19GCM_20250710T190913.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 70,
+    "pc_dn_min": 1070
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 117,
+    "pc_dn_min": 1117
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCN_20250213_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GCN_20250213T175756.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GCN_20250213T175756.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 777,
+    "pc_dn_min": 1777
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 652,
+    "pc_dn_min": 1652
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCN_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19GCN_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19GCN_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 697,
+    "pc_dn_min": 1697
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 427,
+    "pc_dn_min": 1427
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCN_20250524_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250524T142811_N0511_R053_T19GCN_20250524T210614.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250524T142811_N0511_R053_T19GCN_20250524T210614.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 182,
+    "pc_dn_min": 1182
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 211,
+    "pc_dn_min": 1211
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCN_20250710_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250710T142101_N0511_R010_T19GCN_20250710T190913.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250710T142101_N0511_R010_T19GCN_20250710T190913.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 57,
+    "pc_dn_min": 1057
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 130,
+    "pc_dn_min": 1130
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCN_20260109_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GCN_20260109T180225.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GCN_20260109T180225.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 977,
+    "pc_dn_min": 1977
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 806,
+    "pc_dn_min": 1806
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCN_20260218_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GCN_20260218T174410.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GCN_20260218T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 630,
+    "pc_dn_min": 1630
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 650,
+    "pc_dn_min": 1650
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCN_20260228_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260228T142751_N0512_R053_T19GCN_20260228T191412.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260228T142751_N0512_R053_T19GCN_20260228T191412.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 197,
+    "pc_dn_min": 1197
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 292,
+    "pc_dn_min": 1292
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCP_20250213_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GCP_20250213T175756.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GCP_20250213T175756.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1457,
+    "pc_dn_min": 2457
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 605,
+    "pc_dn_min": 1605
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCP_20251021_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251021T142721_N0511_R053_T19GCP_20251021T174713.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251021T142721_N0511_R053_T19GCP_20251021T174713.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 178,
+    "pc_dn_min": 1178
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 245,
+    "pc_dn_min": 1245
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCP_20251110_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251110T142801_N0511_R053_T19GCP_20251110T175915.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251110T142801_N0511_R053_T19GCP_20251110T175915.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1048,
+    "pc_dn_min": 2048
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 736,
+    "pc_dn_min": 1736
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCP_20260109_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GCP_20260109T180225.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GCP_20260109T180225.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1627,
+    "pc_dn_min": 2627
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 678,
+    "pc_dn_min": 1678
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCP_20260129_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260129T142711_N0511_R053_T19GCP_20260129T174410.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260129T142711_N0511_R053_T19GCP_20260129T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1441,
+    "pc_dn_min": 2441
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 642,
+    "pc_dn_min": 1642
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCP_20260218_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GCP_20260218T174410.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GCP_20260218T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1199,
+    "pc_dn_min": 2199
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 579,
+    "pc_dn_min": 1579
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCQ_20241205_1_L2A",
+   "product_uri": "S2C_MSIL2A_20241205T142821_N0511_R053_T19GCQ_20260607T060005.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "result": "not_in_planetary_computer"
+  },
+  {
+   "item_id": "S2C_19GCQ_20241215_1_L2A",
+   "product_uri": "S2C_MSIL2A_20241215T142821_N0511_R053_T19GCQ_20260503T224749.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "result": "not_in_planetary_computer"
+  },
+  {
+   "item_id": "S2C_19GCQ_20250213_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GCQ_20250213T175756.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250213T142821_N0511_R053_T19GCQ_20250213T175756.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 546,
+    "pc_dn_min": 1546
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 778,
+    "pc_dn_min": 1778
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCQ_20250921_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250921T142731_N0511_R053_T19GCQ_20250921T190515.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250921T142731_N0511_R053_T19GCQ_20250921T190515.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 255,
+    "pc_dn_min": 1255
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 293,
+    "pc_dn_min": 1293
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCQ_20251011_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251011T142731_N0511_R053_T19GCQ_20251011T190815.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251011T142731_N0511_R053_T19GCQ_20251011T190815.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 180,
+    "pc_dn_min": 1180
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 182,
+    "pc_dn_min": 1182
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCQ_20251021_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251021T142721_N0511_R053_T19GCQ_20251021T174713.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251021T142721_N0511_R053_T19GCQ_20251021T174713.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 468,
+    "pc_dn_min": 1468
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 370,
+    "pc_dn_min": 1370
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCQ_20251130_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251130T142721_N0511_R053_T19GCQ_20251130T180209.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251130T142721_N0511_R053_T19GCQ_20251130T180209.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 569,
+    "pc_dn_min": 1569
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 423,
+    "pc_dn_min": 1423
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCQ_20260109_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GCQ_20260109T180225.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260109T142721_N0511_R053_T19GCQ_20260109T180225.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 755,
+    "pc_dn_min": 1755
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 222,
+    "pc_dn_min": 1222
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCQ_20260119_1_L2A",
+   "product_uri": "S2C_MSIL2A_20260119T142711_N0511_R053_T19GCQ_20260119T181417.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260119T142711_N0511_R053_T19GCQ_20260119T181417.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 337,
+    "pc_dn_min": 1337
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 254,
+    "pc_dn_min": 1254
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCQ_20260208_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260208T142711_N0512_R053_T19GCQ_20260208T191511.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260208T142711_N0512_R053_T19GCQ_20260208T191511.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 259,
+    "pc_dn_min": 1259
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 235,
+    "pc_dn_min": 1235
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCQ_20260218_0_L2A",
+   "product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GCQ_20260218T174410.SAFE",
+   "processing_baseline": "05.12",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20260218T142711_N0512_R053_T19GCQ_20260218T174410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.12",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 404,
+    "pc_dn_min": 1404
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 200,
+    "pc_dn_min": 1200
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCR_20251210_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251210T142721_N0511_R053_T19GCR_20251210T181015.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251210T142721_N0511_R053_T19GCR_20251210T181015.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 635,
+    "pc_dn_min": 1635
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 287,
+    "pc_dn_min": 1287
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19GCR_20251230_0_L2A",
+   "product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T19GCR_20251230T180410.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": true,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20251230T142721_N0511_R053_T19GCR_20251230T180410.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 542,
+    "pc_dn_min": 1542
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 333,
+    "pc_dn_min": 1333
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19HBS_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19HBS_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19HBS_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 1,
+    "pc_dn_min": 923
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 65,
+    "pc_dn_min": 1065
+   },
+   "result": "offset_already_in_cog"
+  },
+  {
+   "item_id": "S2C_19HCS_20250305_0_L2A",
+   "product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19HCS_20250305T194112.SAFE",
+   "processing_baseline": "05.11",
+   "boa_offset_applied_flag": false,
+   "stac_raster_offset": -0.1,
+   "pc_product_uri": "S2C_MSIL2A_20250305T142821_N0511_R053_T19HCS_20250305T194112.SAFE",
+   "same_product": true,
+   "pc_baseline": "05.11",
+   "nir08": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 95,
+    "pc_dn_min": 1095
+   },
+   "swir22": {
+    "n_px": 65536,
+    "dn_diff_median": 1000.0,
+    "share_exact_1000": 1.0,
+    "share_exact_0": 0.0,
+    "es_dn_min": 195,
+    "pc_dn_min": 1195
+   },
+   "result": "offset_already_in_cog"
+  }
+ ]
+}

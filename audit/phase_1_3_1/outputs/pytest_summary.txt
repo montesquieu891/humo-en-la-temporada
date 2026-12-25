@@ -1,0 +1,11 @@
+test_associator_incremental: 3 passed in 2.49s
+test_classifier_evidence: 2 passed in 2.46s
+test_firms_client: 2 passed in 3.19s
+test_historical_reconstruction: 1 passed in 42.43s
+test_hotfix_v1_1_1: 13 passed in 9.06s
+test_normalizer_dedup: 2 passed in 3.38s
+test_remediation_v1_1: 14 passed in 16.69s
+test_storage_geoparquet: 2 passed in 5.35s
+test_v1_3_1_evidence_policy: 40 passed in 5.32s
+test_v1_3_1_validation: 30 passed in 2.92s
+test_validation_v1_3: 4 passed in 5.34s

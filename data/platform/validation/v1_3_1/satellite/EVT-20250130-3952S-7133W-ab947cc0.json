@@ -1,0 +1,298 @@
+{
+ "event_id": "EVT-20250130-3952S-7133W-ab947cc0",
+ "s2": {
+  "event_id": "EVT-20250130-3952S-7133W-ab947cc0",
+  "evidence_type": "sentinel2_dnbr",
+  "hypothesis": "burned_surface",
+  "stance": "supports",
+  "status": "burn_scar_detected",
+  "checks": {
+   "clause": "mod",
+   "enriched_vs_ring": true,
+   "placebo_ok": true,
+   "placebo_available": false,
+   "attribution_unique": true
+  },
+  "valid_share_envelope": 0.94,
+  "valid_px_envelope": 566395,
+  "ring_valid_px": 486512,
+  "dnbr_min": -0.5824,
+  "dnbr_p50": 0.2962,
+  "dnbr_p90": 0.8679,
+  "dnbr_p95": 0.9553,
+  "dnbr_max": 1.4132,
+  "dnbr_bg_median": -0.0112,
+  "dnbr_delta_vs_bg": 0.8792,
+  "share_abs_dnbr_gt_2": 0.0,
+  "s2_burned_area_ha": 11808.12,
+  "s2_scar_ha_low_plus": 15149.04,
+  "scar_fraction_envelope": {
+   "mod": 0.5212,
+   "low": 0.66866
+  },
+  "scar_fraction_ring": {
+   "mod": 0.00047,
+   "low": 0.01295
+  },
+  "placebo_n": 0,
+  "placebo_p": null,
+  "placebo_false_alarm_rate_1ha": null,
+  "scar_share_near_other_events": 0.0,
+  "s2_pre_item_ids": [
+   "S2B_19HBS_20250129_0_L2A",
+   "S2B_19HCS_20250129_0_L2A",
+   "S2B_18GYA_20250129_0_L2A",
+   "S2B_18HYB_20250129_0_L2A"
+  ],
+  "s2_post_item_ids": [
+   "S2C_19HBS_20250305_0_L2A",
+   "S2C_19HCS_20250305_0_L2A",
+   "S2C_18GYA_20250305_0_L2A",
+   "S2C_18HYB_20250305_0_L2A"
+  ],
+  "s2_pre_date": "2025-01-29",
+  "s2_post_date": "2025-03-05",
+  "days_pre": 1,
+  "days_post": 6,
+  "sun_elevation": [
+   53.4180311798861,
+   44.8359030204079
+  ],
+  "envelope_px": 602492,
+  "envelope_ha": 24099.68,
+  "pixel_quality_envelope": {
+   "pre": {
+    "no_data": 0,
+    "non_positive": 123,
+    "above_one": 0,
+    "ok": 602369
+   },
+   "post": {
+    "no_data": 0,
+    "non_positive": 68,
+    "above_one": 0,
+    "ok": 602424
+   }
+  },
+  "radiometry": {
+   "S2B_19HBS_20250129_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.71356,
+    "stac_flag": true,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2B_19HCS_20250129_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.07788,
+    "stac_flag": true,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2B_18GYA_20250129_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.75205,
+    "stac_flag": true,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2B_18HYB_20250129_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.75379,
+    "stac_flag": true,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2C_19HBS_20250305_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.79361,
+    "stac_flag": false,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2C_19HCS_20250305_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.09756,
+    "stac_flag": false,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2C_18GYA_20250305_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.84096,
+    "stac_flag": false,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2C_18HYB_20250305_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.83544,
+    "stac_flag": false,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   }
+  },
+  "flags": [],
+  "sensitivity": {
+   "scl_4_5": {
+    "status": "burn_scar_detected",
+    "s2_burned_area_ha": 11765.56,
+    "dnbr_p90": 0.8674,
+    "valid_share_envelope": 0.938,
+    "placebo_p": null
+   },
+   "scl_2_4_5_7": {
+    "status": "burn_scar_detected",
+    "s2_burned_area_ha": 12780.08,
+    "dnbr_p90": 0.8724,
+    "valid_share_envelope": 0.999,
+    "placebo_p": null
+   },
+   "second_pre_scene": {
+    "status": "burn_scar_detected",
+    "s2_burned_area_ha": 12115.64,
+    "dnbr_p90": 0.8809,
+    "valid_share_envelope": 0.941,
+    "placebo_p": null,
+    "day": "2025-01-24"
+   },
+   "second_post_scene": {
+    "status": "burn_scar_detected",
+    "s2_burned_area_ha": 13646.76,
+    "dnbr_p90": 0.8904,
+    "valid_share_envelope": 0.984,
+    "placebo_p": null,
+    "day": "2025-03-15"
+   },
+   "envelope_plus_500m": {
+    "status": "burn_scar_detected",
+    "s2_burned_area_ha": 12820.68,
+    "dnbr_p90": 0.8372,
+    "valid_share_envelope": 0.943,
+    "placebo_p": null
+   }
+  },
+  "scene_log": {
+   "pre": [
+    {
+     "day": "2025-01-29",
+     "clear_env": 0.99,
+     "clear_ring": 0.946,
+     "result": "usable"
+    },
+    {
+     "day": "2025-01-27",
+     "clear_env": 0.367,
+     "clear_ring": 0.345,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-01-24",
+     "clear_env": 0.992,
+     "clear_ring": 0.945,
+     "result": "usable"
+    }
+   ],
+   "post": [
+    {
+     "day": "2025-02-28",
+     "clear_env": 0.132,
+     "clear_ring": 0.112,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-03-03",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-03-05",
+     "clear_env": 0.945,
+     "clear_ring": 0.914,
+     "result": "usable"
+    },
+    {
+     "day": "2025-03-08",
+     "clear_env": 0.298,
+     "clear_ring": 0.357,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-03-10",
+     "clear_env": 0.013,
+     "clear_ring": 0.022,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-03-13",
+     "clear_env": 0.402,
+     "clear_ring": 0.36,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-03-15",
+     "clear_env": 0.993,
+     "clear_ring": 0.923,
+     "result": "usable"
+    }
+   ]
+  }
+ },
+ "mcd64a1": {
+  "event_id": "EVT-20250130-3952S-7133W-ab947cc0",
+  "evidence_type": "modis_mcd64a1",
+  "hypothesis": "burned_surface",
+  "product_doi": "10.5067/MODIS/MCD64A1.061",
+  "collection": "modis-64A1-061",
+  "pixel_area_ha": 21.466,
+  "queried_at_utc": "2026-12-25T05:08:44.236078+00:00",
+  "stance": "supports",
+  "items": [
+   {
+    "item_id": "MCD64A1.A2025001.h12v12.061.2025070165613",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/12/2025001/MCD64A1.A2025001.h12v12.061.2025070165613_Burn_Date.tif",
+    "start": "2025-01-01T00:00:00.000000Z",
+    "end": "2025-01-31T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v12",
+    "pixels": 1683,
+    "burned_any_date": 30
+   },
+   {
+    "item_id": "MCD64A1.A2025032.h12v12.061.2025098202650",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/12/2025032/MCD64A1.A2025032.h12v12.061.2025098202650_Burn_Date.tif",
+    "start": "2025-02-01T00:00:00.000000Z",
+    "end": "2025-02-28T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v12",
+    "pixels": 1683,
+    "burned_any_date": 917
+   },
+   {
+    "item_id": "MCD64A1.A2025060.h12v12.061.2025141112513",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/12/2025060/MCD64A1.A2025060.h12v12.061.2025141112513_Burn_Date.tif",
+    "start": "2025-03-01T00:00:00.000000Z",
+    "end": "2025-03-31T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v12",
+    "pixels": 1683,
+    "burned_any_date": 0
+   }
+  ],
+  "burned_pixels": 947,
+  "mcd64a1_burned_ha": 20328.18,
+  "status": "burn_area_detected",
+  "burn_dates": [
+   "2025-01-27",
+   "2025-02-22"
+  ],
+  "burned_pixels_outside_time_window": 0,
+  "pixel_months_read": 5049,
+  "pixel_months_missing": 0,
+  "partial_failures": []
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "event_id": "EVT-20241031-4291S-7229W-be966c31",
+ "s2": {
+  "event_id": "EVT-20241031-4291S-7229W-be966c31",
+  "evidence_type": "sentinel2_dnbr",
+  "hypothesis": "burned_surface",
+  "stance": "inconclusive",
+  "status": "no_scar_detected",
+  "checks": {
+   "clause": null
+  },
+  "valid_share_envelope": 1.0,
+  "valid_px_envelope": 400,
+  "ring_valid_px": 49100,
+  "dnbr_min": -0.3701,
+  "dnbr_p50": -0.2007,
+  "dnbr_p90": -0.0997,
+  "dnbr_p95": -0.046,
+  "dnbr_max": 0.2757,
+  "dnbr_bg_median": 0.0096,
+  "dnbr_delta_vs_bg": -0.1093,
+  "share_abs_dnbr_gt_2": 0.0,
+  "s2_burned_area_ha": 0.04,
+  "s2_scar_ha_low_plus": 0.28,
+  "scar_fraction_envelope": {
+   "mod": 0.0025,
+   "low": 0.0175
+  },
+  "scar_fraction_ring": {
+   "mod": 0.01059,
+   "low": 0.03004
+  },
+  "placebo_n": 99,
+  "placebo_p": 0.29,
+  "placebo_false_alarm_rate_1ha": 0.1919,
+  "scar_share_near_other_events": 0.0,
+  "s2_pre_item_ids": [
+   "S2A_18GYT_20241026_0_L2A"
+  ],
+  "s2_post_item_ids": [
+   "S2B_18GYT_20241130_0_L2A"
+  ],
+  "s2_pre_date": "2024-10-26",
+  "s2_post_date": "2024-11-30",
+  "days_pre": 5,
+  "days_post": 30,
+  "sun_elevation": [
+   52.0739328041618,
+   58.6390694944612
+  ],
+  "envelope_px": 400,
+  "envelope_ha": 16.0,
+  "pixel_quality_envelope": {
+   "pre": {
+    "no_data": 0,
+    "non_positive": 0,
+    "above_one": 0,
+    "ok": 400
+   },
+   "post": {
+    "no_data": 0,
+    "non_positive": 0,
+    "above_one": 0,
+    "ok": 400
+   }
+  },
+  "radiometry": {
+   "S2A_18GYT_20241026_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.6059,
+    "stac_flag": true,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2B_18GYT_20241130_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.42964,
+    "stac_flag": true,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   }
+  },
+  "flags": [],
+  "sensitivity": {
+   "scl_4_5": {
+    "status": "no_scar_detected",
+    "s2_burned_area_ha": 0.04,
+    "dnbr_p90": -0.0997,
+    "valid_share_envelope": 1.0,
+    "placebo_p": 0.28
+   },
+   "scl_2_4_5_7": {
+    "status": "no_scar_detected",
+    "s2_burned_area_ha": 0.04,
+    "dnbr_p90": -0.0997,
+    "valid_share_envelope": 1.0,
+    "placebo_p": 0.36
+   },
+   "second_pre_scene": {
+    "status": "no_scar_detected",
+    "s2_burned_area_ha": 0.0,
+    "dnbr_p90": -0.1471,
+    "valid_share_envelope": 1.0,
+    "placebo_p": 0.29,
+    "day": "2024-10-16"
+   },
+   "second_post_scene": {
+    "status": "no_scar_detected",
+    "s2_burned_area_ha": 0.12,
+    "dnbr_p90": -0.0892,
+    "valid_share_envelope": 1.0,
+    "placebo_p": 0.03,
+    "day": "2024-12-15"
+   },
+   "envelope_plus_500m": {
+    "status": "no_scar_detected",
+    "s2_burned_area_ha": 0.08,
+    "dnbr_p90": 0.0222,
+    "valid_share_envelope": 0.998,
+    "placebo_p": 0.72
+   }
+  },
+  "scene_log": {
+   "pre": [
+    {
+     "day": "2024-10-29",
+     "clear_env": 0.0,
+     "clear_ring": 0.061,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-10-26",
+     "clear_env": 1.0,
+     "clear_ring": 0.568,
+     "result": "usable"
+    },
+    {
+     "day": "2024-10-24",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-10-21",
+     "clear_env": 0.522,
+     "clear_ring": 0.13,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-10-19",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-10-16",
+     "clear_env": 1.0,
+     "clear_ring": 0.433,
+     "result": "usable"
+    }
+   ],
+   "post": [
+    {
+     "day": "2024-11-03",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-05",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-08",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-10",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-13",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-15",
+     "clear_env": 0.01,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-18",
+     "clear_env": 0.0,
+     "clear_ring": 0.078,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-23",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-25",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-28",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-11-30",
+     "clear_env": 1.0,
+     "clear_ring": 0.565,
+     "result": "usable"
+    },
+    {
+     "day": "2024-12-03",
+     "clear_env": 0.0,
+     "clear_ring": 0.03,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-12-05",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-12-08",
+     "clear_env": 0.0,
+     "clear_ring": 0.034,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-12-10",
+     "clear_env": 0.43,
+     "clear_ring": 0.498,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-12-13",
+     "clear_env": 0.0,
+     "clear_ring": 0.039,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2024-12-15",
+     "clear_env": 1.0,
+     "clear_ring": 0.697,
+     "result": "usable"
+    }
+   ]
+  }
+ },
+ "mcd64a1": {
+  "event_id": "EVT-20241031-4291S-7229W-be966c31",
+  "evidence_type": "modis_mcd64a1",
+  "hypothesis": "burned_surface",
+  "product_doi": "10.5067/MODIS/MCD64A1.061",
+  "collection": "modis-64A1-061",
+  "pixel_area_ha": 21.466,
+  "queried_at_utc": "2026-12-25T05:10:24.636806+00:00",
+  "stance": "inconclusive",
+  "items": [
+   {
+    "item_id": "MCD64A1.A2024275.h12v13.061.2024347123447",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/13/2024275/MCD64A1.A2024275.h12v13.061.2024347123447_Burn_Date.tif",
+    "start": "2024-10-01T00:00:00.000000Z",
+    "end": "2024-10-31T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v13",
+    "pixels": 14,
+    "burned_any_date": 0
+   }
+  ],
+  "burned_pixels": 0,
+  "mcd64a1_burned_ha": 0.0,
+  "status": "no_burned_area_detected",
+  "burn_dates": null,
+  "burned_pixels_outside_time_window": 0,
+  "pixel_months_read": 14,
+  "pixel_months_missing": 0,
+  "partial_failures": []
+ }
+}

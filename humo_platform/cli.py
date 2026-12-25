@@ -12,12 +12,12 @@ from humo_platform.validation.loader import load_external_evidence_file
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="humo-engine", description="HUMO Wildfire Intelligence Engine (Phase 1.1.1)")
+    parser = argparse.ArgumentParser(prog="humo-engine", description="HUMO Wildfire Intelligence Engine (Phase 1.3.1)")
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_rec = sub.add_parser("reconstruct-history", help="Reconstruct Patagonia historical events from raw FIRMS CSVs")
     p_rec.add_argument("--raw-glob", default="data/raw/firms_crudo_sp*.csv")
-    p_rec.add_argument("--export-version", default="1.1.1")
+    p_rec.add_argument("--export-version", default="1.3.1")
     p_rec.add_argument("--no-export", action="store_true")
     p_rec.add_argument("--overwrite-export", action="store_true")
 
@@ -32,7 +32,7 @@ def main(argv: list[str] | None = None) -> int:
     p_ing.add_argument("--mode", default="incremental", choices=["incremental", "multisensor_pilot"])
 
     p_cmp = sub.add_parser("compare-legacy", help="Compare persistent engine events against legacy DBSCAN CSVs")
-    p_cmp.add_argument("--out", default="data/platform/derived/v1.1.1/legacy_comparison.json")
+    p_cmp.add_argument("--out", default="data/platform/derived/v1.3.1/legacy_comparison.json")
 
     p_exp = sub.add_parser("explain-event", help="Print auditable evidence card for a specific event_id")
     p_exp.add_argument("--event-id", required=True)

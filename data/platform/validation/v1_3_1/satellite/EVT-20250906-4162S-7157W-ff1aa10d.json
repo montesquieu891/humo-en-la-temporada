@@ -1,0 +1,164 @@
+{
+ "event_id": "EVT-20250906-4162S-7157W-ff1aa10d",
+ "s2": {
+  "event_id": "EVT-20250906-4162S-7157W-ff1aa10d",
+  "evidence_type": "sentinel2_dnbr",
+  "hypothesis": "burned_surface",
+  "stance": "inconclusive",
+  "status": "insufficient_clear_observations",
+  "missing_side": [
+   "pre"
+  ],
+  "scene_log": {
+   "pre": [
+    {
+     "day": "2025-09-01",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-08-27",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-08-24",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-08-22",
+     "clear_env": 0.0,
+     "clear_ring": 0.248,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-08-17",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-08-12",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-08-07",
+     "clear_env": 0.986,
+     "clear_ring": 0.243,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-08-04",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-08-02",
+     "clear_env": 0.0,
+     "clear_ring": 0.056,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-07-28",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-07-23",
+     "clear_env": 0.0,
+     "clear_ring": 0.187,
+     "result": "too_cloudy_or_masked"
+    }
+   ],
+   "post": [
+    {
+     "day": "2025-09-11",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-09-13",
+     "clear_env": 0.284,
+     "clear_ring": 0.447,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-09-16",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-09-21",
+     "clear_env": 0.122,
+     "clear_ring": 0.238,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-09-26",
+     "clear_env": 0.574,
+     "clear_ring": 0.65,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-10-01",
+     "clear_env": 1.0,
+     "clear_ring": 0.979,
+     "result": "usable"
+    },
+    {
+     "day": "2025-10-03",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-10-06",
+     "clear_env": 0.0,
+     "clear_ring": 0.029,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-10-11",
+     "clear_env": 0.0,
+     "clear_ring": 0.017,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-10-16",
+     "clear_env": 0.872,
+     "clear_ring": 0.578,
+     "result": "usable"
+    }
+   ]
+  }
+ },
+ "mcd64a1": {
+  "event_id": "EVT-20250906-4162S-7157W-ff1aa10d",
+  "evidence_type": "modis_mcd64a1",
+  "hypothesis": "burned_surface",
+  "product_doi": "10.5067/MODIS/MCD64A1.061",
+  "collection": "modis-64A1-061",
+  "pixel_area_ha": 21.466,
+  "queried_at_utc": "2026-12-25T05:08:34.904176+00:00",
+  "stance": "inconclusive",
+  "items": [],
+  "burned_pixels": null,
+  "mcd64a1_burned_ha": null,
+  "status": "no_items_found",
+  "burn_dates": null,
+  "burned_pixels_outside_time_window": 0,
+  "pixel_months_read": 0,
+  "pixel_months_missing": 0,
+  "partial_failures": []
+ }
+}

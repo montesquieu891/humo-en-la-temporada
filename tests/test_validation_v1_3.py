@@ -17,7 +17,7 @@ from humo_platform.ingestion.normalizer import normalize_firms_dataframe
 from humo_platform.models.domain import ExternalEvidenceRecord
 from humo_platform.pipeline import HumoPipeline
 from humo_platform.validation.loader import load_external_evidence_file
-from humo_platform.validation.metrics import compute_validation_metrics
+from humo_platform.validation.legacy_metrics_v1_3 import compute_validation_metrics
 
 
 def _det(lat: float, lon: float, acq_date: str, acq_time: int, frp: float = 35.0):
@@ -97,6 +97,12 @@ def test_attach_external_evidence_sqlite_transitions_and_persists_across_pipelin
                         "verified_at_utc": "2025-02-22T12:00:00Z",
                         "status": "confirmed",
                         "phenomenon_label": "wildfire",
+                        "verification_class": "verified_primary_source",
+                        "source_url": "https://example.org/parte.pdf",
+                        "archive_sha256": "0" * 64,
+                        "consulted_at_utc": "2025-02-22T12:00:00Z",
+                        "temporal_match": True,
+                        "spatial_match": True,
                         "reported_burned_ha": 320.0,
                     },
                     {
@@ -106,6 +112,12 @@ def test_attach_external_evidence_sqlite_transitions_and_persists_across_pipelin
                         "evidence_type": "municipal_facility_registry",
                         "verified_at_utc": "2025-02-22T12:00:00Z",
                         "status": "refuted",
+                        "verification_class": "verified_primary_source",
+                        "source_url": "https://example.org/parte.pdf",
+                        "archive_sha256": "0" * 64,
+                        "consulted_at_utc": "2025-02-22T12:00:00Z",
+                        "temporal_match": True,
+                        "spatial_match": True,
                         "phenomenon_label": "landfill_urban",
                     },
                     {
@@ -166,7 +178,10 @@ def test_postgis_external_evidence_table_populated():
         n_conf = conn.execute(
             text("SELECT COUNT(*) FROM fire_events WHERE evidence_tier = 'externally_confirmed_wildfire'")
         ).scalar_one()
+        n_unsupported = conn.execute(text("SELECT COUNT(*) FROM fire_events WHERE evidence_tier = 'externally_confirmed_wildfire' AND external_confirmation_status <> 'externally_confirmed'")).scalar_one()
         assert n_ext >= 0
+        # v1.3.1: no minimum number of confirmations is asserted (the old ">= 15" rewarded confirming).
         if n_ext > 0:
-            assert n_conf >= 15
+            assert n_conf >= 1
+        assert n_unsupported == 0
     eng.dispose()

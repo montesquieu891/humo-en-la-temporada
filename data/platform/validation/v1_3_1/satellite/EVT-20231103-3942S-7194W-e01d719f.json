@@ -1,0 +1,278 @@
+{
+ "event_id": "EVT-20231103-3942S-7194W-e01d719f",
+ "s2": {
+  "event_id": "EVT-20231103-3942S-7194W-e01d719f",
+  "evidence_type": "sentinel2_dnbr",
+  "hypothesis": "burned_surface",
+  "stance": "inconclusive",
+  "status": "insufficient_clear_observations",
+  "missing_side": [
+   "pre",
+   "post"
+  ],
+  "scene_log": {
+   "pre": [
+    {
+     "day": "2023-11-01",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-30",
+     "clear_env": 0.0,
+     "clear_ring": 0.001,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-27",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-25",
+     "clear_env": 0.331,
+     "clear_ring": 0.412,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-22",
+     "clear_env": 0.311,
+     "clear_ring": 0.395,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-20",
+     "clear_env": 0.252,
+     "clear_ring": 0.351,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-17",
+     "clear_env": 0.393,
+     "clear_ring": 0.351,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-15",
+     "clear_env": 0.205,
+     "clear_ring": 0.03,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-12",
+     "clear_env": 0.328,
+     "clear_ring": 0.322,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-10",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-07",
+     "clear_env": 0.142,
+     "clear_ring": 0.206,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-05",
+     "clear_env": 0.183,
+     "clear_ring": 0.001,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-10-02",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-09-30",
+     "clear_env": 0.268,
+     "clear_ring": 0.283,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-09-27",
+     "clear_env": 0.0,
+     "clear_ring": 0.013,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-09-25",
+     "clear_env": 0.001,
+     "clear_ring": 0.07,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-09-22",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-09-20",
+     "clear_env": 0.144,
+     "clear_ring": 0.258,
+     "result": "too_cloudy_or_masked"
+    }
+   ],
+   "post": [
+    {
+     "day": "2023-11-16",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-11-19",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-11-21",
+     "clear_env": 0.012,
+     "clear_ring": 0.001,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-11-24",
+     "clear_env": 0.159,
+     "clear_ring": 0.418,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-11-26",
+     "clear_env": 0.152,
+     "clear_ring": 0.022,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-11-29",
+     "clear_env": 0.167,
+     "clear_ring": 0.34,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-01",
+     "clear_env": 0.0,
+     "clear_ring": 0.001,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-04",
+     "clear_env": 0.049,
+     "clear_ring": 0.456,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-06",
+     "clear_env": 0.09,
+     "clear_ring": 0.184,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-09",
+     "clear_env": 0.096,
+     "clear_ring": 0.173,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-11",
+     "clear_env": 0.065,
+     "clear_ring": 0.214,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-14",
+     "clear_env": 0.149,
+     "clear_ring": 0.484,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-16",
+     "clear_env": 0.0,
+     "clear_ring": 0.021,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-19",
+     "clear_env": 0.027,
+     "clear_ring": 0.408,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-21",
+     "clear_env": 0.061,
+     "clear_ring": 0.009,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-24",
+     "clear_env": 0.216,
+     "clear_ring": 0.522,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-26",
+     "clear_env": 0.237,
+     "clear_ring": 0.528,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2023-12-29",
+     "clear_env": 0.3,
+     "clear_ring": 0.486,
+     "result": "too_cloudy_or_masked"
+    }
+   ]
+  }
+ },
+ "mcd64a1": {
+  "event_id": "EVT-20231103-3942S-7194W-e01d719f",
+  "evidence_type": "modis_mcd64a1",
+  "hypothesis": "burned_surface",
+  "product_doi": "10.5067/MODIS/MCD64A1.061",
+  "collection": "modis-64A1-061",
+  "pixel_area_ha": 21.466,
+  "queried_at_utc": "2026-12-25T05:05:31.460188+00:00",
+  "stance": "inconclusive",
+  "items": [
+   {
+    "item_id": "MCD64A1.A2023274.h12v12.061.2023340022352",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/12/2023274/MCD64A1.A2023274.h12v12.061.2023340022352_Burn_Date.tif",
+    "start": "2023-10-01T00:00:00.000000Z",
+    "end": "2023-10-31T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v12",
+    "pixels": 46,
+    "burned_any_date": 0
+   },
+   {
+    "item_id": "MCD64A1.A2023305.h12v12.061.2024006210336",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/12/2023305/MCD64A1.A2023305.h12v12.061.2024006210336_Burn_Date.tif",
+    "start": "2023-11-01T00:00:00.000000Z",
+    "end": "2023-11-30T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v12",
+    "pixels": 46,
+    "burned_any_date": 0
+   }
+  ],
+  "burned_pixels": 0,
+  "mcd64a1_burned_ha": 0.0,
+  "status": "no_burned_area_detected",
+  "burn_dates": null,
+  "burned_pixels_outside_time_window": 0,
+  "pixel_months_read": 92,
+  "pixel_months_missing": 33,
+  "partial_failures": []
+ }
+}

@@ -1,0 +1,1469 @@
+{
+ "original_sample": {
+  "sample": "original_sample",
+  "weighted": false,
+  "events": 38,
+  "sites": {
+   "site_2km": 30,
+   "site_5km": 28,
+   "site_10km": 23
+  },
+  "coverage": {
+   "conclusive_any": {
+    "k": 30,
+    "n": 38,
+    "sites": 28,
+    "estimate": 0.7895,
+    "weighted": false,
+    "unweighted_share": 0.7895,
+    "wilson_95_events": [
+     0.6365,
+     0.8893
+    ],
+    "ci_95_site": [
+     0.6667,
+     0.9333
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "sentinel2_usable": {
+    "k": 33,
+    "n": 38,
+    "sites": 28,
+    "estimate": 0.8684,
+    "weighted": false,
+    "unweighted_share": 0.8684,
+    "wilson_95_events": [
+     0.7267,
+     0.9425
+    ],
+    "ci_95_site": [
+     0.6429,
+     1.0
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "mcd64a1_readable": {
+    "k": 33,
+    "n": 38,
+    "sites": 28,
+    "estimate": 0.8684,
+    "weighted": false,
+    "unweighted_share": 0.8684,
+    "wilson_95_events": [
+     0.7267,
+     0.9425
+    ],
+    "ci_95_site": [
+     0.72,
+     1.0
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "verified_document": {
+    "k": 23,
+    "n": 38,
+    "sites": 28,
+    "estimate": 0.6053,
+    "weighted": false,
+    "unweighted_share": 0.6053,
+    "wilson_95_events": [
+     0.4472,
+     0.744
+    ],
+    "ci_95_site": [
+     0.45,
+     0.75
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   }
+  },
+  "satellite_corroboration_overall": {
+   "events": 38,
+   "sites": 28,
+   "satellite_corroboration": {
+    "k": 23,
+    "n": 35,
+    "sites": 28,
+    "estimate": 0.6571,
+    "weighted": false,
+    "unweighted_share": 0.6571,
+    "wilson_95_events": [
+     0.4915,
+     0.7917
+    ],
+    "ci_95_site": [
+     0.4565,
+     0.8929
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "sentinel2_corroboration": {
+    "k": 23,
+    "n": 33,
+    "sites": 27,
+    "estimate": 0.697,
+    "weighted": false,
+    "unweighted_share": 0.697,
+    "wilson_95_events": [
+     0.5266,
+     0.8262
+    ],
+    "ci_95_site": [
+     0.4857,
+     0.9259
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "documentary_labels": {
+    "conflicting": 1,
+    "fire": 17,
+    "non_fire": 5,
+    "unverified": 15
+   }
+  },
+  "satellite_corroboration_site_sensitivity": {
+   "site_2km": {
+    "k": 23,
+    "n": 35,
+    "sites": 30,
+    "estimate": 0.6571,
+    "weighted": false,
+    "unweighted_share": 0.6571,
+    "wilson_95_events": [
+     0.4915,
+     0.7917
+    ],
+    "ci_95_site": [
+     0.4468,
+     0.8711
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "site_5km": {
+    "k": 23,
+    "n": 35,
+    "sites": 28,
+    "estimate": 0.6571,
+    "weighted": false,
+    "unweighted_share": 0.6571,
+    "wilson_95_events": [
+     0.4915,
+     0.7917
+    ],
+    "ci_95_site": [
+     0.4565,
+     0.8929
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "site_10km": {
+    "k": 23,
+    "n": 35,
+    "sites": 23,
+    "estimate": 0.6571,
+    "weighted": false,
+    "unweighted_share": 0.6571,
+    "wilson_95_events": [
+     0.4915,
+     0.7917
+    ],
+    "ci_95_site": [
+     0.4286,
+     0.9
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   }
+  },
+  "by_thermal_class": {
+   "other_thermal_anomaly": {
+    "events": 1,
+    "sites": 1,
+    "satellite_corroboration": {
+     "k": 0,
+     "n": 1,
+     "sites": 1,
+     "estimate": 0.0,
+     "weighted": false,
+     "unweighted_share": 0.0,
+     "wilson_95_events": [
+      0.0,
+      0.7935
+     ],
+     "ci_95_site": [
+      0.0,
+      0.7935
+     ],
+     "ci_method": "wilson_n_sites (bootstrap degenerate)"
+    },
+    "sentinel2_corroboration": {
+     "k": 0,
+     "n": 1,
+     "sites": 1,
+     "estimate": 0.0,
+     "weighted": false,
+     "unweighted_share": 0.0,
+     "wilson_95_events": [
+      0.0,
+      0.7935
+     ],
+     "ci_95_site": [
+      0.0,
+      0.7935
+     ],
+     "ci_method": "wilson_n_sites (bootstrap degenerate)"
+    },
+    "documentary_labels": {
+     "unverified": 1
+    }
+   },
+   "probable_wildfire": {
+    "events": 19,
+    "sites": 17,
+    "satellite_corroboration": {
+     "k": 16,
+     "n": 19,
+     "sites": 17,
+     "estimate": 0.8421,
+     "weighted": false,
+     "unweighted_share": 0.8421,
+     "wilson_95_events": [
+      0.6243,
+      0.9448
+     ],
+     "ci_95_site": [
+      0.6316,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 16,
+     "n": 19,
+     "sites": 17,
+     "estimate": 0.8421,
+     "weighted": false,
+     "unweighted_share": 0.8421,
+     "wilson_95_events": [
+      0.6243,
+      0.9448
+     ],
+     "ci_95_site": [
+      0.6316,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 12,
+     "non_fire": 2,
+     "unverified": 5
+    }
+   },
+   "suspected_wildfire": {
+    "events": 6,
+    "sites": 6,
+    "satellite_corroboration": {
+     "k": 3,
+     "n": 6,
+     "sites": 6,
+     "estimate": 0.5,
+     "weighted": false,
+     "unweighted_share": 0.5,
+     "wilson_95_events": [
+      0.1876,
+      0.8124
+     ],
+     "ci_95_site": [
+      0.1667,
+      0.8333
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 3,
+     "n": 6,
+     "sites": 6,
+     "estimate": 0.5,
+     "weighted": false,
+     "unweighted_share": 0.5,
+     "wilson_95_events": [
+      0.1876,
+      0.8124
+     ],
+     "ci_95_site": [
+      0.1667,
+      0.8333
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "conflicting": 1,
+     "fire": 3,
+     "unverified": 2
+    }
+   },
+   "thermal_detection": {
+    "events": 5,
+    "sites": 5,
+    "satellite_corroboration": {
+     "k": 3,
+     "n": 5,
+     "sites": 5,
+     "estimate": 0.6,
+     "weighted": false,
+     "unweighted_share": 0.6,
+     "wilson_95_events": [
+      0.2307,
+      0.8824
+     ],
+     "ci_95_site": [
+      0.2,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 3,
+     "n": 5,
+     "sites": 5,
+     "estimate": 0.6,
+     "weighted": false,
+     "unweighted_share": 0.6,
+     "wilson_95_events": [
+      0.2307,
+      0.8824
+     ],
+     "ci_95_site": [
+      0.2,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 1,
+     "non_fire": 1,
+     "unverified": 3
+    }
+   },
+   "unclassified": {
+    "events": 2,
+    "sites": 2,
+    "satellite_corroboration": {
+     "k": 1,
+     "n": 2,
+     "sites": 2,
+     "estimate": 0.5,
+     "weighted": false,
+     "unweighted_share": 0.5,
+     "wilson_95_events": [
+      0.0945,
+      0.9055
+     ],
+     "ci_95_site": null,
+     "ci_method": "not reported: fewer than 5 sites"
+    },
+    "sentinel2_corroboration": {
+     "k": 1,
+     "n": 2,
+     "sites": 2,
+     "estimate": 0.5,
+     "weighted": false,
+     "unweighted_share": 0.5,
+     "wilson_95_events": [
+      0.0945,
+      0.9055
+     ],
+     "ci_95_site": null,
+     "ci_method": "not reported: fewer than 5 sites"
+    },
+    "documentary_labels": {
+     "fire": 1,
+     "unverified": 1
+    }
+   },
+   "volcanic_or_persistent_source": {
+    "events": 5,
+    "sites": 1,
+    "satellite_corroboration": {
+     "k": 0,
+     "n": 2,
+     "sites": 1,
+     "estimate": 0.0,
+     "weighted": false,
+     "unweighted_share": 0.0,
+     "wilson_95_events": [
+      0.0,
+      0.6576
+     ],
+     "ci_95_site": [
+      0.0,
+      0.7935
+     ],
+     "ci_method": "wilson_n_sites (bootstrap degenerate)"
+    },
+    "sentinel2_corroboration": {
+     "k": 0,
+     "n": 0,
+     "estimate": null,
+     "note": "empty denominator"
+    },
+    "documentary_labels": {
+     "non_fire": 2,
+     "unverified": 3
+    }
+   }
+  },
+  "by_locality_distance": {
+   "far_gt_5km": {
+    "events": 33,
+    "sites": 24,
+    "satellite_corroboration": {
+     "k": 21,
+     "n": 30,
+     "sites": 24,
+     "estimate": 0.7,
+     "weighted": false,
+     "unweighted_share": 0.7,
+     "wilson_95_events": [
+      0.5212,
+      0.8334
+     ],
+     "ci_95_site": [
+      0.4865,
+      0.9231
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 21,
+     "n": 28,
+     "sites": 23,
+     "estimate": 0.75,
+     "weighted": false,
+     "unweighted_share": 0.75,
+     "wilson_95_events": [
+      0.5664,
+      0.8732
+     ],
+     "ci_95_site": [
+      0.5294,
+      0.9565
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "conflicting": 1,
+     "fire": 15,
+     "non_fire": 4,
+     "unverified": 13
+    }
+   },
+   "near_le_5km": {
+    "events": 5,
+    "sites": 5,
+    "satellite_corroboration": {
+     "k": 2,
+     "n": 5,
+     "sites": 5,
+     "estimate": 0.4,
+     "weighted": false,
+     "unweighted_share": 0.4,
+     "wilson_95_events": [
+      0.1176,
+      0.7693
+     ],
+     "ci_95_site": [
+      0.0,
+      0.8
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 2,
+     "n": 5,
+     "sites": 5,
+     "estimate": 0.4,
+     "weighted": false,
+     "unweighted_share": 0.4,
+     "wilson_95_events": [
+      0.1176,
+      0.7693
+     ],
+     "ci_95_site": [
+      0.0,
+      0.8
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 2,
+     "non_fire": 1,
+     "unverified": 2
+    }
+   }
+  },
+  "by_season": {
+   "2023-24": {
+    "events": 11,
+    "sites": 8,
+    "satellite_corroboration": {
+     "k": 5,
+     "n": 9,
+     "sites": 8,
+     "estimate": 0.5556,
+     "weighted": false,
+     "unweighted_share": 0.5556,
+     "wilson_95_events": [
+      0.2666,
+      0.8112
+     ],
+     "ci_95_site": [
+      0.2306,
+      0.875
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 5,
+     "n": 7,
+     "sites": 7,
+     "estimate": 0.7143,
+     "weighted": false,
+     "unweighted_share": 0.7143,
+     "wilson_95_events": [
+      0.3589,
+      0.9178
+     ],
+     "ci_95_site": [
+      0.4286,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 5,
+     "non_fire": 2,
+     "unverified": 4
+    }
+   },
+   "2024-25": {
+    "events": 14,
+    "sites": 12,
+    "satellite_corroboration": {
+     "k": 10,
+     "n": 13,
+     "sites": 11,
+     "estimate": 0.7692,
+     "weighted": false,
+     "unweighted_share": 0.7692,
+     "wilson_95_events": [
+      0.4974,
+      0.9182
+     ],
+     "ci_95_site": [
+      0.5,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 10,
+     "n": 13,
+     "sites": 11,
+     "estimate": 0.7692,
+     "weighted": false,
+     "unweighted_share": 0.7692,
+     "wilson_95_events": [
+      0.4974,
+      0.9182
+     ],
+     "ci_95_site": [
+      0.5,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "conflicting": 1,
+     "fire": 5,
+     "non_fire": 1,
+     "unverified": 7
+    }
+   },
+   "2025-26": {
+    "events": 13,
+    "sites": 12,
+    "satellite_corroboration": {
+     "k": 8,
+     "n": 13,
+     "sites": 12,
+     "estimate": 0.6154,
+     "weighted": false,
+     "unweighted_share": 0.6154,
+     "wilson_95_events": [
+      0.3552,
+      0.8229
+     ],
+     "ci_95_site": [
+      0.3333,
+      0.9167
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 8,
+     "n": 13,
+     "sites": 12,
+     "estimate": 0.6154,
+     "weighted": false,
+     "unweighted_share": 0.6154,
+     "wilson_95_events": [
+      0.3552,
+      0.8229
+     ],
+     "ci_95_site": [
+      0.3333,
+      0.9167
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 7,
+     "non_fire": 2,
+     "unverified": 4
+    }
+   }
+  },
+  "documentary_precision_probable_plus_suspected": {
+   "k": 15,
+   "n": 17,
+   "sites": 15,
+   "estimate": 0.8824,
+   "weighted": false,
+   "unweighted_share": 0.8824,
+   "wilson_95_events": [
+    0.6566,
+    0.9671
+   ],
+   "ci_95_site": [
+    0.6667,
+    1.0
+   ],
+   "ci_method": "site cluster bootstrap (2000 reps, seed 131)",
+   "predicted_events": 25,
+   "labels": {
+    "conflicting": 1,
+    "fire": 15,
+    "non_fire": 2,
+    "unverified": 7
+   },
+   "without_label": 8,
+   "bounds_all_predicted": [
+    0.6,
+    0.92
+   ],
+   "caveat": "Events with a document are larger and better known: not an estimate for the whole catalogue."
+  },
+  "status_counts": {
+   "s2": {
+    "burn_scar_ambiguous_attribution": 1,
+    "burn_scar_detected": 23,
+    "insufficient_clear_observations": 5,
+    "no_scar_detected": 8,
+    "scar_signal_not_robust": 1
+   },
+   "mcd64a1": {
+    "burn_area_detected": 15,
+    "inconclusive": 2,
+    "no_burned_area_detected": 18,
+    "no_items_found": 3
+   },
+   "documentary": {
+    "conflicting": 1,
+    "fire": 17,
+    "non_fire": 5,
+    "unverified": 15
+   }
+  },
+  "s2_vs_mcd64a1": {
+   "s2_no|mcd_no": 9,
+   "s2_yes|mcd_no": 7,
+   "s2_yes|mcd_yes": 15
+  },
+  "exploratory_hypotheses": {
+   "note": "Descriptive only: no pass/fail. H1 and H2 were written before the results; the sample was not random and the 6 km cut of H3 was post hoc.",
+   "H1_probable_ge10": {
+    "events": 16,
+    "sites": 15,
+    "satellite_corroboration": {
+     "k": 15,
+     "n": 16,
+     "sites": 15,
+     "estimate": 0.9375,
+     "weighted": false,
+     "unweighted_share": 0.9375,
+     "wilson_95_events": [
+      0.7167,
+      0.9889
+     ],
+     "ci_95_site": [
+      0.8,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 15,
+     "n": 16,
+     "sites": 15,
+     "estimate": 0.9375,
+     "weighted": false,
+     "unweighted_share": 0.9375,
+     "wilson_95_events": [
+      0.7167,
+      0.9889
+     ],
+     "ci_95_site": [
+      0.8,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 12,
+     "unverified": 4
+    }
+   },
+   "H2_volcanic_class": {
+    "events": 5,
+    "sites": 1,
+    "satellite_corroboration": {
+     "k": 0,
+     "n": 2,
+     "sites": 1,
+     "estimate": 0.0,
+     "weighted": false,
+     "unweighted_share": 0.0,
+     "wilson_95_events": [
+      0.0,
+      0.6576
+     ],
+     "ci_95_site": [
+      0.0,
+      0.7935
+     ],
+     "ci_method": "wilson_n_sites (bootstrap degenerate)"
+    },
+    "sentinel2_corroboration": {
+     "k": 0,
+     "n": 0,
+     "estimate": null,
+     "note": "empty denominator"
+    },
+    "documentary_labels": {
+     "non_fire": 2,
+     "unverified": 3
+    }
+   },
+   "H3_le2_detections_no_distance_cut": {
+    "events": 14,
+    "sites": 11,
+    "satellite_corroboration": {
+     "k": 5,
+     "n": 12,
+     "sites": 10,
+     "estimate": 0.4167,
+     "weighted": false,
+     "unweighted_share": 0.4167,
+     "wilson_95_events": [
+      0.1933,
+      0.6805
+     ],
+     "ci_95_site": [
+      0.1429,
+      0.8
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 5,
+     "n": 12,
+     "sites": 10,
+     "estimate": 0.4167,
+     "weighted": false,
+     "unweighted_share": 0.4167,
+     "wilson_95_events": [
+      0.1933,
+      0.6805
+     ],
+     "ci_95_site": [
+      0.1429,
+      0.8
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 3,
+     "non_fire": 2,
+     "unverified": 9
+    }
+   }
+  },
+  "not_calculable": {
+   "sensitivity_recall": "No reference universe of fires: undetected fires are unknown.",
+   "false_negative_rate": "Complement of sensitivity: same missing denominator.",
+   "specificity": "No reference universe of non-fire places and times.",
+   "false_positive_rate": "Needs all true negatives as denominator. (1 - precision) is the false discovery rate, not the FPR.",
+   "f1": "Combines precision and sensitivity."
+  }
+ },
+ "prospective_validation_sample": {
+  "sample": "prospective_validation_sample",
+  "weighted": true,
+  "events": 40,
+  "sites": {
+   "site_2km": 33,
+   "site_5km": 29,
+   "site_10km": 23
+  },
+  "coverage": {
+   "conclusive_any": {
+    "k": 11,
+    "n": 40,
+    "sites": 29,
+    "estimate": 0.2455,
+    "weighted": true,
+    "unweighted_share": 0.275,
+    "wilson_95_events": [
+     0.1611,
+     0.4284
+    ],
+    "ci_95_site": [
+     0.1171,
+     0.3905
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "sentinel2_usable": {
+    "k": 37,
+    "n": 40,
+    "sites": 29,
+    "estimate": 0.9285,
+    "weighted": true,
+    "unweighted_share": 0.925,
+    "wilson_95_events": [
+     0.8014,
+     0.9742
+    ],
+    "ci_95_site": [
+     0.8379,
+     1.0
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "mcd64a1_readable": {
+    "k": 36,
+    "n": 40,
+    "sites": 29,
+    "estimate": 0.9028,
+    "weighted": true,
+    "unweighted_share": 0.9,
+    "wilson_95_events": [
+     0.7695,
+     0.9604
+    ],
+    "ci_95_site": [
+     0.7972,
+     0.9822
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "verified_document": {
+    "k": 6,
+    "n": 40,
+    "sites": 29,
+    "estimate": 0.1254,
+    "weighted": true,
+    "unweighted_share": 0.15,
+    "wilson_95_events": [
+     0.0706,
+     0.2907
+    ],
+    "ci_95_site": [
+     0.0305,
+     0.2232
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   }
+  },
+  "satellite_corroboration_overall": {
+   "events": 40,
+   "sites": 29,
+   "satellite_corroboration": {
+    "k": 9,
+    "n": 38,
+    "sites": 28,
+    "estimate": 0.2109,
+    "weighted": true,
+    "unweighted_share": 0.2368,
+    "wilson_95_events": [
+     0.1299,
+     0.3921
+    ],
+    "ci_95_site": [
+     0.0875,
+     0.365
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "sentinel2_corroboration": {
+    "k": 8,
+    "n": 37,
+    "sites": 27,
+    "estimate": 0.1945,
+    "weighted": true,
+    "unweighted_share": 0.2162,
+    "wilson_95_events": [
+     0.1139,
+     0.372
+    ],
+    "ci_95_site": [
+     0.08,
+     0.3362
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "documentary_labels": {
+    "fire": 6,
+    "unverified": 34
+   }
+  },
+  "satellite_corroboration_site_sensitivity": {
+   "site_2km": {
+    "k": 9,
+    "n": 38,
+    "sites": 31,
+    "estimate": 0.2109,
+    "weighted": true,
+    "unweighted_share": 0.2368,
+    "wilson_95_events": [
+     0.1299,
+     0.3921
+    ],
+    "ci_95_site": [
+     0.0958,
+     0.3515
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "site_5km": {
+    "k": 9,
+    "n": 38,
+    "sites": 28,
+    "estimate": 0.2109,
+    "weighted": true,
+    "unweighted_share": 0.2368,
+    "wilson_95_events": [
+     0.1299,
+     0.3921
+    ],
+    "ci_95_site": [
+     0.0875,
+     0.365
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   },
+   "site_10km": {
+    "k": 9,
+    "n": 38,
+    "sites": 22,
+    "estimate": 0.2109,
+    "weighted": true,
+    "unweighted_share": 0.2368,
+    "wilson_95_events": [
+     0.1299,
+     0.3921
+    ],
+    "ci_95_site": [
+     0.0728,
+     0.3712
+    ],
+    "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+   }
+  },
+  "by_thermal_class": {
+   "probable_wildfire": {
+    "events": 9,
+    "sites": 7,
+    "satellite_corroboration": {
+     "k": 6,
+     "n": 8,
+     "sites": 6,
+     "estimate": 0.8727,
+     "weighted": true,
+     "unweighted_share": 0.75,
+     "wilson_95_events": [
+      0.4093,
+      0.9285
+     ],
+     "ci_95_site": [
+      0.5333,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 5,
+     "n": 8,
+     "sites": 6,
+     "estimate": 0.7273,
+     "weighted": true,
+     "unweighted_share": 0.625,
+     "wilson_95_events": [
+      0.3057,
+      0.8632
+     ],
+     "ci_95_site": [
+      0.4528,
+      1.0
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 2,
+     "unverified": 7
+    }
+   },
+   "suspected_wildfire": {
+    "events": 9,
+    "sites": 8,
+    "satellite_corroboration": {
+     "k": 2,
+     "n": 9,
+     "sites": 8,
+     "estimate": 0.2,
+     "weighted": true,
+     "unweighted_share": 0.2222,
+     "wilson_95_events": [
+      0.0632,
+      0.5474
+     ],
+     "ci_95_site": [
+      0.0,
+      0.5
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 2,
+     "n": 9,
+     "sites": 8,
+     "estimate": 0.2,
+     "weighted": true,
+     "unweighted_share": 0.2222,
+     "wilson_95_events": [
+      0.0632,
+      0.5474
+     ],
+     "ci_95_site": [
+      0.0,
+      0.5
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 3,
+     "unverified": 6
+    }
+   },
+   "thermal_detection": {
+    "events": 22,
+    "sites": 17,
+    "satellite_corroboration": {
+     "k": 1,
+     "n": 21,
+     "sites": 16,
+     "estimate": 0.0522,
+     "weighted": true,
+     "unweighted_share": 0.0476,
+     "wilson_95_events": [
+      0.0085,
+      0.2267
+     ],
+     "ci_95_site": [
+      0.0,
+      0.1765
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 1,
+     "n": 20,
+     "sites": 15,
+     "estimate": 0.0551,
+     "weighted": true,
+     "unweighted_share": 0.05,
+     "wilson_95_events": [
+      0.0089,
+      0.2361
+     ],
+     "ci_95_site": [
+      0.0,
+      0.1875
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 1,
+     "unverified": 21
+    }
+   }
+  },
+  "by_locality_distance": {
+   "far_gt_5km": {
+    "events": 30,
+    "sites": 27,
+    "satellite_corroboration": {
+     "k": 8,
+     "n": 29,
+     "sites": 26,
+     "estimate": 0.2276,
+     "weighted": true,
+     "unweighted_share": 0.2759,
+     "wilson_95_events": [
+      0.147,
+      0.4572
+     ],
+     "ci_95_site": [
+      0.0884,
+      0.3966
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 7,
+     "n": 28,
+     "sites": 25,
+     "estimate": 0.2093,
+     "weighted": true,
+     "unweighted_share": 0.25,
+     "wilson_95_events": [
+      0.1268,
+      0.4336
+     ],
+     "ci_95_site": [
+      0.0859,
+      0.3639
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 4,
+     "unverified": 26
+    }
+   },
+   "near_le_5km": {
+    "events": 10,
+    "sites": 4,
+    "satellite_corroboration": {
+     "k": 1,
+     "n": 9,
+     "sites": 3,
+     "estimate": 0.101,
+     "weighted": true,
+     "unweighted_share": 0.1111,
+     "wilson_95_events": [
+      0.0199,
+      0.435
+     ],
+     "ci_95_site": null,
+     "ci_method": "not reported: fewer than 5 sites"
+    },
+    "sentinel2_corroboration": {
+     "k": 1,
+     "n": 9,
+     "sites": 3,
+     "estimate": 0.101,
+     "weighted": true,
+     "unweighted_share": 0.1111,
+     "wilson_95_events": [
+      0.0199,
+      0.435
+     ],
+     "ci_95_site": null,
+     "ci_method": "not reported: fewer than 5 sites"
+    },
+    "documentary_labels": {
+     "fire": 2,
+     "unverified": 8
+    }
+   }
+  },
+  "by_season": {
+   "2023-24": {
+    "events": 9,
+    "sites": 8,
+    "satellite_corroboration": {
+     "k": 1,
+     "n": 9,
+     "sites": 8,
+     "estimate": 0.0974,
+     "weighted": true,
+     "unweighted_share": 0.1111,
+     "wilson_95_events": [
+      0.0199,
+      0.435
+     ],
+     "ci_95_site": [
+      0.0,
+      0.318
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 1,
+     "n": 9,
+     "sites": 8,
+     "estimate": 0.0974,
+     "weighted": true,
+     "unweighted_share": 0.1111,
+     "wilson_95_events": [
+      0.0199,
+      0.435
+     ],
+     "ci_95_site": [
+      0.0,
+      0.318
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 2,
+     "unverified": 7
+    }
+   },
+   "2024-25": {
+    "events": 13,
+    "sites": 12,
+    "satellite_corroboration": {
+     "k": 2,
+     "n": 13,
+     "sites": 12,
+     "estimate": 0.1539,
+     "weighted": true,
+     "unweighted_share": 0.1538,
+     "wilson_95_events": [
+      0.0433,
+      0.4224
+     ],
+     "ci_95_site": [
+      0.0,
+      0.3936
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 2,
+     "n": 12,
+     "sites": 11,
+     "estimate": 0.1683,
+     "weighted": true,
+     "unweighted_share": 0.1667,
+     "wilson_95_events": [
+      0.047,
+      0.448
+     ],
+     "ci_95_site": [
+      0.0,
+      0.4223
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 1,
+     "unverified": 12
+    }
+   },
+   "2025-26": {
+    "events": 18,
+    "sites": 14,
+    "satellite_corroboration": {
+     "k": 6,
+     "n": 16,
+     "sites": 13,
+     "estimate": 0.3419,
+     "weighted": true,
+     "unweighted_share": 0.375,
+     "wilson_95_events": [
+      0.1848,
+      0.6136
+     ],
+     "ci_95_site": [
+      0.1411,
+      0.6125
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 5,
+     "n": 16,
+     "sites": 13,
+     "estimate": 0.2807,
+     "weighted": true,
+     "unweighted_share": 0.3125,
+     "wilson_95_events": [
+      0.1416,
+      0.556
+     ],
+     "ci_95_site": [
+      0.0917,
+      0.5225
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 3,
+     "unverified": 15
+    }
+   }
+  },
+  "documentary_precision_probable_plus_suspected": {
+   "k": 5,
+   "n": 5,
+   "sites": 5,
+   "estimate": 1.0,
+   "weighted": true,
+   "unweighted_share": 1.0,
+   "wilson_95_events": [
+    0.5655,
+    1.0
+   ],
+   "ci_95_site": [
+    0.5655,
+    1.0
+   ],
+   "ci_method": "wilson_n_sites (bootstrap degenerate)",
+   "predicted_events": 18,
+   "labels": {
+    "fire": 5,
+    "unverified": 13
+   },
+   "without_label": 13,
+   "bounds_all_predicted": [
+    0.2778,
+    1.0
+   ],
+   "caveat": "Events with a document are larger and better known: not an estimate for the whole catalogue."
+  },
+  "status_counts": {
+   "s2": {
+    "burn_scar_ambiguous_attribution": 1,
+    "burn_scar_detected": 8,
+    "insufficient_clear_observations": 3,
+    "no_scar_detected": 26,
+    "scar_signal_not_robust": 2
+   },
+   "mcd64a1": {
+    "burn_area_detected": 1,
+    "no_burned_area_detected": 35,
+    "no_items_found": 4
+   },
+   "documentary": {
+    "fire": 6,
+    "unverified": 34
+   }
+  },
+  "s2_vs_mcd64a1": {
+   "s2_no|mcd_no": 26,
+   "s2_no|mcd_yes": 1,
+   "s2_yes|mcd_no": 8
+  },
+  "exploratory_hypotheses": {
+   "note": "Descriptive only: no pass/fail. H1 and H2 were written before the results; the sample was not random and the 6 km cut of H3 was post hoc.",
+   "H1_probable_ge10": {
+    "events": 0,
+    "sites": 0,
+    "satellite_corroboration": {
+     "k": 0,
+     "n": 0,
+     "estimate": null,
+     "note": "empty denominator"
+    },
+    "sentinel2_corroboration": {
+     "k": 0,
+     "n": 0,
+     "estimate": null,
+     "note": "empty denominator"
+    },
+    "documentary_labels": {}
+   },
+   "H2_volcanic_class": {
+    "events": 0,
+    "sites": 0,
+    "satellite_corroboration": {
+     "k": 0,
+     "n": 0,
+     "estimate": null,
+     "note": "empty denominator"
+    },
+    "sentinel2_corroboration": {
+     "k": 0,
+     "n": 0,
+     "estimate": null,
+     "note": "empty denominator"
+    },
+    "documentary_labels": {}
+   },
+   "H3_le2_detections_no_distance_cut": {
+    "events": 29,
+    "sites": 21,
+    "satellite_corroboration": {
+     "k": 2,
+     "n": 27,
+     "sites": 19,
+     "estimate": 0.0629,
+     "weighted": true,
+     "unweighted_share": 0.0741,
+     "wilson_95_events": [
+      0.0206,
+      0.2337
+     ],
+     "ci_95_site": [
+      0.0,
+      0.1647
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "sentinel2_corroboration": {
+     "k": 2,
+     "n": 26,
+     "sites": 18,
+     "estimate": 0.0658,
+     "weighted": true,
+     "unweighted_share": 0.0769,
+     "wilson_95_events": [
+      0.0214,
+      0.2414
+     ],
+     "ci_95_site": [
+      0.0,
+      0.1731
+     ],
+     "ci_method": "site cluster bootstrap (2000 reps, seed 131)"
+    },
+    "documentary_labels": {
+     "fire": 3,
+     "unverified": 26
+    }
+   }
+  },
+  "not_calculable": {
+   "sensitivity_recall": "No reference universe of fires: undetected fires are unknown.",
+   "false_negative_rate": "Complement of sensitivity: same missing denominator.",
+   "specificity": "No reference universe of non-fire places and times.",
+   "false_positive_rate": "Needs all true negatives as denominator. (1 - precision) is the false discovery rate, not the FPR.",
+   "f1": "Combines precision and sensitivity."
+  }
+ }
+}

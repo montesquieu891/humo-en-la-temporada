@@ -178,7 +178,7 @@ def associate_detections(
     overpass_gap_minutes: float = 30.0,
     cooling_hours: float = 24.0,
     close_hours: float = 168.0,
-    engine_version: str = "1.1.1",
+    engine_version: str = "1.3.1",
     reference_now_utc: Optional[datetime] = None,
 ) -> AssociationOutput:
     """

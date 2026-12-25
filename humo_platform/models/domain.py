@@ -4,7 +4,7 @@ from __future__ import annotations
 from datetime import datetime
 from typing import Literal, Optional
 
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 from humo_platform.time_utils import ensure_utc
 
@@ -38,7 +38,19 @@ ExternalConfirmationStatus = Literal[
     "unverified",
     "externally_confirmed",
     "externally_refuted",
+    "burned_area_supported",
+    "conflicting",
 ]
+Stance = Literal["supports", "refutes", "inconclusive", "unverified"]
+Hypothesis = Literal["vegetation_fire", "burned_surface", "non_wildfire_origin"]
+VerificationClass = Literal[
+    "verified_primary_source",
+    "verified_secondary_source",
+    "unverified_reference",
+    "invalid_reference",
+    "satellite_observation",  # not a document: reproducible measurement, see observation_status
+]
+SATELLITE_EVIDENCE_TYPES = {"sentinel2_dnbr", "modis_mcd64a1"}
 PhenomenonLabel = Literal[
     "wildfire",
     "volcanic",
@@ -60,7 +72,8 @@ class ExternalEvidenceRecord(BaseModel):
     record_id: str
     evidence_type: str
     verified_at_utc: datetime
-    status: Literal["confirmed", "refuted", "inconclusive"]
+    # Legacy (v1.3) reading with respect to "is this a wildfire?". Kept for storage compatibility; decisions use `stance`.
+    status: Literal["confirmed", "refuted", "inconclusive"] = "inconclusive"
     phenomenon_label: PhenomenonLabel = "inconclusive"
     s2_scar_observed: Optional[bool] = None
     s2_pre_item_id: Optional[str] = None
@@ -70,6 +83,59 @@ class ExternalEvidenceRecord(BaseModel):
     reported_burned_ha: Optional[float] = None
     source_url: Optional[str] = None
     notes: str = ""
+
+    # --- v1.3.1 evidence governance
+    stance: Stance = "unverified"
+    hypothesis: Hypothesis = "vegetation_fire"
+    evidence_domain: Literal["documentary", "satellite"] = "documentary"
+    verification_class: VerificationClass = "unverified_reference"
+    observation_status: Optional[str] = None
+    document_title: Optional[str] = None
+    document_id: Optional[str] = None
+    published_date: Optional[str] = None
+    event_date_reported: Optional[str] = None
+    claim: Optional[str] = None
+    verification_method: Optional[str] = None
+    consulted_at_utc: Optional[datetime] = None
+    archive_path: Optional[str] = None
+    archive_sha256: Optional[str] = None
+    temporal_match: Optional[bool] = None
+    spatial_match: Optional[bool] = None
+    spatial_distance_km: Optional[float] = None
+    derived_from_satellite_only: bool = False
+    independence_group: Optional[str] = None
+    superseded_by_record_id: Optional[str] = None
+    superseded_reason: Optional[str] = None
+
+    @model_validator(mode="before")
+    @classmethod
+    def _bridge_legacy_status(cls, data):
+        """v1.3 records only had `status`; v1.3.1 records declare `stance`. Derive the missing one."""
+        if not isinstance(data, dict):
+            return data
+        d = dict(data)
+        d.setdefault("evidence_domain", "satellite" if d.get("evidence_type") in SATELLITE_EVIDENCE_TYPES else "documentary")
+        if d["evidence_domain"] == "satellite":
+            d.setdefault("hypothesis", "burned_surface")
+            d.setdefault("verification_class", "satellite_observation")
+        if "stance" not in d:
+            d["stance"] = {"confirmed": "supports", "refuted": "refutes"}.get(d.get("status"), "inconclusive")
+        if "status" not in d:
+            fire, st = d.get("hypothesis", "vegetation_fire"), d["stance"]
+            d["status"] = ("inconclusive" if fire == "burned_surface" or st not in {"supports", "refutes"}
+                           else "confirmed" if (fire == "vegetation_fire") == (st == "supports") else "refuted")
+        return d
+
+    @model_validator(mode="after")
+    def _superseded_needs_reason(self):
+        if self.superseded_by_record_id and not (self.superseded_reason or "").strip():
+            raise ValueError("superseded_reason is required when a record is superseded.")
+        return self
+
+    @field_validator("consulted_at_utc")
+    @classmethod
+    def _validate_consulted_utc(cls, v: Optional[datetime]) -> Optional[datetime]:
+        return ensure_utc(v, allow_naive_utc=False) if v is not None else None
 
     @field_validator("source_agency", "record_id")
     @classmethod

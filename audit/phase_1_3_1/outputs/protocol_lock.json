@@ -1,0 +1,10 @@
+{
+ "locked_at_utc": "2026-12-25T04:57:21.333880+00:00",
+ "sha256_utf8_lf": "b53a03260e9a5d59fa1b8d4ba72990628785598c47ab342ebc7faceb2c8edfb2",
+ "scope": "REMEDIATION_PLAN.md between PROTOCOL-BEGIN/END",
+ "known_before_lock": [
+  "Phase 1.3 results for the 38 original events",
+  "independent audit findings",
+  "empirical BOA offset check of Phase 1.3 scenes"
+ ]
+}

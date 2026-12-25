@@ -6,6 +6,7 @@ from typing import Iterable, Optional
 
 import numpy as np
 
+from humo_platform.engine.evidence_policy import EvidenceAssessment, assess_external_evidence
 from humo_platform.engine.geo import circular_mean_lon, haversine_km
 from humo_platform.engine.reference_sources import match_reference_volcano
 from humo_platform.models.domain import (
@@ -26,6 +27,15 @@ class ClassificationResult:
     uncertainty_flags: list[str]
     corroboration_flags: list[str]
     classification_rationale: dict
+
+
+def tier_from_assessment(a: EvidenceAssessment) -> Optional[EvidenceTier]:
+    """Tier imposed by external evidence, or None when the thermal tier must stand (unverified, satellite-only, conflicting)."""
+    if a.status == "externally_confirmed":
+        return "externally_confirmed_wildfire"
+    if a.status == "externally_refuted":
+        return "volcanic_or_persistent_source" if "volcanic" in a.unfavourable_labels else "other_thermal_anomaly"
+    return None
 
 
 def count_independent_overpasses(
@@ -159,30 +169,18 @@ def classify_event_evidence(
 
     # 2. External confirmation status
     ext_records = external_evidence or []
-    confirmed_ext = [
-        e for e in ext_records
-        if e.status == "confirmed" and bool(e.source_agency.strip()) and bool(e.record_id.strip())
-    ]
-    refuted_ext = [e for e in ext_records if e.status == "refuted"]
-    if confirmed_ext:
-        ext_status: ExternalConfirmationStatus = "externally_confirmed"
-    elif refuted_ext:
-        ext_status = "externally_refuted"
-    else:
-        ext_status = "unverified"
+    assessment = assess_external_evidence(ext_records)
+    ext_status: ExternalConfirmationStatus = assessment.status
+    imposed_tier = tier_from_assessment(assessment)
 
     # 3. Semantic EvidenceTier (no 'confirmed_wildfire' without verifiable external evidence)
     static_share = static_count / n
-    if ext_status == "externally_confirmed":
-        tier: EvidenceTier = "externally_confirmed_wildfire"
-        rule_id = "R1_EXTERNAL_CONFIRMATION"
-    elif ext_status == "externally_refuted":
-        if any(getattr(e, "phenomenon_label", None) == "volcanic" for e in refuted_ext):
-            tier = "volcanic_or_persistent_source"
-            rule_id = "R2B_EXTERNALLY_CONFIRMED_VOLCANIC_SOURCE"
-        else:
-            tier = "other_thermal_anomaly"
-            rule_id = "R2_EXTERNALLY_REFUTED"
+    if imposed_tier is not None:
+        tier: EvidenceTier = imposed_tier
+        rule_id = {
+            "externally_confirmed_wildfire": "R1_EXTERNAL_CONFIRMATION",
+            "volcanic_or_persistent_source": "R2B_EXTERNALLY_CONFIRMED_VOLCANIC_SOURCE",
+        }.get(tier, "R2_EXTERNALLY_REFUTED")
     elif is_mixed_volcanic_ambiguous:
         tier = "unclassified"
         rule_id = "R3B_MIXED_VOLCANIC_AND_NON_VOLCANIC_AMBIGUOUS"
@@ -209,10 +207,23 @@ def classify_event_evidence(
     uncertainty_flags: list[str] = []
     if ext_status != "externally_confirmed":
         uncertainty_flags.append("no_external_wildfire_confirmation")
-    uncertainty_flags.extend([
-        "no_burned_area_sentinel2_validation",
-        "no_meteorological_smoke_dispersion_data",
-    ])
+    # Sentinel-2: the "no validation" flag is only true when there is no usable observation.
+    # Records without observation_status predate v1.3.1 (wrong radiometry) and cannot set any Sentinel-2 flag.
+    s2_records = [e for e in ext_records if e.evidence_type == "sentinel2_dnbr" and e.observation_status and not e.superseded_by_record_id]
+    s2_scar = any(e.stance == "supports" and e.s2_scar_observed for e in s2_records)
+    s2_no_scar = any(e.s2_scar_observed is False for e in s2_records)
+    s2_unattributed = any(e.observation_status in {"burn_scar_ambiguous_attribution", "scar_signal_not_robust"} for e in s2_records)
+    if not (s2_scar or s2_no_scar or s2_unattributed):
+        uncertainty_flags.append("no_burned_area_sentinel2_validation")
+    if s2_no_scar and not s2_scar:
+        uncertainty_flags.append("sentinel2_observed_no_scar_above_threshold")
+    if s2_unattributed and not s2_scar:
+        uncertainty_flags.append("sentinel2_scar_signal_not_attributable")
+    uncertainty_flags.append("no_meteorological_smoke_dispersion_data")
+    if ext_status == "conflicting":
+        uncertainty_flags.append("conflicting_external_evidence")
+    if any(x["effective_stance"] == "unverified" for x in assessment.not_counted):
+        uncertainty_flags.append("unverified_external_references_not_counted")
     if len(satellites) == 1:
         uncertainty_flags.append("single_satellite_only")
     if n_overpasses == 1:
@@ -255,6 +266,10 @@ def classify_event_evidence(
         corroboration_flags.append("multi_overpass_corroborated")
     if catalog_volcano_name is not None:
         corroboration_flags.append("cataloged_volcano_proximity")
+    if s2_scar:
+        corroboration_flags.append("sentinel2_burned_surface_detected")
+    if any(e.evidence_type == "modis_mcd64a1" and e.stance == "supports" for e in ext_records):
+        corroboration_flags.append("mcd64a1_burned_surface_detected")
 
     rationale = {
         "rule_id": rule_id,
@@ -274,6 +289,7 @@ def classify_event_evidence(
         "frp_max_overpass_sum_mw": round(frp_max_op_sum, 3),
         "external_confirmation_status": ext_status,
         "external_evidence_count": len(ext_records),
+        "external_evidence_assessment": assessment.as_dict(),
     }
 
     return ClassificationResult(

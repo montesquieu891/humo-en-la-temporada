@@ -1,0 +1,261 @@
+{
+ "event_id": "EVT-20250131-4187S-7156W-bdd48865",
+ "s2": {
+  "event_id": "EVT-20250131-4187S-7156W-bdd48865",
+  "evidence_type": "sentinel2_dnbr",
+  "hypothesis": "burned_surface",
+  "stance": "supports",
+  "status": "burn_scar_detected",
+  "checks": {
+   "clause": "mod",
+   "enriched_vs_ring": true,
+   "placebo_ok": true,
+   "placebo_available": false,
+   "attribution_unique": true
+  },
+  "valid_share_envelope": 0.975,
+  "valid_px_envelope": 66409,
+  "ring_valid_px": 252838,
+  "dnbr_min": -0.2463,
+  "dnbr_p50": 0.1987,
+  "dnbr_p90": 0.8961,
+  "dnbr_p95": 1.0141,
+  "dnbr_max": 1.313,
+  "dnbr_bg_median": -0.0014,
+  "dnbr_delta_vs_bg": 0.8975,
+  "share_abs_dnbr_gt_2": 0.0,
+  "s2_burned_area_ha": 1123.28,
+  "s2_scar_ha_low_plus": 1630.2,
+  "scar_fraction_envelope": {
+   "mod": 0.42286,
+   "low": 0.6137
+  },
+  "scar_fraction_ring": {
+   "mod": 0.00208,
+   "low": 0.00969
+  },
+  "placebo_n": 0,
+  "placebo_p": null,
+  "placebo_false_alarm_rate_1ha": null,
+  "scar_share_near_other_events": 0.0,
+  "s2_pre_item_ids": [
+   "S2B_19GBP_20250129_0_L2A",
+   "S2B_19GCP_20250129_1_L2A",
+   "S2B_18GYU_20250129_1_L2A"
+  ],
+  "s2_post_item_ids": [
+   "S2C_19GBP_20250213_0_L2A",
+   "S2C_19GCP_20250213_0_L2A",
+   "S2C_18GYU_20250213_0_L2A"
+  ],
+  "s2_pre_date": "2025-01-29",
+  "s2_post_date": "2025-02-13",
+  "days_pre": 2,
+  "days_post": 1,
+  "sun_elevation": [
+   52.2013058017153,
+   48.6164839558265
+  ],
+  "envelope_px": 68141,
+  "envelope_ha": 2725.64,
+  "pixel_quality_envelope": {
+   "pre": {
+    "no_data": 0,
+    "non_positive": 0,
+    "above_one": 0,
+    "ok": 68141
+   },
+   "post": {
+    "no_data": 0,
+    "non_positive": 0,
+    "above_one": 6,
+    "ok": 68135
+   }
+  },
+  "radiometry": {
+   "S2B_19GBP_20250129_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.59665,
+    "stac_flag": true,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2B_19GCP_20250129_1_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.04252,
+    "stac_flag": true,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2B_18GYU_20250129_1_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.57447,
+    "stac_flag": true,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2C_19GBP_20250213_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.59213,
+    "stac_flag": false,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2C_19GCP_20250213_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.04683,
+    "stac_flag": false,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   },
+   "S2C_18GYU_20250213_0_L2A": {
+    "state": "already_applied",
+    "share_b12_dn_lt_900": 0.57887,
+    "stac_flag": false,
+    "stac_raster_offset": -0.1,
+    "processing_baseline": "05.11"
+   }
+  },
+  "flags": [
+   "status_sensitive_to_scene_or_mask"
+  ],
+  "sensitivity": {
+   "scl_4_5": {
+    "status": "burn_scar_detected",
+    "s2_burned_area_ha": 1107.16,
+    "dnbr_p90": 0.8914,
+    "valid_share_envelope": 0.967,
+    "placebo_p": null
+   },
+   "scl_2_4_5_7": {
+    "status": "burn_scar_detected",
+    "s2_burned_area_ha": 1167.64,
+    "dnbr_p90": 0.9008,
+    "valid_share_envelope": 1.0,
+    "placebo_p": null
+   },
+   "second_pre_scene": {
+    "status": "burn_scar_detected",
+    "s2_burned_area_ha": 1117.32,
+    "dnbr_p90": 0.8922,
+    "valid_share_envelope": 0.975,
+    "placebo_p": null,
+    "day": "2025-01-19"
+   },
+   "second_post_scene": {
+    "status": "scar_signal_not_robust",
+    "s2_burned_area_ha": 1442.8,
+    "dnbr_p90": 0.824,
+    "valid_share_envelope": 0.919,
+    "placebo_p": null,
+    "day": "2025-03-05"
+   },
+   "envelope_plus_500m": {
+    "status": "burn_scar_detected",
+    "s2_burned_area_ha": 1829.76,
+    "dnbr_p90": 0.8807,
+    "valid_share_envelope": 0.963,
+    "placebo_p": null
+   }
+  },
+  "scene_log": {
+   "pre": [
+    {
+     "day": "2025-01-29",
+     "clear_env": 0.995,
+     "clear_ring": 0.924,
+     "result": "usable"
+    },
+    {
+     "day": "2025-01-24",
+     "clear_env": 0.296,
+     "clear_ring": 0.317,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-01-19",
+     "clear_env": 0.995,
+     "clear_ring": 0.928,
+     "result": "usable"
+    }
+   ],
+   "post": [
+    {
+     "day": "2025-02-13",
+     "clear_env": 0.975,
+     "clear_ring": 0.943,
+     "result": "usable"
+    },
+    {
+     "day": "2025-02-18",
+     "clear_env": 0.0,
+     "clear_ring": 0.0,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-02-23",
+     "clear_env": 0.417,
+     "clear_ring": 0.221,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-02-28",
+     "clear_env": 0.058,
+     "clear_ring": 0.211,
+     "result": "too_cloudy_or_masked"
+    },
+    {
+     "day": "2025-03-05",
+     "clear_env": 0.924,
+     "clear_ring": 0.698,
+     "result": "usable"
+    }
+   ]
+  }
+ },
+ "mcd64a1": {
+  "event_id": "EVT-20250131-4187S-7156W-bdd48865",
+  "evidence_type": "modis_mcd64a1",
+  "hypothesis": "burned_surface",
+  "product_doi": "10.5067/MODIS/MCD64A1.061",
+  "collection": "modis-64A1-061",
+  "pixel_area_ha": 21.466,
+  "queried_at_utc": "2026-12-25T05:03:30.855634+00:00",
+  "stance": "supports",
+  "items": [
+   {
+    "item_id": "MCD64A1.A2025001.h12v13.061.2025070170616",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/13/2025001/MCD64A1.A2025001.h12v13.061.2025070170616_Burn_Date.tif",
+    "start": "2025-01-01T00:00:00.000000Z",
+    "end": "2025-01-31T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v13",
+    "pixels": 323,
+    "burned_any_date": 39
+   },
+   {
+    "item_id": "MCD64A1.A2025032.h12v13.061.2025098202740",
+    "asset": "Burn_Date",
+    "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/12/13/2025032/MCD64A1.A2025032.h12v13.061.2025098202740_Burn_Date.tif",
+    "start": "2025-02-01T00:00:00.000000Z",
+    "end": "2025-02-28T23:59:59.000000Z",
+    "read": "ok",
+    "tile": "h12v13",
+    "pixels": 323,
+    "burned_any_date": 86
+   }
+  ],
+  "burned_pixels": 125,
+  "mcd64a1_burned_ha": 2683.23,
+  "status": "burn_area_detected",
+  "burn_dates": [
+   "2025-01-30",
+   "2025-02-12"
+  ],
+  "burned_pixels_outside_time_window": 0,
+  "pixel_months_read": 646,
+  "pixel_months_missing": 0,
+  "partial_failures": []
+ }
+}

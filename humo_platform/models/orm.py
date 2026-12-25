@@ -177,4 +177,38 @@ class ExternalEvidenceORM(Base):
     reported_burned_ha: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     source_url: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     notes: Mapped[str] = mapped_column(Text, nullable=False, default="")
+    stance: Mapped[str] = mapped_column(String, nullable=False, default="unverified")
+    hypothesis: Mapped[str] = mapped_column(String, nullable=False, default="vegetation_fire")
+    evidence_domain: Mapped[str] = mapped_column(String, nullable=False, default="documentary")
+    verification_class: Mapped[str] = mapped_column(String, nullable=False, default="unverified_reference")
+    observation_status: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    document_title: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    document_id: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    published_date: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    event_date_reported: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    claim: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    verification_method: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    consulted_at_utc: Mapped[Optional[datetime]] = mapped_column(UTCDateTime(), nullable=True)
+    archive_path: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    archive_sha256: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    temporal_match: Mapped[Optional[bool]] = mapped_column(Boolean, nullable=True)
+    spatial_match: Mapped[Optional[bool]] = mapped_column(Boolean, nullable=True)
+    spatial_distance_km: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
+    derived_from_satellite_only: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    independence_group: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    superseded_by_record_id: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    superseded_reason: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     created_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
+
+
+class ExternalEvidenceHistoryORM(Base):
+    """Append-only log: every distinct version of every evidence record that was ever attached."""
+
+    __tablename__ = "external_evidence_history"
+
+    history_id: Mapped[str] = mapped_column(String, primary_key=True)
+    evidence_id: Mapped[str] = mapped_column(String, nullable=False, index=True)
+    event_id: Mapped[str] = mapped_column(String, nullable=False, index=True)
+    recorded_at_utc: Mapped[datetime] = mapped_column(UTCDateTime(), nullable=False)
+    payload_json: Mapped[str] = mapped_column(Text, nullable=False)
+    resulting_status: Mapped[Optional[str]] = mapped_column(String, nullable=True)

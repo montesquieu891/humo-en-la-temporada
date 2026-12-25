@@ -38,7 +38,7 @@ class Settings(BaseSettings):
 
     # Storage & versioning
     data_dir: Path = Field(default=Path("data/platform"))
-    engine_version: str = Field(default="1.1.1")
+    engine_version: str = Field(default="1.3.1")
 
     # Spatiotemporal association parameters
     base_assoc_km: float = Field(default=3.5, gt=0.0)
