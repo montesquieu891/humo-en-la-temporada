@@ -78,4 +78,5 @@
 
 ## ADR-019: Registro Persistente de Evidencia Externa y Validación Sentinel-2 $\Delta\text{NBR}$ (Phase 1.3)
 - **Decisión (Phase 1.3):** Crear tabla `external_evidence` (`003_external_evidence.sql`), módulo `humo_platform/validation/` (Sentinel-2 L2A Earth Search STAC, MCD64A1, loader JSON y métricas Wilson 95%) y subcomando CLI `attach-external-evidence`, re-evaluando `fire_events` transaccionalmente sin perder la evidencia en corridas incrementales posteriores.
-- **Motivo:** Validación científica sobre 38 eventos (`92,11%` verificables; `H1=100%`, `H2=100%`; detección del Vertedero Municipal de Bariloche como fuente de `5` anomalías `landfill_urban`).
+- **Motivo:** Contraste externo sobre 38 eventos. Resultados informados entonces: `92,11%` verificables; `H1=100%`, `H2=100%`; detección del Vertedero Municipal de Bariloche como fuente de `5` anomalías `landfill_urban`.
+- **Estado de esa evidencia (25/12/2026):** **No validada.** La auditoría independiente dictaminó [`FAIL`](../../audit/phase_1_3_independent/FINAL_VERDICT.md), y H1 y H2 quedaron como [exploratorias](../../audit/phase_1_3_1/STATISTICAL_REMEDIATION.md). La remediación `1.3.1` está implementada y es reproducible, en estado [`READY_FOR_INDEPENDENT_AUDIT`](../../audit/phase_1_3_status/FINAL_STATUS.md), no aprobada.
