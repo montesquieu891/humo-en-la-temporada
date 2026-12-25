@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "indec_localidades@2026-12-25#92e8ad46",
+  "layer_key": "indec_localidades",
+  "catalog_id": "POB-03",
+  "theme": "localidades",
+  "role": "principal",
+  "schema": "territorial",
+  "source_agency": "INDEC",
+  "source_url": "https://geonode.indec.gob.ar/geoserver/ows",
+  "source_layer_name": "geonode:localidades_censales",
+  "license_status": "ambiguous",
+  "license_text": "CC BY 4.0 en datos.gob.ar para radios censales; el WFS declara NONE",
+  "redistribution_allowed": null,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "Localidades del Censo 2022 según el catálogo; el servicio no trae la fecha por registro.",
+  "retrieved_at_utc": "2026-12-25T15:04:09Z",
+  "osm_base": null,
+  "source_crs": 3857,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 58,
+  "retrieved_count": 58,
+  "counts": {
+    "read": 58,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 58,
+    "in_aoi": 50,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "complete",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/indec_localidades/20261225T150409Z",
+  "raw_sha256": {
+    "page_000.json": "6f02eae1290511db5ef2f2217d5c7405ab035a04b186ea62af2feddc3e99be3f"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "No trae población. 'Localidad censal' no equivale a municipio ni a área edificada actual.",
+  "supersedes": null,
+  "content_sha256": "92e8ad462f5794f75a7cf2b98b4ac35f484020eec844b861b82f8ff142980dbb",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 575155,
+    "sha256": "52fb943f77de1331a4bde1879fc45ac53c9528522e13867780db203a4cd297c0"
+  }
+}

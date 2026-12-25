@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "ign_provincia@2026-12-25#1c8f3e92",
+  "layer_key": "ign_provincia",
+  "catalog_id": "ADM-01",
+  "theme": "administrativo",
+  "role": "contraste",
+  "schema": "territorial",
+  "source_agency": "IGN",
+  "source_url": "https://wms.ign.gob.ar/geoserver/ign/ows",
+  "source_layer_name": "ign:provincia",
+  "license_status": "ambiguous",
+  "license_text": "Libre uso de la información, cumpliendo con la cita adecuada (texto propio del IGN)",
+  "redistribution_allowed": true,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "La fuente no declara la fecha que representa.",
+  "retrieved_at_utc": "2026-12-25T15:04:09Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 3,
+  "retrieved_count": 3,
+  "counts": {
+    "read": 3,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 3,
+    "in_aoi": 3,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "complete",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/ign_provincia/20261225T150409Z",
+  "raw_sha256": {
+    "page_000.json": "51bef4af50d37aaf80983c6a4a616a31c9a153a56da50e4eae6f48d8bcc31ecf"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "",
+  "supersedes": null,
+  "content_sha256": "1c8f3e928175b95d3d15509268f0cdf7fbe663249cd290858d141ee19ec95bd4",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 1440375,
+    "sha256": "c9f75fd94b440f4fffb00be2e5580c310ca335616d2e14ae96e2c584575b05d8"
+  }
+}

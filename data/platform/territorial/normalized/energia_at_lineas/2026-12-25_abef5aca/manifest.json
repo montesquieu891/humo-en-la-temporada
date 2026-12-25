@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "energia_at_lineas@2026-12-25#abef5aca",
+  "layer_key": "energia_at_lineas",
+  "catalog_id": "INF-07",
+  "theme": "alta_tension",
+  "role": "principal",
+  "schema": "territorial",
+  "source_agency": "Secretaría de Energía",
+  "source_url": "https://datos.energia.gob.ar/dataset/481c3bf9-82f0-413c-b823-82bcfa9c444c/resource/991876ad-a9a1-44f6-bfec-2422cd962cc3/download/transporte_electrico_at_lineas.csv",
+  "source_layer_name": "Transporte Eléctrico AT Líneas (CSV de 1.299 líneas)",
+  "license_status": "clear",
+  "license_text": "Creative Commons Attribution, versión no indicada",
+  "redistribution_allowed": true,
+  "commercial_allowed": true,
+  "reference_date": null,
+  "reference_note": "Recurso modificado el 18/11/2026; no declara la fecha que representa.",
+  "retrieved_at_utc": "2026-12-25T15:04:11Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": null,
+  "retrieved_count": 1299,
+  "counts": {
+    "read": 1299,
+    "null_geometry": 2,
+    "degenerate_dropped": 3,
+    "outside_area_dropped": 1285,
+    "repeated_uid": 0,
+    "rows": 9,
+    "in_aoi": 9,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "partial",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/energia_at_lineas/20261225T150411Z",
+  "raw_sha256": {
+    "data.csv": "a86132c0a27c6bf87dda750d8a460409ccd9bac8eb1a75b42e3c30f55c9e655c"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "Solo alta tensión. No cubre distribución.",
+  "supersedes": null,
+  "content_sha256": "abef5aca67b32fcdf7cd1a6b9a15eb3e39192f5ceb082493d972755a101584c6",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 34111,
+    "sha256": "82c1afa730f8589ffbb4ce839f67dc37423d9036f7b941fd44f3ec577a6520f0"
+  }
+}

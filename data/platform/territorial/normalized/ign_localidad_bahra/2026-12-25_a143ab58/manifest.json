@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "ign_localidad_bahra@2026-12-25#a143ab58",
+  "layer_key": "ign_localidad_bahra",
+  "catalog_id": "POB-04",
+  "theme": "localidades",
+  "role": "contraste",
+  "schema": "territorial",
+  "source_agency": "IGN, INDEC y otros (BAHRA)",
+  "source_url": "https://wms.ign.gob.ar/geoserver/ign/ows",
+  "source_layer_name": "ign:localidad_bahra",
+  "license_status": "ambiguous",
+  "license_text": "Libre uso de la información, cumpliendo con la cita adecuada (texto propio del IGN)",
+  "redistribution_allowed": true,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "La fuente no declara la fecha que representa.",
+  "retrieved_at_utc": "2026-12-25T15:04:11Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 46,
+  "retrieved_count": 46,
+  "counts": {
+    "read": 46,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 46,
+    "in_aoi": 40,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "unknown",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/ign_localidad_bahra/20261225T150411Z",
+  "raw_sha256": {
+    "page_000.json": "bc9057d747eec0faee917f09f30a500821210ff0dc538256eaf3b3a22def9bf0"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "Puntos: la distancia a un punto no es la distancia a las casas.",
+  "supersedes": null,
+  "content_sha256": "a143ab58f5e894d5e0fdd1ee319fb6b67d69de0e1315c75286a7e6057f9fc8eb",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 29481,
+    "sha256": "b52a5f10905e63c95c29a9a46f0eabbbfeec9e40ce9fabd1dc61443010cfb593"
+  }
+}

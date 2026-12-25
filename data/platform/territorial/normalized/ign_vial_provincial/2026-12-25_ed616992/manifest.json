@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "ign_vial_provincial@2026-12-25#ed616992",
+  "layer_key": "ign_vial_provincial",
+  "catalog_id": "INF-04",
+  "theme": "rutas",
+  "role": "principal",
+  "schema": "territorial",
+  "source_agency": "IGN, con datos de vialidades provinciales",
+  "source_url": "https://wms.ign.gob.ar/geoserver/ign/ows",
+  "source_layer_name": "ign:vial_provincial",
+  "license_status": "ambiguous",
+  "license_text": "Libre uso de la información, cumpliendo con la cita adecuada (texto propio del IGN)",
+  "redistribution_allowed": true,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "Metadato del IGN: 24/10/2021. Es la fecha del metadato, no necesariamente la de cada tramo.",
+  "retrieved_at_utc": "2026-12-25T15:04:11Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 245,
+  "retrieved_count": 245,
+  "counts": {
+    "read": 245,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 245,
+    "in_aoi": 224,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "unknown",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/ign_vial_provincial/20261225T150411Z",
+  "raw_sha256": {
+    "page_000.json": "1efa7e9b4d06d738a0b1eacfce183430b1013205bf9ef661bae11930dc2c360d"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "",
+  "supersedes": null,
+  "content_sha256": "ed61699279a3732d4a09b0ffb0ce6f68b717a5d552ac0c64617864ee9a01933a",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 637244,
+    "sha256": "bef9065512270c6b0163b7dd87584e8d386a590912d5661935025536c86f4b57"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "osm_rutas@2026-12-25#027fadea",
+  "layer_key": "osm_rutas",
+  "catalog_id": "INF-05",
+  "theme": "rutas",
+  "role": "contraste",
+  "schema": "territorial_odbl",
+  "source_agency": "OpenStreetMap",
+  "source_url": "https://overpass-api.de/api/interpreter",
+  "source_layer_name": "way[highway]",
+  "license_status": "clear",
+  "license_text": "Open Database License (ODbL) 1.0: atribución y compartir igual",
+  "redistribution_allowed": true,
+  "commercial_allowed": true,
+  "reference_date": null,
+  "reference_note": "Foto del estado de OSM en la fecha indicada en `osm_base`.",
+  "retrieved_at_utc": "2026-12-25T15:04:24Z",
+  "osm_base": "2026-12-25T15:03:19Z",
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 38127,
+  "retrieved_count": 38127,
+  "counts": {
+    "read": 38127,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 38127,
+    "in_aoi": 25501,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "partial",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial_odbl/raw/osm_rutas/20261225T150424Z",
+  "raw_sha256": {
+    "data.json": "ecd81f31823abf6ff80f837897879217d6d19db08debd30f758af8340057926f"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "Se excluyen sendas, accesos (`service`) y vías peatonales. Incluye territorio chileno.",
+  "supersedes": null,
+  "content_sha256": "027fadeacf5a5fbd2a32a76bb8e8218a08e409bde8757b636765a572db633028",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 22610106,
+    "sha256": "9d6395e75a276fc626c70b3555794851e1c2e087d82a6edda8f7b18b5d7d1708"
+  }
+}

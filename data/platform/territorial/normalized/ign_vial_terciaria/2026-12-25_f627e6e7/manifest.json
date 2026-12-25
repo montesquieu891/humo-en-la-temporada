@@ -1,0 +1,58 @@
+{
+  "layer_version_id": "ign_vial_terciaria@2026-12-25#f627e6e7",
+  "layer_key": "ign_vial_terciaria",
+  "catalog_id": "INF-04",
+  "theme": "rutas",
+  "role": "principal",
+  "schema": "territorial",
+  "source_agency": "IGN",
+  "source_url": "https://wms.ign.gob.ar/geoserver/ign/ows",
+  "source_layer_name": "ign:vial_terciaria",
+  "license_status": "ambiguous",
+  "license_text": "Libre uso de la información, cumpliendo con la cita adecuada (texto propio del IGN)",
+  "redistribution_allowed": true,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "Metadato del IGN: 24/10/2021. Es la fecha del metadato, no necesariamente la de cada tramo.",
+  "retrieved_at_utc": "2026-12-25T15:04:12Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 3636,
+  "retrieved_count": 3636,
+  "counts": {
+    "read": 3636,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 1,
+    "rows": 3636,
+    "in_aoi": 3460,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "partial",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/ign_vial_terciaria/20261225T150412Z",
+  "raw_sha256": {
+    "page_000.json": "d5da84b88b31ca5fae5fd2118ca28a88a1d8f651d82168f1cf2aed038a83b788",
+    "page_001.json": "1b974370cdedcf2bf328cbe6efb5fe7373569c48650d462c7b83086d33415511"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "Digitalizada en gran parte sobre imágenes de 2010. Huellas y sendas están en otras capas.",
+  "supersedes": null,
+  "content_sha256": "f627e6e7f5b188de9702a48a6ae76d5cd459357bdd366ecbe7caa360e18dbb95",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 1539613,
+    "sha256": "a6b9bfc0d95c6c21915259103b64cb67d513b54b2b6f2207d8755f8d57cfce74"
+  }
+}
