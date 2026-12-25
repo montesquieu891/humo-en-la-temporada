@@ -1,0 +1,430 @@
+{
+  "agency_evidence_audit": {
+    "total_agency_records": 19,
+    "agency_source_counts": {
+      "APN / SNMF / SPMF Chubut": 1,
+      "APN - PN Nahuel Huapi": 1,
+      "APN / SNMF - PN Lanin": 1,
+      "SPMF Chubut / SNMF": 2,
+      "SPLIF Rio Negro / SNMF": 1,
+      "SPMF Chubut": 1,
+      "APN - PN Los Alerces": 1,
+      "APN / SPMF Chubut / SNMF": 1,
+      "Municipalidad de Bariloche / SPLIF": 5,
+      "SERNAGEOMIN / OVDAS Chile": 5
+    },
+    "record_url_counts": {
+      "https://www.argentina.gob.ar/": 3,
+      "https://earthobservatory.nasa.gov/": 1,
+      "https://www.chubut.gob.ar/": 4,
+      "https://rionegro.gov.ar/": 1,
+      "https://www.bariloche.gov.ar/": 5,
+      "https://www.senapred.cl/": 5
+    },
+    "generic_homepage_count": 19,
+    "agency_records_detail": [
+      {
+        "event_id": "EVT-20240126-4280S-7162W-cef0c04d",
+        "source_agency": "APN / SNMF / SPMF Chubut",
+        "record_id": "APN-PNLA-2024-ARROYO-CENTINELA",
+        "source_url": "https://www.argentina.gob.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "wildfire",
+        "status": "confirmed",
+        "reported_burned_ha": 5971.0,
+        "event_first_seen_utc": "2024-01-26 05:09:00+00:00",
+        "event_last_seen_utc": "2024-02-15 05:34:00+00:00",
+        "event_lat": -42.832449,
+        "event_lon": -71.569539
+      },
+      {
+        "event_id": "EVT-20241226-4145S-7177W-bfc18728",
+        "source_agency": "APN - PN Nahuel Huapi",
+        "record_id": "APN-PNNH-2024-LOS-MANZANOS",
+        "source_url": "https://earthobservatory.nasa.gov/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "wildfire",
+        "status": "confirmed",
+        "reported_burned_ha": 10000.0,
+        "event_first_seen_utc": "2024-12-26 19:25:00+00:00",
+        "event_last_seen_utc": "2025-02-22 05:40:00+00:00",
+        "event_lat": -41.453929,
+        "event_lon": -71.72313
+      },
+      {
+        "event_id": "EVT-20250130-3952S-7133W-ab947cc0",
+        "source_agency": "APN / SNMF - PN Lanin",
+        "record_id": "APN-PNL-2025-VALLE-MAGDALENA",
+        "source_url": "https://www.argentina.gob.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "wildfire",
+        "status": "confirmed",
+        "reported_burned_ha": 19380.0,
+        "event_first_seen_utc": "2025-01-30 18:30:00+00:00",
+        "event_last_seen_utc": "2025-02-27 18:05:00+00:00",
+        "event_lat": -39.548667,
+        "event_lon": -71.259635
+      },
+      {
+        "event_id": "EVT-20250115-4223S-7142W-64420528",
+        "source_agency": "SPMF Chubut / SNMF",
+        "record_id": "SPMF-2025-EPUYEN",
+        "source_url": "https://www.chubut.gob.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "wildfire",
+        "status": "confirmed",
+        "reported_burned_ha": 3530.0,
+        "event_first_seen_utc": "2025-01-15 18:10:00+00:00",
+        "event_last_seen_utc": "2025-01-30 18:29:00+00:00",
+        "event_lat": -42.258096,
+        "event_lon": -71.420776
+      },
+      {
+        "event_id": "EVT-20250131-4187S-7156W-bdd48865",
+        "source_agency": "SPLIF Rio Negro / SNMF",
+        "record_id": "SPLIF-2025-CONFLUENCIA-EL-BOLSON",
+        "source_url": "https://rionegro.gov.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "wildfire",
+        "status": "confirmed",
+        "reported_burned_ha": 3825.0,
+        "event_first_seen_utc": "2025-01-31 05:53:00+00:00",
+        "event_last_seen_utc": "2025-02-12 17:45:00+00:00",
+        "event_lat": -41.87994,
+        "event_lon": -71.578485
+      },
+      {
+        "event_id": "EVT-20250216-4306S-7130W-36dd5f06",
+        "source_agency": "SPMF Chubut",
+        "record_id": "SPMF-2025-PIEDRA-HOLDICH-NAHUELPAN",
+        "source_url": "https://www.chubut.gob.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "wildfire",
+        "status": "confirmed",
+        "reported_burned_ha": 2000.0,
+        "event_first_seen_utc": "2025-02-16 18:10:00+00:00",
+        "event_last_seen_utc": "2025-02-26 18:23:00+00:00",
+        "event_lat": -43.046964,
+        "event_lon": -71.237547
+      },
+      {
+        "event_id": "EVT-20250220-4292S-7162W-0cf79300",
+        "source_agency": "APN - PN Los Alerces",
+        "record_id": "APN-PNLA-2025-BUSTAMANTE",
+        "source_url": "https://www.argentina.gob.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "wildfire",
+        "status": "confirmed",
+        "reported_burned_ha": 320.0,
+        "event_first_seen_utc": "2025-02-20 04:38:00+00:00",
+        "event_last_seen_utc": "2025-03-01 05:09:00+00:00",
+        "event_lat": -42.926595,
+        "event_lon": -71.624867
+      },
+      {
+        "event_id": "EVT-20260105-4214S-7153W-823eb9a2",
+        "source_agency": "SPMF Chubut / SNMF",
+        "record_id": "SPMF-2026-PUERTO-PATRIADA-EPUYEN",
+        "source_url": "https://www.chubut.gob.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "wildfire",
+        "status": "confirmed",
+        "reported_burned_ha": 30600.0,
+        "event_first_seen_utc": "2026-01-05 18:59:00+00:00",
+        "event_last_seen_utc": "2026-02-10 05:27:00+00:00",
+        "event_lat": -42.232064,
+        "event_lon": -71.467471
+      },
+      {
+        "event_id": "EVT-20260104-4270S-7190W-eda238b8",
+        "source_agency": "APN / SPMF Chubut / SNMF",
+        "record_id": "APN-PNLA-2026-PUERTO-CAFE-CHOLILA",
+        "source_url": "https://www.chubut.gob.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "wildfire",
+        "status": "confirmed",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2026-01-04 05:20:00+00:00",
+        "event_last_seen_utc": "2026-02-10 05:27:00+00:00",
+        "event_lat": -42.664028,
+        "event_lon": -71.621917
+      },
+      {
+        "event_id": "EVT-20241209-4117S-7136W-ee7543ca",
+        "source_agency": "Municipalidad de Bariloche / SPLIF",
+        "record_id": "BARILOCHE-VERTEDERO-RN40-20241209",
+        "source_url": "https://www.bariloche.gov.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "landfill_urban",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2024-12-09 05:45:00+00:00",
+        "event_last_seen_utc": "2024-12-11 06:48:00+00:00",
+        "event_lat": -41.167223,
+        "event_lon": -71.346625
+      },
+      {
+        "event_id": "EVT-20260107-4117S-7135W-abdb8535",
+        "source_agency": "Municipalidad de Bariloche / SPLIF",
+        "record_id": "BARILOCHE-VERTEDERO-RN40-20260107",
+        "source_url": "https://www.bariloche.gov.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "landfill_urban",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2026-01-07 06:04:00+00:00",
+        "event_last_seen_utc": "2026-01-10 06:48:00+00:00",
+        "event_lat": -41.173415,
+        "event_lon": -71.354155
+      },
+      {
+        "event_id": "EVT-20231103-3942S-7194W-e01d719f",
+        "source_agency": "SERNAGEOMIN / OVDAS Chile",
+        "record_id": "OVDAS-VILLARRICA-20231103",
+        "source_url": "https://www.senapred.cl/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "volcanic",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2023-11-03 18:42:00+00:00",
+        "event_last_seen_utc": "2023-11-15 05:58:00+00:00",
+        "event_lat": -39.419132,
+        "event_lon": -71.940248
+      },
+      {
+        "event_id": "EVT-20231121-3942S-7194W-2fd892d7",
+        "source_agency": "SERNAGEOMIN / OVDAS Chile",
+        "record_id": "OVDAS-VILLARRICA-20231121",
+        "source_url": "https://www.senapred.cl/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "volcanic",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2023-11-21 05:45:00+00:00",
+        "event_last_seen_utc": "2024-04-24 05:39:00+00:00",
+        "event_lat": -39.419214,
+        "event_lon": -71.939771
+      },
+      {
+        "event_id": "EVT-20240501-3942S-7194W-ec7f1a5f",
+        "source_agency": "SERNAGEOMIN / OVDAS Chile",
+        "record_id": "OVDAS-VILLARRICA-20240501",
+        "source_url": "https://www.senapred.cl/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "volcanic",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2024-05-01 05:08:00+00:00",
+        "event_last_seen_utc": "2024-05-03 06:11:00+00:00",
+        "event_lat": -39.41778,
+        "event_lon": -71.941285
+      },
+      {
+        "event_id": "EVT-20240510-3942S-7194W-0a51b2b1",
+        "source_agency": "SERNAGEOMIN / OVDAS Chile",
+        "record_id": "OVDAS-VILLARRICA-20240510",
+        "source_url": "https://www.senapred.cl/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "volcanic",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2024-05-10 05:39:00+00:00",
+        "event_last_seen_utc": "2024-05-19 06:10:00+00:00",
+        "event_lat": -39.419416,
+        "event_lon": -71.93895
+      },
+      {
+        "event_id": "EVT-20240723-3942S-7194W-8ec5f229",
+        "source_agency": "SERNAGEOMIN / OVDAS Chile",
+        "record_id": "OVDAS-VILLARRICA-20240723",
+        "source_url": "https://www.senapred.cl/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "volcanic",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2024-07-23 05:51:00+00:00",
+        "event_last_seen_utc": "2024-07-23 05:51:00+00:00",
+        "event_lat": -39.4188,
+        "event_lon": -71.94212
+      },
+      {
+        "event_id": "EVT-20241231-4117S-7135W-242f3664",
+        "source_agency": "Municipalidad de Bariloche / SPLIF",
+        "record_id": "BARILOCHE-VERTEDERO-RN40-20241231",
+        "source_url": "https://www.bariloche.gov.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "landfill_urban",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2024-12-31 17:51:00+00:00",
+        "event_last_seen_utc": "2024-12-31 17:51:00+00:00",
+        "event_lat": -41.171926,
+        "event_lon": -71.352884
+      },
+      {
+        "event_id": "EVT-20260226-4117S-7135W-689269a9",
+        "source_agency": "Municipalidad de Bariloche / SPLIF",
+        "record_id": "BARILOCHE-VERTEDERO-RN40-20260226",
+        "source_url": "https://www.bariloche.gov.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "landfill_urban",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2026-02-26 05:27:00+00:00",
+        "event_last_seen_utc": "2026-02-26 05:27:00+00:00",
+        "event_lat": -41.17139,
+        "event_lon": -71.35398
+      },
+      {
+        "event_id": "EVT-20240103-4117S-7135W-dcd989a5",
+        "source_agency": "Municipalidad de Bariloche / SPLIF",
+        "record_id": "BARILOCHE-VERTEDERO-RN40-20240103",
+        "source_url": "https://www.bariloche.gov.ar/",
+        "is_generic_homepage_url": true,
+        "phenomenon_label": "landfill_urban",
+        "status": "refuted",
+        "reported_burned_ha": null,
+        "event_first_seen_utc": "2024-01-03 19:38:00+00:00",
+        "event_last_seen_utc": "2024-01-03 19:38:00+00:00",
+        "event_lat": -41.171455,
+        "event_lon": -71.353125
+      }
+    ],
+    "external_evidence_v1_3": {
+      "total_records": 47,
+      "unique_events": 38,
+      "multi_evidence_events": {
+        "EVT-20260104-4270S-7190W-eda238b8": 2,
+        "EVT-20260105-4214S-7153W-823eb9a2": 2,
+        "EVT-20250130-3952S-7133W-ab947cc0": 2,
+        "EVT-20241226-4145S-7177W-bfc18728": 2,
+        "EVT-20240126-4280S-7162W-cef0c04d": 2,
+        "EVT-20250115-4223S-7142W-64420528": 2,
+        "EVT-20250216-4306S-7130W-36dd5f06": 2,
+        "EVT-20250220-4292S-7162W-0cf79300": 2,
+        "EVT-20250131-4187S-7156W-bdd48865": 2
+      },
+      "by_type": {
+        "official_agency_report": 9,
+        "sentinel2_dnbr": 28,
+        "municipal_facility_registry": 5,
+        "volcanic_observatory_bulletin": 5
+      },
+      "by_status": {
+        "confirmed": 32,
+        "inconclusive": 5,
+        "refuted": 10
+      },
+      "agency_records_embedding_s2_fields": [
+        "EVT-20260104-4270S-7190W-eda238b8",
+        "EVT-20260105-4214S-7153W-823eb9a2",
+        "EVT-20250130-3952S-7133W-ab947cc0",
+        "EVT-20241226-4145S-7177W-bfc18728",
+        "EVT-20240126-4280S-7162W-cef0c04d",
+        "EVT-20250115-4223S-7142W-64420528",
+        "EVT-20250216-4306S-7130W-36dd5f06",
+        "EVT-20250220-4292S-7162W-0cf79300",
+        "EVT-20250131-4187S-7156W-bdd48865"
+      ]
+    }
+  },
+  "mcd64a1_audit": {
+    "mcd64a1_evidence_summary": {
+      "total": 38,
+      "statuses": {
+        "not_detected": 37,
+        "no_items": 1
+      },
+      "non_empty_items_checked": 0,
+      "total_burned_pixels": 0
+    },
+    "live_stac_items_found_for_centinela": 3,
+    "sample_item_id": "MCD64A1.A2024061.h12v13.061.2024134002803",
+    "token_endpoint_status": 200,
+    "token_method_open_result": {
+      "ok": false,
+      "error": "HTTP response code: 403"
+    },
+    "sign_endpoint_open_result": {
+      "ok": true,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "burned_pixels_in_bbox": 0,
+      "burned_ha_in_bbox": 0.0
+    }
+  },
+  "false_positives_universe": {
+    "bariloche_landfill_mean_coords": [
+      -41.17108,
+      -71.35215
+    ],
+    "events_within_2km_of_bariloche_landfill": {
+      "total": 10,
+      "by_evidence_tier": {
+        "thermal_detection": 4,
+        "suspected_wildfire": 3,
+        "probable_wildfire": 2,
+        "unclassified": 1
+      },
+      "in_sample_count": 5,
+      "event_ids": [
+        "EVT-20240103-4117S-7135W-dcd989a5",
+        "EVT-20241202-4117S-7135W-24968683",
+        "EVT-20241209-4117S-7136W-ee7543ca",
+        "EVT-20241226-4117S-7136W-01fb2ee7",
+        "EVT-20241231-4117S-7135W-242f3664",
+        "EVT-20250127-4117S-7135W-4bcbadb5",
+        "EVT-20250210-4117S-7136W-442d569f",
+        "EVT-20251101-4117S-7135W-64691d9c",
+        "EVT-20260107-4117S-7135W-abdb8535",
+        "EVT-20260226-4117S-7135W-689269a9"
+      ]
+    },
+    "events_within_5km_of_bariloche_landfill": {
+      "total": 17,
+      "by_evidence_tier": {
+        "thermal_detection": 7,
+        "suspected_wildfire": 6,
+        "probable_wildfire": 3,
+        "unclassified": 1
+      }
+    },
+    "universe_near_locality_6km": {
+      "total": 35,
+      "by_evidence_tier": {
+        "thermal_detection": 17,
+        "suspected_wildfire": 11,
+        "probable_wildfire": 6,
+        "unclassified": 1
+      }
+    },
+    "universe_near_locality_10km": {
+      "total": 47,
+      "by_evidence_tier": {
+        "thermal_detection": 19,
+        "suspected_wildfire": 14,
+        "probable_wildfire": 12,
+        "unclassified": 1,
+        "other_thermal_anomaly": 1
+      }
+    }
+  },
+  "classifier_traceability_tests": {
+    "conflict_confirmed_plus_refuted": {
+      "evidence_tier": "externally_confirmed_wildfire",
+      "external_confirmation_status": "externally_confirmed",
+      "uncertainty_flags": [
+        "no_burned_area_sentinel2_validation",
+        "no_meteorological_smoke_dispersion_data",
+        "single_satellite_only"
+      ]
+    },
+    "s2_only_confirmed_still_has_no_s2_flag": {
+      "evidence_tier": "externally_confirmed_wildfire",
+      "has_no_burned_area_sentinel2_validation_flag": true
+    },
+    "unverified_default": {
+      "evidence_tier": "probable_wildfire",
+      "external_confirmation_status": "unverified"
+    }
+  }
+}
