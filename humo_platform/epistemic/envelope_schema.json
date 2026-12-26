@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HUMO Assertion Envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["assertion_id", "schema_version", "epistemic_level", "origin", "subject", "predicate",
+               "result_status", "phenomenon_start", "phenomenon_end", "processed_at", "source_ids",
+               "method_id", "method_version", "config_hash", "coverage", "resolution",
+               "uncertainty", "limitations", "inputs", "gate", "display_label"],
+  "properties": {
+    "assertion_id": {"type": "string", "pattern": "^ASR-[0-9a-f]{24}$"},
+    "schema_version": {"const": "1.0"},
+    "epistemic_level": {"enum": ["observation", "detection", "inference", "estimate",
+                                  "simulation", "forecast", "external_confirmation"]},
+    "origin": {"enum": ["ingested", "computed", "external_statement"]},
+    "subject": {
+      "type": "object", "additionalProperties": false, "required": ["type", "id"],
+      "properties": {"type": {"enum": ["event", "place", "area", "layer", "detection_set"]},
+                     "id": {"type": "string", "minLength": 1}}
+    },
+    "predicate": {"type": "string", "pattern": "^[a-z][a-z0-9_]+$"},
+    "result_status": {"enum": ["value", "verified_absence", "insufficient_data", "failed", "not_evaluated"]},
+    "value": {"type": ["number", "string", "boolean", "object", "null"]},
+    "unit": {"type": ["string", "null"]},
+    "phenomenon_start": {"type": "string", "format": "date-time"},
+    "phenomenon_end": {"type": "string", "format": "date-time"},
+    "available_at": {"type": ["string", "null"], "format": "date-time"},
+    "issued_at": {"type": ["string", "null"], "format": "date-time"},
+    "processed_at": {"type": "string", "format": "date-time"},
+    "scenario": {"type": ["object", "null"]},
+    "source_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "method_id": {"type": "string", "minLength": 1},
+    "method_version": {"type": "string", "minLength": 1},
+    "config_hash": {"type": "string", "minLength": 8},
+    "coverage": {
+      "type": "object", "required": ["footprint_ref", "fraction"],
+      "properties": {"footprint_ref": {"type": "string"},
+                     "fraction": {"type": ["number", "null"], "minimum": 0, "maximum": 1}}
+    },
+    "resolution": {
+      "type": "object", "required": ["spatial_m", "temporal_s"],
+      "properties": {"spatial_m": {"type": ["number", "null"]}, "temporal_s": {"type": ["number", "null"]}}
+    },
+    "uncertainty": {
+      "type": "object", "required": ["kind"],
+      "properties": {"kind": {"enum": ["interval", "ensemble", "calibrated_probability",
+                                        "categorical", "not_quantified"]}},
+      "allOf": [
+        {"if": {"properties": {"kind": {"const": "interval"}}},
+         "then": {"required": ["lower", "upper", "level", "basis"]}},
+        {"if": {"properties": {"kind": {"const": "ensemble"}}},
+         "then": {"required": ["n_members", "quantiles"]}},
+        {"if": {"properties": {"kind": {"const": "calibrated_probability"}}},
+         "then": {"required": ["p", "calibration_ref"]}},
+        {"if": {"properties": {"kind": {"const": "categorical"}}},
+         "then": {"required": ["category", "scale"]}},
+        {"if": {"properties": {"kind": {"const": "not_quantified"}}},
+         "then": {"required": ["reason"]}}
+      ]
+    },
+    "limitations": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9_]+$"}},
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["kind", "ref", "epistemic_level", "content_sha256"],
+        "properties": {
+          "kind": {"enum": ["assertion", "detection_set", "stac_item", "layer_version", "external_record", "raw_file"]},
+          "ref": {"type": "string"},
+          "epistemic_level": {"enum": ["observation", "detection", "inference", "estimate",
+                                        "simulation", "forecast", "external_confirmation"]},
+          "content_sha256": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "gate": {
+      "type": "object", "required": ["module", "status"],
+      "properties": {"module": {"type": "string"},
+                     "status": {"enum": ["approved", "approved_with_scope", "pending", "rejected"]},
+                     "scope": {"type": "string"}}
+    },
+    "display_label": {"type": "string", "minLength": 1}
+  },
+  "allOf": [
+    {"if": {"properties": {"result_status": {"const": "value"}}},
+     "then": {"required": ["value"], "properties": {"value": {"not": {"type": "null"}}}},
+     "else": {"properties": {"value": {"type": "null"}}}},
+    {"if": {"properties": {"epistemic_level": {"enum": ["observation", "detection"]}}},
+     "then": {"properties": {"origin": {"const": "ingested"}}}},
+    {"if": {"properties": {"epistemic_level": {"const": "external_confirmation"}}},
+     "then": {"properties": {"origin": {"const": "external_statement"}}},
+     "else": {"properties": {"origin": {"not": {"const": "external_statement"}}}}},
+    {"if": {"properties": {"epistemic_level": {"const": "forecast"}}},
+     "then": {"required": ["issued_at"], "properties": {"issued_at": {"type": "string"}}}},
+    {"if": {"properties": {"epistemic_level": {"const": "simulation"}}},
+     "then": {"required": ["scenario"], "properties": {"scenario": {"type": "object", "minProperties": 1}}}},
+    {"if": {"properties": {"inputs": {"contains": {"properties": {"epistemic_level": {"enum": ["simulation", "forecast"]}}}}}},
+     "then": {"properties": {"epistemic_level": {"enum": ["simulation", "forecast"]}}}},
+    {"if": {"properties": {"result_status": {"const": "verified_absence"}}},
+     "then": {"properties": {"coverage": {"properties": {"fraction": {"type": "number", "exclusiveMinimum": 0}}}}}}
+  ]
+}
