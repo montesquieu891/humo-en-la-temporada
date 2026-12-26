@@ -1,0 +1,107 @@
+*** EJEMPLO CON DATOS INVENTADOS. No describe un evento real. ***
+
+Ficha de evento EJEMPLO-3
+LUGAR CON CALOR RECURRENTE: HAY QUE VERIFICAR
+En este lugar ya hubo calor muchas veces. Puede ser una fuente fija, y también puede
+haber un incendio en el mismo lugar.
+
+DÓNDE
+- Lugar de referencia: Localidad Ejemplo (a unos 7 km en línea recta)
+- Centro aproximado de los focos de calor: -45.012, -58.035 (± 400 m)
+
+CUÁNDO
+- Primer foco de calor: 15/01/2099 02:12, hora de Argentina (15/01 05:12 UTC)
+- Último foco de calor: 16/01/2099 13:12, hora de Argentina (16/01 16:12 UTC)
+- Datos procesados hasta: 28/01/2099 05:12, hora de Argentina (28/01 08:12 UTC)
+- Ficha generada: 28/01/2099 13:12, hora de Argentina (28/01 16:12 UTC)
+El último foco de calor es de hace 12 días. Que no haya focos de calor nuevos no dice
+que el fuego se haya apagado.
+
+QUÉ FALTA
+- ¿Hay un documento que lo diga? No se evaluó.
+- Que no se vea una cicatriz no descarta un incendio.
+
+CÓMO VERIFICARLO
+- Preguntar en el municipio qué hay en ese lugar: basural, industria, quemas de rutina o
+  volcán.
+- Pedir el parte de ese día al servicio de manejo del fuego de la provincia o al parque
+  nacional.
+
+○ OBSERVACIÓN
+Lo que midió el sensor, sin interpretar.
+* Imágenes ópticas
+  - Imagen anterior: 11/01/2099
+  - Imagen posterior: 26/01/2099
+  - Zona visible sin nubes: alrededor del 90 %
+  Compara imágenes Sentinel-2 de antes y después.
+
+● DETECCIÓN
+El satélite marcó píxeles con calor. Un foco de calor no es un incendio: no dice qué lo
+produce.
+* Focos de calor
+  - Cantidad de focos de calor: 14
+  - Pasadas del satélite con calor: 4
+  - Satélites que lo vieron: 1
+  - De ellos, con baja confianza: 1
+  Cada foco de calor es un píxel de unos 375 m: el fuego puede estar en cualquier parte
+  del píxel.
+
+∴ INFERENCIA
+Lo que HUMO deduce de los datos. Puede estar equivocado.
+* ¿Qué focos de calor forman este evento?
+  - Cantidad de focos de calor: 14
+  - Grupos separados por más de 2 km: 1
+  Se basa en los focos de calor de FIRMS.
+  El agrupamiento tiene errores conocidos, pero no se calculan para cada evento.
+  Método comprobado en parte (ejemplo-event-grouping 0)
+* ¿Es habitual el calor en este lugar?
+  Sí. Puede ser una fuente fija o recurrente. No descarta un incendio.
+  - Meses distintos con calor antes del evento: 9
+  - Meses revisados: 36
+  Se basa en los focos de calor de los 36 meses anteriores.
+  No descarta un incendio.
+  No hay una lista verificada de fuentes fijas para medir cuánto se equivoca.
+  Método experimental (ejemplo-site-context 0)
+* ¿Se parece la señal a la de un incendio?
+  La señal es más fuerte de lo habitual para este lugar. No alcanza para decir por qué.
+  Se basa en los focos de calor de los 36 meses anteriores.
+  La calibración no vale en lugares con calor recurrente.
+  Método experimental (ejemplo-thermal-signal 0)
+* ¿Se ve superficie quemada?
+  Hay un cambio en la imagen, pero no supera las pruebas de control.
+  Compara imágenes Sentinel-2 de antes y después.
+  Que algo no se vea no significa que no se haya quemado.
+  El margen de error no se calculó para este evento.
+  Método experimental (ejemplo-burned-surface 0)
+
+≈ ESTIMACIÓN
+Un número calculado, con su margen de error.
+Sin estimaciones. La superficie quemada no tiene dato.
+
+◇ SIMULACIÓN
+Lo que daría un modelo con ciertos supuestos. No es un hecho.
+HUMO no simula humo ni avance del fuego.
+
+▷ PRONÓSTICO
+Lo que un modelo espera para después. No es un hecho.
+HUMO no pronostica.
+
+■ CONFIRMACIÓN EXTERNA
+Lo que dice un documento de otra institución.
+Sin documentos verificados.
+
+FUENTES Y LICENCIAS
+- Copernicus Sentinel-2 L2A. Uso libre con la mención «contiene datos modificados de
+  Copernicus Sentinel». https://dataspace.copernicus.eu/
+- NASA FIRMS, VIIRS S-NPP (archivo estándar). Datos abiertos de la NASA, con cita a
+  FIRMS. https://firms.modaps.eosdis.nasa.gov/
+
+Esta ficha no es una alerta y no dice si el fuego sigue activo. Ante humo o fuego,
+llamar a bomberos (100) o a Defensa Civil (103).
+HUMO no tiene validación científica independiente.
+HUMO parte de focos de calor satelitales y no ve todos los incendios. Entre 2012 y 2022,
+VIIRS S-NPP no detectó 43 de 118 incendios mapeados de 10 ha o más en los Andes
+patagónicos argentinos: 36 %, aproximadamente entre 28 y 45 %. Entre los de 10 a 25 ha
+no detectó 23 de 38: 61 %, aproximadamente entre 45 y 74 %. De los menores de 10 ha no
+hay medición. Es una medición interna, sin validación independiente. Que no haya un
+evento no significa que no hubo un incendio.

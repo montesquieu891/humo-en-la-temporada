@@ -1,0 +1,290 @@
+{
+ "modules": 74,
+ "lines": 10588,
+ "lines_reachable_from_cli": 6096,
+ "not_reachable_from_an_entry_point": [
+  "humo_platform.burn.delineate (106)",
+  "humo_platform.burn.imagery (239)",
+  "humo_platform.epistemic.fire_events (122)",
+  "humo_platform.epistemic.identity (85)",
+  "humo_platform.epistemic.registry (99)",
+  "humo_platform.epistemic.rules (72)",
+  "humo_platform.epistemic.types (205)",
+  "humo_platform.evidence (18)",
+  "humo_platform.evidence.engine (162)",
+  "humo_platform.evidence.model (157)",
+  "humo_platform.evidence.provenance (117)",
+  "humo_platform.evidence.registry (70)",
+  "humo_platform.intelligence.contracts (133)",
+  "humo_platform.intelligence.resolver (234)",
+  "humo_platform.product (7)",
+  "humo_platform.product.card (347)",
+  "humo_platform.product.examples (164)",
+  "humo_platform.product.language (112)",
+  "humo_platform.product.render (154)",
+  "humo_platform.product.vocabulary (290)",
+  "humo_platform.validation.legacy_metrics_v1_3 (121)",
+  "humo_platform.validation.mcd64a1 (205)",
+  "humo_platform.validation.metrics (160)",
+  "humo_platform.validation.protocol (15)",
+  "humo_platform.validation.protocol.bounds (46)",
+  "humo_platform.validation.protocol.calibration (70)",
+  "humo_platform.validation.protocol.intervals (76)",
+  "humo_platform.validation.protocol.power (53)",
+  "humo_platform.validation.protocol.prereg (72)",
+  "humo_platform.validation.protocol.run (29)",
+  "humo_platform.validation.protocol.selective (49)",
+  "humo_platform.validation.protocol.splits (138)",
+  "humo_platform.validation.s2_dnbr (390)",
+  "humo_platform.validation.s2_radiometry (87)",
+  "humo_platform.validation.sampling (72)"
+ ],
+ "cycles": [],
+ "package_edges": {
+  "burn -> validation": 2,
+  "cli -> config": 1,
+  "cli -> engine": 1,
+  "cli -> ingestion": 1,
+  "cli -> logging_utils": 1,
+  "cli -> pipeline": 1,
+  "cli -> validation": 1,
+  "config -> ingestion": 1,
+  "engine -> models": 5,
+  "engine -> time_utils": 3,
+  "epistemic -> time_utils": 2,
+  "evidence -> engine": 1,
+  "evidence -> epistemic": 2,
+  "evidence -> intelligence": 1,
+  "evidence -> time_utils": 1,
+  "ingestion -> engine": 1,
+  "ingestion -> logging_utils": 1,
+  "ingestion -> models": 2,
+  "ingestion -> time_utils": 2,
+  "intelligence -> epistemic": 3,
+  "models -> time_utils": 2,
+  "pipeline -> config": 1,
+  "pipeline -> engine": 1,
+  "pipeline -> ingestion": 5,
+  "pipeline -> logging_utils": 1,
+  "pipeline -> models": 2,
+  "pipeline -> storage": 2,
+  "pipeline -> time_utils": 1,
+  "product -> engine": 2,
+  "product -> epistemic": 3,
+  "product -> intelligence": 4,
+  "product -> time_utils": 1,
+  "storage -> engine": 3,
+  "storage -> models": 4,
+  "storage -> time_utils": 1,
+  "validation -> engine": 1,
+  "validation -> models": 1,
+  "validation -> storage": 1
+ },
+ "fan_in_top": [
+  [
+   "humo_platform.time_utils",
+   13
+  ],
+  [
+   "humo_platform.models.domain",
+   11
+  ],
+  [
+   "humo_platform.epistemic.types",
+   10
+  ],
+  [
+   "humo_platform.engine.geo",
+   6
+  ],
+  [
+   "humo_platform.validation.protocol.intervals",
+   6
+  ],
+  [
+   "humo_platform.engine.evidence_policy",
+   4
+  ]
+ ],
+ "fan_out_top": [
+  [
+   13,
+   "humo_platform.pipeline"
+  ],
+  [
+   8,
+   "humo_platform.validation.protocol"
+  ],
+  [
+   7,
+   "humo_platform.storage.repository"
+  ],
+  [
+   7,
+   "humo_platform.product.card"
+  ],
+  [
+   7,
+   "humo_platform.engine.associator"
+  ],
+  [
+   6,
+   "humo_platform.product.examples"
+  ]
+ ],
+ "longest_functions": [
+  [
+   529,
+   "humo_platform.engine.associator.associate_detections"
+  ],
+  [
+   249,
+   "humo_platform.engine.classifier.classify_event_evidence"
+  ],
+  [
+   194,
+   "humo_platform.pipeline._process_normalized_batch"
+  ],
+  [
+   119,
+   "humo_platform.intelligence.resolver.resolve"
+  ],
+  [
+   115,
+   "humo_platform.storage.repository.attach_external_evidence"
+  ],
+  [
+   113,
+   "humo_platform.evidence.engine.assess"
+  ],
+  [
+   112,
+   "humo_platform.storage.repository.explain_event"
+  ],
+  [
+   112,
+   "humo_platform.ingestion.deduplicator.deduplicate_and_reconcile"
+  ],
+  [
+   109,
+   "humo_platform.validation.legacy_metrics_v1_3.compute_validation_metrics"
+  ],
+  [
+   94,
+   "humo_platform.ingestion.normalizer._record"
+  ]
+ ],
+ "defined_and_never_used_in_the_package": [
+  "humo_platform.burn.delineate.change_index",
+  "humo_platform.burn.delineate.combine",
+  "humo_platform.burn.delineate.delineate",
+  "humo_platform.burn.delineate.with_index",
+  "humo_platform.burn.imagery.Landsat89",
+  "humo_platform.burn.imagery.Sentinel2",
+  "humo_platform.burn.imagery.pair_valid",
+  "humo_platform.burn.imagery.pre_post",
+  "humo_platform.engine.geo.compute_footprint_envelope",
+  "humo_platform.engine.geo.haversine_min_vec",
+  "humo_platform.engine.geo.scan_azimuth_deg",
+  "humo_platform.epistemic.fire_events.adapt_event",
+  "humo_platform.epistemic.identity.record_draft",
+  "humo_platform.epistemic.registry.core_methods",
+  "humo_platform.epistemic.rules.check_publishable",
+  "humo_platform.evidence.engine.DocumentaryEvidenceEngine",
+  "humo_platform.evidence.model.is_specific_url",
+  "humo_platform.intelligence.contracts.Engine",
+  "humo_platform.intelligence.contracts.Resolver",
+  "humo_platform.product.card.missing_codes",
+  "humo_platform.storage.repository.reconstruct_detection_state",
+  "humo_platform.validation.legacy_metrics_v1_3.compute_validation_metrics",
+  "humo_platform.validation.mcd64a1.verify_event_mcd64a1",
+  "humo_platform.validation.metrics.compute_validation_report",
+  "humo_platform.validation.protocol.bounds.rogan_gladen",
+  "humo_platform.validation.protocol.calibration.calibration_report",
+  "humo_platform.validation.protocol.power.required_units",
+  "humo_platform.validation.protocol.prereg.make_lock",
+  "humo_platform.validation.protocol.run.confirm",
+  "humo_platform.validation.protocol.selective.risk_coverage",
+  "humo_platform.validation.protocol.selective.selective_report",
+  "humo_platform.validation.s2_dnbr.verify_event_s2_dnbr",
+  "humo_platform.validation.sampling.assign_sites",
+  "humo_platform.validation.sampling.draw_prospective_sample"
+ ],
+ "config_hash_covers": [
+  "base_assoc_km",
+  "bbox",
+  "close_hours",
+  "cooling_hours",
+  "engine_version",
+  "firms_sources",
+  "local_tz_offset_hours",
+  "max_gap_hours",
+  "nrt_sp_dist_tol_km",
+  "nrt_sp_modis_dist_tol_km",
+  "nrt_sp_time_tol_sec",
+  "overpass_gap_minutes"
+ ],
+ "constants_reached_by_the_pipeline_outside_config_hash": {
+  "humo_platform.engine.classifier": [
+   "CLASSIFICATION_POLICIES"
+  ],
+  "humo_platform.engine.evidence_policy": [
+   "VERIFIED",
+   "MAX_LOCALITY_OFFSET_KM",
+   "MAX_STANDALONE_SPATIAL_KM",
+   "_SHA256_RE",
+   "DATE_MARGIN",
+   "_PERMANENT_SOURCE_LABELS"
+  ],
+  "humo_platform.engine.geo": [
+   "EARTH_RADIUS_KM",
+   "MIN_RADIUS_KM",
+   "REFERENCE_LOCALITIES_VERSION",
+   "PATAGONIA_REFERENCE_LOCALITIES",
+   "FOOTPRINT_MODEL"
+  ],
+  "humo_platform.engine.product_text": [
+   "LABELS_ES",
+   "STATUS_LABELS_ES",
+   "BURN",
+   "CONTROLLED_BURN_ES",
+   "FIRE_OR_BURN_ES",
+   "INCONSISTENT_DOCUMENT_ES",
+   "LIFECYCLE_ES",
+   "COVERAGE_NOTE_ES",
+   "NO_AREA_ES",
+   "WARNINGS_ES",
+   "LIMITATIONS_ES"
+  ],
+  "humo_platform.engine.reference_sources": [
+   "REFERENCE_VOLCANO_CATALOG",
+   "KNOWN_EMISSION_POINTS"
+  ],
+  "humo_platform.engine.site_history": [
+   "RULE_VERSION",
+   "RADIUS_KM",
+   "WINDOW_DAYS",
+   "LAG_DAYS",
+   "MIN_MONTHS",
+   "COVERAGE_KM",
+   "DAY"
+  ],
+  "humo_platform.ingestion.bronze": [
+   "RAW_REF_PREFIX"
+  ],
+  "humo_platform.ingestion.firms_client": [
+   "FIRMS_AREA_URL",
+   "FIRMS_AVAILABILITY_URL",
+   "SUPPORTED_FIRMS_SOURCES",
+   "_KEY_FILTER"
+  ],
+  "humo_platform.ingestion.firms_csv": [
+   "CORE_COLUMNS",
+   "_TEXT"
+  ],
+  "humo_platform.ingestion.normalizer": [
+   "_SOURCE_PRODUCT_DEFAULTS",
+   "_SATELLITE_ALIASES"
+  ]
+ }
+}

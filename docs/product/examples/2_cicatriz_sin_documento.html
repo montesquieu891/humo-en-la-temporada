@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>EJEMPLO: Superficie quemada vista por satélite, sin documento (EJEMPLO-2)</title>
+<style>:root{color-scheme:light dark;--paper:#fbfaf7;--ink:#1d2321;--soft:#56605c;--line:#c9cdc6;--alert:#8a2f10;--alert-bg:#fbeee7;--note-bg:#eef1ec;--link:#1f5673}
+@media(prefers-color-scheme:dark){:root{--paper:#151918;--ink:#e8ebe6;--soft:#a9b2ad;--line:#3d4643;--alert:#ffb08f;--alert-bg:#38201a;--note-bg:#1f2624;--link:#8fc6e4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 system-ui,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+main{max-width:46rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.6rem;line-height:1.2;margin:.25rem 0 .5rem;text-wrap:balance}
+h2{font-size:1.1rem;line-height:1.3;margin:0 0 .4rem}
+h3{font-size:1rem;margin:0 0 .15rem}
+p,ul,dl{margin:0 0 .6rem}ul{padding-left:1.2rem}li{margin-bottom:.3rem}
+a{color:var(--link)}a:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.id,.what,.method,.note{color:var(--soft);font-size:.9rem}.id{margin:0}
+.synthetic{border:2px dashed var(--ink);padding:.5rem .75rem;font-weight:700;margin-bottom:1rem}
+.lead{font-size:1.1rem}
+.contra{border:3px solid var(--alert);background:var(--alert-bg);padding:.75rem 1rem;margin:1rem 0}.contra h2{color:var(--alert)}
+.todo{background:var(--note-bg);padding:.75rem 1rem;margin:1rem 0}
+.block{margin:1.5rem 0}
+dl{display:grid;grid-template-columns:minmax(9rem,16rem) 1fr;gap:.2rem 1rem}dt{color:var(--soft)}dd{margin:0;font-variant-numeric:tabular-nums}
+.sec{border-top:1px solid var(--line);padding:.9rem 0 .3rem}
+.item{border-left:4px solid var(--soft);padding:.1rem 0 .1rem .8rem;margin:.7rem 0}
+.inference .item{border-left-style:dashed}.estimate .item{border-left-style:double}.simulation .item,.forecast .item{border-left-style:dotted}
+.doc{margin:.4rem 0}
+footer{border-top:3px solid var(--ink);margin-top:1.5rem;padding-top:.8rem;font-size:.92rem}
+@media(max-width:30rem){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:.45rem}h1{font-size:1.4rem}}
+@media print{:root{--paper:#fff;--ink:#000;--soft:#333;--line:#999;--alert:#000;--alert-bg:#fff;--note-bg:#fff;--link:#000}body{font-size:10.5pt}main{max-width:none;padding:0}
+.item,.contra,.todo{break-inside:avoid}h2,h3{break-after:avoid}.todo{border:1px solid #333}a[href]::after{content:" (" attr(href) ")";font-size:.85em}}</style>
+</head>
+<body>
+<main>
+<p class="synthetic">EJEMPLO CON DATOS INVENTADOS. No describe un evento real.</p>
+<header>
+<p class="id">Ficha de evento EJEMPLO-2</p>
+<h1>Superficie quemada vista por satélite, sin documento</h1>
+<p class="lead">La imagen muestra una cicatriz en la zona con calor detectado. No distingue un incendio de una quema controlada ni dice la causa.</p>
+</header>
+
+<section class="block"><h2>Dónde</h2><dl><dt>Lugar de referencia</dt><dd>Paraje Ejemplo (a unos 7 km en línea recta)</dd><dt>Centro aproximado de los focos de calor</dt><dd>-45.012, -58.035 (± 400 m)</dd></dl></section>
+<section class="block"><h2>Cuándo</h2><dl><dt>Primer foco de calor</dt><dd>15/01/2099 02:12, hora de Argentina (15/01 05:12 UTC)</dd><dt>Último foco de calor</dt><dd>15/01/2099 11:12, hora de Argentina (15/01 14:12 UTC)</dd><dt>Datos procesados hasta</dt><dd>05/02/2099 07:12, hora de Argentina (05/02 10:12 UTC)</dd><dt>Ficha generada</dt><dd>24/02/2099 11:12, hora de Argentina (24/02 14:12 UTC)</dd></dl><p>El último foco de calor es de hace 40 días. Atención: los datos tienen 19 días de atraso. Lo que pasó después no está en esta ficha.</p></section>
+<section class="todo"><h2>Qué falta</h2><ul><li>¿Hay un documento que lo diga? No se evaluó.</li></ul></section>
+<section class="todo"><h2>Cómo verificarlo</h2><ul><li>Preguntar si hubo una quema autorizada en esa fecha.</li><li>Pedir el parte de ese día al servicio de manejo del fuego de la provincia o al parque nacional.</li></ul></section>
+<section class="sec observation"><h2><span aria-hidden="true">○ </span>Observación</h2><p class="what">Lo que midió el sensor, sin interpretar.</p><div class="item"><h3>Imágenes ópticas</h3><dl><dt>Imagen anterior</dt><dd>10/01/2099</dd><dt>Imagen posterior</dt><dd>30/01/2099</dd><dt>Zona visible sin nubes</dt><dd>alrededor del 90 %</dd></dl><ul><li>Compara imágenes Sentinel-2 de antes y después.</li></ul></div></section>
+<section class="sec detection"><h2><span aria-hidden="true">● </span>Detección</h2><p class="what">El satélite marcó píxeles con calor. Un foco de calor no es un incendio: no dice qué lo produce.</p><div class="item"><h3>Focos de calor</h3><dl><dt>Cantidad de focos de calor</dt><dd>3</dd><dt>Pasadas del satélite con calor</dt><dd>2</dd><dt>Satélites que lo vieron</dt><dd>1</dd><dt>De ellos, con baja confianza</dt><dd>0</dd></dl><ul><li>Cada foco de calor es un píxel de unos 375 m: el fuego puede estar en cualquier parte del píxel.</li></ul></div></section>
+<section class="sec inference"><h2><span aria-hidden="true">∴ </span>Inferencia</h2><p class="what">Lo que HUMO deduce de los datos. Puede estar equivocado.</p><div class="item"><h3>¿Qué focos de calor forman este evento?</h3><dl><dt>Cantidad de focos de calor</dt><dd>3</dd><dt>Grupos separados por más de 2 km</dt><dd>1</dd></dl><ul><li>Se basa en los focos de calor de FIRMS.</li><li>El agrupamiento tiene errores conocidos, pero no se calculan para cada evento.</li></ul><p class="method">Método comprobado en parte (ejemplo-event-grouping 0)</p></div><div class="item"><h3>¿Es habitual el calor en este lugar?</h3><p>No hay indicios de una fuente recurrente en el archivo revisado.</p><dl><dt>Meses distintos con calor antes del evento</dt><dd>1</dd><dt>Meses revisados</dt><dd>36</dd></dl><ul><li>Se basa en los focos de calor de los 36 meses anteriores.</li><li>No descarta un incendio.</li><li>No hay una lista verificada de fuentes fijas para medir cuánto se equivoca.</li></ul><p class="method">Método experimental (ejemplo-site-context 0)</p></div><div class="item"><h3>¿Se parece la señal a la de un incendio?</h3><p>Probabilidad calibrada de coincidir con un incendio mapeado de 10 ha o más: alrededor del 20 %. Calibrada con: Andes patagónicos argentinos, VIIRS S-NPP, 2012 a 2016 (experimento interno E4). El resto no es ausencia de fuego: incluye incendios chicos o sin mapear.</p><ul><li>Se basa en la cantidad de focos de calor.</li><li>Usa el total de focos de calor: al comienzo del evento el valor sería menor.</li></ul><p class="method">Método experimental (ejemplo-thermal-signal 0)</p></div></section>
+<section class="sec estimate"><h2><span aria-hidden="true">≈ </span>Estimación</h2><p class="what">Un número calculado, con su margen de error.</p><div class="item"><h3>¿Se ve superficie quemada?</h3><p>Alrededor de 6 ha (entre 4 y 21 ha, rango sin nivel de confianza).</p><p>Apoya que hubo un incendio de vegetación o una quema.</p><ul><li>Compara imágenes Sentinel-2 de antes y después.</li><li>Se midió solo en la zona con calor detectado: el total puede ser mayor.</li><li>No distingue un incendio de una quema controlada.</li></ul><p class="method">Método experimental (ejemplo-burned-surface 0)</p></div></section>
+<section class="sec simulation"><h2><span aria-hidden="true">◇ </span>Simulación</h2><p class="what">Lo que daría un modelo con ciertos supuestos. No es un hecho.</p><p>HUMO no simula humo ni avance del fuego.</p></section>
+<section class="sec forecast"><h2><span aria-hidden="true">▷ </span>Pronóstico</h2><p class="what">Lo que un modelo espera para después. No es un hecho.</p><p>HUMO no pronostica.</p></section>
+<section class="sec external_confirmation"><h2><span aria-hidden="true">■ </span>Confirmación externa</h2><p class="what">Lo que dice un documento de otra institución.</p><p>Sin documentos verificados.</p></section>
+<section class="sec"><h2>Fuentes y licencias</h2><ul><li><a href="https://dataspace.copernicus.eu/" rel="noopener noreferrer">Copernicus Sentinel-2 L2A</a>. Uso libre con la mención «contiene datos modificados de Copernicus Sentinel».</li><li><a href="https://firms.modaps.eosdis.nasa.gov/" rel="noopener noreferrer">NASA FIRMS, VIIRS S-NPP (archivo estándar)</a>. Datos abiertos de la NASA, con cita a FIRMS.</li></ul></section>
+<footer><p>Esta ficha no es una alerta y no dice si el fuego sigue activo. Ante humo o fuego, llamar a bomberos (100) o a Defensa Civil (103).</p><p>HUMO no tiene validación científica independiente.</p><p>HUMO parte de focos de calor satelitales y no ve todos los incendios. Entre 2012 y 2022, VIIRS S-NPP no detectó 43 de 118 incendios mapeados de 10 ha o más en los Andes patagónicos argentinos: 36 %, aproximadamente entre 28 y 45 %. Entre los de 10 a 25 ha no detectó 23 de 38: 61 %, aproximadamente entre 45 y 74 %. De los menores de 10 ha no hay medición. Es una medición interna, sin validación independiente. Que no haya un evento no significa que no hubo un incendio.</p></footer>
+</main>
+</body>
+</html>

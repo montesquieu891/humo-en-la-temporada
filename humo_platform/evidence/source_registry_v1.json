@@ -1,0 +1,280 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "source_id": "snmf",
+      "kind": "institution",
+      "aliases": [
+        "SNMF",
+        "Servicio Nacional de Manejo del Fuego",
+        "Brigada Nacional Sur"
+      ],
+      "hosts": [
+        "argentina.gob.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "conaf",
+      "kind": "institution",
+      "aliases": [
+        "CONAF",
+        "Corporacion Nacional Forestal"
+      ],
+      "hosts": [
+        "conaf.cl"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "apn",
+      "kind": "institution",
+      "aliases": [
+        "APN",
+        "Administracion de Parques Nacionales",
+        "Parques Nacionales",
+        "PN Los Alerces",
+        "PN Nahuel Huapi",
+        "PN Lanin"
+      ],
+      "hosts": [
+        "argentina.gob.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "splif_rn",
+      "kind": "institution",
+      "aliases": [
+        "SPLIF",
+        "SPLIF Rio Negro",
+        "Gobierno de Rio Negro"
+      ],
+      "hosts": [
+        "rionegro.gov.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "spmf_chubut",
+      "kind": "institution",
+      "aliases": [
+        "SPMF Chubut",
+        "SPMF",
+        "Servicio Provincial de Manejo del Fuego"
+      ],
+      "hosts": [
+        "chubut.gob.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "spmf_neuquen",
+      "kind": "institution",
+      "aliases": [
+        "SPMF Neuquen",
+        "Servicio Provincial de Manejo del Fuego de Neuquen",
+        "Gobierno de Neuquen",
+        "Comando Unificado PN Lanin"
+      ],
+      "hosts": [
+        "neuquen.gob.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "defensa_civil",
+      "kind": "institution",
+      "aliases": [
+        "Defensa Civil",
+        "Proteccion Civil",
+        "Proteccion Civil Bariloche"
+      ],
+      "hosts": [],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "bomberos_voluntarios",
+      "kind": "institution",
+      "aliases": [
+        "Bomberos Voluntarios",
+        "Bomberos"
+      ],
+      "hosts": [],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "senapred",
+      "kind": "institution",
+      "aliases": [
+        "SENAPRED",
+        "ONEMI"
+      ],
+      "hosts": [
+        "senapred.cl"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "sernageomin",
+      "kind": "institution",
+      "aliases": [
+        "SERNAGEOMIN",
+        "OVDAS",
+        "RNVV"
+      ],
+      "hosts": [
+        "sernageomin.cl"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "municipalidad",
+      "kind": "institution",
+      "aliases": [
+        "Municipalidad",
+        "Municipalidad de Bariloche",
+        "Municipalidad de Esquel"
+      ],
+      "hosts": [
+        "bariloche.gov.ar",
+        "esquel.gob.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "nasa_firms",
+      "kind": "compiler",
+      "aliases": [
+        "NASA FIRMS",
+        "FIRMS",
+        "VIIRS",
+        "MODIS"
+      ],
+      "hosts": [
+        "firms.modaps.eosdis.nasa.gov",
+        "earthdata.nasa.gov"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "only"
+    },
+    {
+      "source_id": "effis_gwis",
+      "kind": "compiler",
+      "aliases": [
+        "EFFIS",
+        "GWIS",
+        "Copernicus EMS",
+        "Global Wildfire Information System"
+      ],
+      "hosts": [
+        "effis.jrc.ec.europa.eu",
+        "gwis.jrc.ec.europa.eu"
+      ],
+      "compiles_from": [
+        "nasa_firms"
+      ],
+      "satellite_dependence": "only"
+    },
+    {
+      "source_id": "press_anb",
+      "kind": "press",
+      "aliases": [
+        "ANBariloche",
+        "ANB",
+        "Agencia de Noticias Bariloche"
+      ],
+      "hosts": [
+        "anbariloche.com.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "press_cholila",
+      "kind": "press",
+      "aliases": [
+        "Cholila Online",
+        "CholilaOnline"
+      ],
+      "hosts": [
+        "cholilaonline.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "press_jornada",
+      "kind": "press",
+      "aliases": [
+        "Diario Jornada",
+        "Jornada"
+      ],
+      "hosts": [
+        "diariojornada.com.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "press_noticiasnqn",
+      "kind": "press",
+      "aliases": [
+        "NoticiasNQN",
+        "Noticias NQN"
+      ],
+      "hosts": [
+        "noticiasnqn.com.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "press_rionegro",
+      "kind": "press",
+      "aliases": [
+        "Diario Rio Negro"
+      ],
+      "hosts": [
+        "rionegro.com.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "press_elcordillerano",
+      "kind": "press",
+      "aliases": [
+        "El Cordillerano"
+      ],
+      "hosts": [
+        "elcordillerano.com.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    },
+    {
+      "source_id": "press_diariodecuyo",
+      "kind": "press",
+      "aliases": [
+        "Diario de Cuyo"
+      ],
+      "hosts": [
+        "diariodecuyo.com.ar"
+      ],
+      "compiles_from": [],
+      "satellite_dependence": "none"
+    }
+  ]
+}
