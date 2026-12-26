@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "ign_departamento@2026-12-25#68884028",
+  "layer_key": "ign_departamento",
+  "catalog_id": "ADM-01",
+  "theme": "administrativo",
+  "role": "contraste",
+  "schema": "territorial",
+  "source_agency": "IGN",
+  "source_url": "https://wms.ign.gob.ar/geoserver/ign/ows",
+  "source_layer_name": "ign:departamento",
+  "license_status": "ambiguous",
+  "license_text": "Libre uso de la información, cumpliendo con la cita adecuada (texto propio del IGN)",
+  "redistribution_allowed": true,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "La fuente no declara la fecha que representa.",
+  "retrieved_at_utc": "2026-12-25T15:04:08Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 13,
+  "retrieved_count": 13,
+  "counts": {
+    "read": 13,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 13,
+    "in_aoi": 12,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "complete",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/ign_departamento/20261225T150408Z",
+  "raw_sha256": {
+    "page_000.json": "b82714ec6807b1a1e67527ca77fe8351fea1a4bed935408c3a64c1edf636623b"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "",
+  "supersedes": null,
+  "content_sha256": "688840289dcc09ab2fc3382ea42cd536ee06ac38cb66f902892a13c0d4f6dbfe",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 690768,
+    "sha256": "31e88421ebb9fe4e8ce86d118d6e9d6483bab416cd4d9076101832d980561532"
+  }
+}

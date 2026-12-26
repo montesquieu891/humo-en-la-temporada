@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "energia_at_lineas_b@2026-12-25#525a9219",
+  "layer_key": "energia_at_lineas_b",
+  "catalog_id": "INF-07",
+  "theme": "alta_tension",
+  "role": "contraste",
+  "schema": "territorial",
+  "source_agency": "Secretaría de Energía",
+  "source_url": "https://datos.energia.gob.ar/dataset/481c3bf9-82f0-413c-b823-82bcfa9c444c/resource/45fcd660-11dd-4a04-944b-b9b0e0fa56cb/download/transporte_electrico_at_lineas.csv",
+  "source_layer_name": "Transporte Eléctrico AT Líneas (CSV de 733 líneas)",
+  "license_status": "clear",
+  "license_text": "Creative Commons Attribution, versión no indicada",
+  "redistribution_allowed": true,
+  "commercial_allowed": true,
+  "reference_date": null,
+  "reference_note": "Recurso modificado el 18/11/2026; no declara la fecha que representa.",
+  "retrieved_at_utc": "2026-12-25T15:04:12Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": null,
+  "retrieved_count": 733,
+  "counts": {
+    "read": 733,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 723,
+    "repeated_uid": 0,
+    "rows": 10,
+    "in_aoi": 10,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "partial",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/energia_at_lineas_b/20261225T150412Z",
+  "raw_sha256": {
+    "data.csv": "27e6b7b6531462f2ac549381ea87f22208440b4c1660a295a0a0fd7ee71d8412"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "Mismo nombre que el recurso principal, con otro contenido.",
+  "supersedes": null,
+  "content_sha256": "525a9219af97a48cda9ec78c43553c7963ca25b0d9de2884fda29c9828ea241c",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 34804,
+    "sha256": "149a1aa12e6e70ceceaf1b4fb73fc48c1f68117f9316aa812a3399544ea2c6dc"
+  }
+}

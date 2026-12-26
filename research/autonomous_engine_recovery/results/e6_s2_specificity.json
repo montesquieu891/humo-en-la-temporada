@@ -1,0 +1,190 @@
+{
+ "status": {
+  "control_minus_1y": {
+   "burn_scar_detected": 1,
+   "no_scar_detected": 26,
+   "scar_signal_not_robust": 1
+  },
+  "fire": {
+   "burn_scar_detected": 24,
+   "no_scar_detected": 3,
+   "scar_signal_not_robust": 2
+  }
+ },
+ "control_minus_1y": {
+  "scar_over_all": {
+   "k": 1,
+   "n": 28,
+   "p": 0.036,
+   "ci": [
+    0.0063,
+    0.1771
+   ]
+  },
+  "scar_over_evaluable": {
+   "k": 1,
+   "n": 27,
+   "p": 0.037,
+   "ci": [
+    0.0066,
+    0.1828
+   ]
+  },
+  "complexes": 18,
+  "ci_boot_by_complex": [
+   0.0,
+   0.136
+  ],
+  "complexes_with_any_scar": {
+   "k": 1,
+   "n": 18,
+   "p": 0.056,
+   "ci": [
+    0.0099,
+    0.2576
+   ]
+  }
+ },
+ "fire": {
+  "scar_over_all": {
+   "k": 24,
+   "n": 29,
+   "p": 0.828,
+   "ci": [
+    0.6545,
+    0.924
+   ]
+  },
+  "scar_over_evaluable": {
+   "k": 24,
+   "n": 27,
+   "p": 0.889,
+   "ci": [
+    0.7194,
+    0.9615
+   ]
+  },
+  "complexes": 19,
+  "ci_boot_by_complex": [
+   0.636,
+   1.0
+  ],
+  "complexes_with_any_scar": {
+   "k": 17,
+   "n": 19,
+   "p": 0.895,
+   "ci": [
+    0.6861,
+    0.9706
+   ]
+  }
+ },
+ "fire_by_detections": {
+  "1-4": {
+   "k": 10,
+   "n": 12,
+   "p": 0.833,
+   "ci": [
+    0.552,
+    0.953
+   ]
+  },
+  "5-24": {
+   "k": 6,
+   "n": 7,
+   "p": 0.857,
+   "ci": [
+    0.4869,
+    0.9743
+   ]
+  },
+  ">=25": {
+   "k": 8,
+   "n": 8,
+   "p": 1.0,
+   "ci": [
+    0.6756,
+    1
+   ]
+  }
+ },
+ "s2_over_reference_area_p10_50_90": {
+  "n": 14,
+  "v": [
+   0.17,
+   0.54,
+   0.99
+  ]
+ },
+ "exploratory_stricter_rules": {
+  "all_variants": {
+   "control_minus_1y": {
+    "k": 0,
+    "n": 28,
+    "p": 0.0,
+    "ci": [
+     0,
+     0.1206
+    ]
+   },
+   "fire": {
+    "k": 13,
+    "n": 29,
+    "p": 0.448,
+    "ci": [
+     0.2841,
+     0.6245
+    ]
+   }
+  },
+  "second_post": {
+   "control_minus_1y": {
+    "k": 0,
+    "n": 28,
+    "p": 0.0,
+    "ci": [
+     0,
+     0.1206
+    ]
+   },
+   "fire": {
+    "k": 18,
+    "n": 29,
+    "p": 0.621,
+    "ci": [
+     0.44,
+     0.7731
+    ]
+   }
+  }
+ },
+ "fire_by_detections_over_all": {
+  "1-4": {
+   "k": 10,
+   "n": 12,
+   "p": 0.833,
+   "ci": [
+    0.552,
+    0.953
+   ]
+  },
+  "5-24": {
+   "k": 6,
+   "n": 8,
+   "p": 0.75,
+   "ci": [
+    0.4093,
+    0.9285
+   ]
+  },
+  ">=25": {
+   "k": 8,
+   "n": 9,
+   "p": 0.889,
+   "ci": [
+    0.565,
+    0.9801
+   ]
+  }
+ }
+}

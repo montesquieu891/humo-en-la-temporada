@@ -1,0 +1,672 @@
+{
+  "versions": {
+    "ambiente_areas_protegidas": "ambiente_areas_protegidas@2026-12-25#8b6ee7d4",
+    "ign_area_protegida": "ign_area_protegida@2026-12-25#950447ae",
+    "indec_departamentos": "indec_departamentos@2026-12-25#eabe16f8",
+    "indec_gobiernos_locales": "indec_gobiernos_locales@2026-12-25#f6e9f8ea",
+    "ign_provincia": "ign_provincia@2026-12-25#1c8f3e92",
+    "ign_departamento": "ign_departamento@2026-12-25#68884028",
+    "ign_municipio": "ign_municipio@2026-12-25#d92bdefc",
+    "indec_localidades": "indec_localidades@2026-12-25#92e8ad46",
+    "ign_localidad_bahra": "ign_localidad_bahra@2026-12-25#a143ab58",
+    "ign_vial_nacional": "ign_vial_nacional@2026-12-25#6466305a",
+    "ign_vial_provincial": "ign_vial_provincial@2026-12-25#ed616992",
+    "ign_vial_terciaria": "ign_vial_terciaria@2026-12-25#f627e6e7",
+    "osm_rutas": "osm_rutas@2026-12-25#027fadea",
+    "energia_at_lineas": "energia_at_lineas@2026-12-25#abef5aca",
+    "energia_at_lineas_b": "energia_at_lineas_b@2026-12-25#525a9219",
+    "ign_lineas_energia": "ign_lineas_energia@2026-12-25#e9faf3db",
+    "cobertura_argentina": "cobertura_argentina@2026-12-25#78e3025e"
+  },
+  "controls": {
+    "ambiente_areas_protegidas": [
+      {
+        "control": "Isla Victoria",
+        "expected": "Nahuel Huapi",
+        "found": [
+          "Nahuel Huapi"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Villa Futalaufquen",
+        "expected": "Los Alerces",
+        "found": [
+          "Los Alerces"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Esquel",
+        "expected": null,
+        "found": [],
+        "ok": true
+      },
+      {
+        "control": "Volcán Villarrica (Chile)",
+        "expected": null,
+        "found": [],
+        "ok": true
+      }
+    ],
+    "ign_area_protegida": [
+      {
+        "control": "Isla Victoria",
+        "expected": "Nacional Nahuel Huapi",
+        "found": [
+          "Reserva Nacional Nahuel Huapi",
+          "Reserva de Biósfera Andino Norpatagónica"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Villa Futalaufquen",
+        "expected": "Los Alerces",
+        "found": [
+          "Reserva Nacional Los Alerces",
+          "Reserva de Biósfera Andino Norpatagónica"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Volcán Villarrica (Chile)",
+        "expected": null,
+        "found": [],
+        "ok": true
+      }
+    ],
+    "indec_departamentos": [
+      {
+        "control": "Centro de Bariloche",
+        "expected": "62021",
+        "found": [
+          "62021"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Esquel",
+        "expected": "26035",
+        "found": [
+          "26035"
+        ],
+        "ok": true
+      },
+      {
+        "control": "San Martín de los Andes",
+        "expected": "58056",
+        "found": [
+          "58056"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Lago Puelo",
+        "expected": "26014",
+        "found": [
+          "26014"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Volcán Villarrica (Chile)",
+        "expected": null,
+        "found": [],
+        "ok": true
+      }
+    ],
+    "indec_gobiernos_locales": [
+      {
+        "control": "Centro de Bariloche",
+        "expected": "620077",
+        "found": [
+          "620077"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Esquel",
+        "expected": "260077",
+        "found": [
+          "260077"
+        ],
+        "ok": true
+      },
+      {
+        "control": "San Martín de los Andes",
+        "expected": "580119",
+        "found": [
+          "580119"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Volcán Villarrica (Chile)",
+        "expected": null,
+        "found": [],
+        "ok": true
+      }
+    ],
+    "ign_provincia": [
+      {
+        "control": "Centro de Bariloche",
+        "expected": "62",
+        "found": [
+          "62"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Esquel",
+        "expected": "26",
+        "found": [
+          "26"
+        ],
+        "ok": true
+      },
+      {
+        "control": "San Martín de los Andes",
+        "expected": "58",
+        "found": [
+          "58"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Volcán Villarrica (Chile)",
+        "expected": null,
+        "found": [],
+        "ok": true
+      }
+    ],
+    "ign_departamento": [
+      {
+        "control": "Centro de Bariloche",
+        "expected": "62021",
+        "found": [
+          "62021"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Esquel",
+        "expected": "26035",
+        "found": [
+          "26035"
+        ],
+        "ok": true
+      },
+      {
+        "control": "San Martín de los Andes",
+        "expected": "58056",
+        "found": [
+          "58056"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Lago Puelo",
+        "expected": "26014",
+        "found": [
+          "26014"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Volcán Villarrica (Chile)",
+        "expected": null,
+        "found": [],
+        "ok": true
+      }
+    ],
+    "ign_municipio": [
+      {
+        "control": "Centro de Bariloche",
+        "expected": "620077",
+        "found": [
+          "620077"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Esquel",
+        "expected": "260077",
+        "found": [
+          "260077"
+        ],
+        "ok": true
+      },
+      {
+        "control": "San Martín de los Andes",
+        "expected": "580119",
+        "found": [
+          "580119"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Volcán Villarrica (Chile)",
+        "expected": null,
+        "found": [],
+        "ok": true
+      }
+    ],
+    "indec_localidades": [
+      {
+        "control": "Centro de Bariloche",
+        "expected": "62021060",
+        "found": [
+          "62021060"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Esquel",
+        "expected": "26035030",
+        "found": [
+          "26035030"
+        ],
+        "ok": true
+      },
+      {
+        "control": "San Martín de los Andes",
+        "expected": "58056010",
+        "found": [
+          "58056010"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Volcán Villarrica (Chile)",
+        "expected": null,
+        "found": [],
+        "ok": true
+      }
+    ],
+    "ign_localidad_bahra": [
+      {
+        "control": "Esquel",
+        "expected": "26035030",
+        "found": [
+          "26035030"
+        ],
+        "ok": true
+      },
+      {
+        "control": "San Martín de los Andes",
+        "expected": "58056010",
+        "found": [
+          "58056010"
+        ],
+        "ok": true
+      }
+    ],
+    "ign_vial_nacional": [
+      {
+        "control": "Ruta 40 en El Bolsón",
+        "expected": "40",
+        "found": [
+          "40"
+        ],
+        "ok": true
+      },
+      {
+        "control": "Ruta 259 en Trevelin",
+        "expected": "259",
+        "found": [
+          "259"
+        ],
+        "ok": true
+      }
+    ],
+    "ign_vial_provincial": [
+      {
+        "control": "Ruta 71 en Villa Futalaufquen",
+        "expected": "71",
+        "found": [
+          "71"
+        ],
+        "ok": true
+      }
+    ],
+    "osm_rutas": [
+      {
+        "control": "Ruta 40 en El Bolsón",
+        "expected": "40",
+        "found": [
+          "RN40",
+          "RP87"
+        ],
+        "ok": true
+      }
+    ],
+    "energia_at_lineas": [
+      {
+        "control": "Central Futaleufú",
+        "expected": "FUTALE",
+        "found": [
+          "FUTALEUFU ESQUEL 132 1",
+          "FUTALEUFU P.MADRYN 330 1",
+          "FUTALEUFU P.MADRYN 330 2"
+        ],
+        "ok": true
+      }
+    ]
+  },
+  "argentina_pct_of_aoi": 75.1,
+  "protected_national_ambiente_vs_ign": {
+    "Lanín": {
+      "km2_a": 4118.3,
+      "km2_b": 4116.0,
+      "sym_diff_km2": 19.3,
+      "iou": 0.9953
+    },
+    "Nahuel Huapi": {
+      "km2_a": 7161.9,
+      "km2_b": 7164.4,
+      "sym_diff_km2": 17.69,
+      "iou": 0.9975
+    },
+    "Lago Puelo": {
+      "km2_a": 275.9,
+      "km2_b": 272.3,
+      "sym_diff_km2": 5.44,
+      "iou": 0.9803
+    },
+    "Los Alerces": {
+      "km2_a": 2598.7,
+      "km2_b": 2599.5,
+      "sym_diff_km2": 0.97,
+      "iou": 0.9996
+    },
+    "Los Arrayanes": {
+      "km2_a": 17.9,
+      "km2_b": 17.9,
+      "sym_diff_km2": 0.04,
+      "iou": 0.9977
+    }
+  },
+  "departments_indec_vs_ign": {
+    "only_a": {},
+    "only_b": {},
+    "both": {
+      "26014 Cushamen": {
+        "km2_a": 10038.3,
+        "km2_b": 10163.2,
+        "sym_diff_km2": 192.7,
+        "iou": 0.9811
+      },
+      "26035 Futaleufú": {
+        "km2_a": 7664.1,
+        "km2_b": 7442.1,
+        "sym_diff_km2": 282.74,
+        "iou": 0.9633
+      },
+      "26056 Languiñeo": {
+        "km2_a": 1393.1,
+        "km2_b": 1488.8,
+        "sym_diff_km2": 106.5,
+        "iou": 0.9287
+      },
+      "58007 Aluminé": {
+        "km2_a": 637.6,
+        "km2_b": 637.5,
+        "sym_diff_km2": 0.16,
+        "iou": 0.9998
+      },
+      "58021 Catán Lil": {
+        "km2_a": 1661.1,
+        "km2_b": 1685.7,
+        "sym_diff_km2": 30.27,
+        "iou": 0.9821
+      },
+      "58028 Collón Curá": {
+        "km2_a": 1419.7,
+        "km2_b": 1395.4,
+        "sym_diff_km2": 30.64,
+        "iou": 0.9785
+      },
+      "58049 Huiliches": {
+        "km2_a": 4025.1,
+        "km2_b": 4023.1,
+        "sym_diff_km2": 2.11,
+        "iou": 0.9995
+      },
+      "58056 Lácar": {
+        "km2_a": 4973.1,
+        "km2_b": 4972.0,
+        "sym_diff_km2": 3.13,
+        "iou": 0.9994
+      },
+      "58070 Los Lagos": {
+        "km2_a": 4213.9,
+        "km2_b": 4211.4,
+        "sym_diff_km2": 2.65,
+        "iou": 0.9994
+      },
+      "62021 Bariloche": {
+        "km2_a": 5436.5,
+        "km2_b": 5439.0,
+        "sym_diff_km2": 47.01,
+        "iou": 0.9914
+      },
+      "62056 Ñorquinco": {
+        "km2_a": 3574.5,
+        "km2_b": 3479.9,
+        "sym_diff_km2": 133.97,
+        "iou": 0.9627
+      },
+      "62070 Pilcaniyeu": {
+        "km2_a": 5166.6,
+        "km2_b": 5256.2,
+        "sym_diff_km2": 129.45,
+        "iou": 0.9755
+      }
+    }
+  },
+  "local_governments_indec_vs_ign": {
+    "only_a": {
+      "620217": "Municipio Comallo",
+      "625028": "Comisión de Fomento El Manso",
+      "625035": "Comisión de Fomento Paso Flores",
+      "625042": "Comisión de Fomento Villa Llanquín",
+      "625049": "Comisión de Fomento Villa Mascardi",
+      "625266": "Comisión de Fomento Rio Chico"
+    },
+    "only_b": {},
+    "both": {
+      "260014 Municipio Cholila": {
+        "km2_a": 300.4,
+        "km2_b": 300.4,
+        "sym_diff_km2": 0.01,
+        "iou": 1.0
+      },
+      "260021 Municipio El Hoyo": {
+        "km2_a": 205.0,
+        "km2_b": 203.5,
+        "sym_diff_km2": 1.94,
+        "iou": 0.9905
+      },
+      "260028 Municipio El Maitén": {
+        "km2_a": 599.4,
+        "km2_b": 595.9,
+        "sym_diff_km2": 22.94,
+        "iou": 0.9623
+      },
+      "260035 Municipio Epuyén": {
+        "km2_a": 821.3,
+        "km2_b": 821.3,
+        "sym_diff_km2": 2.47,
+        "iou": 0.997
+      },
+      "260042 Municipio Lago Puelo": {
+        "km2_a": 77.8,
+        "km2_b": 68.0,
+        "sym_diff_km2": 9.76,
+        "iou": 0.8745
+      },
+      "260077 Municipio Esquel": {
+        "km2_a": 1171.7,
+        "km2_b": 1186.2,
+        "sym_diff_km2": 26.24,
+        "iou": 0.978
+      },
+      "260084 Municipio Trevelin": {
+        "km2_a": 1189.6,
+        "km2_b": 1191.4,
+        "sym_diff_km2": 16.58,
+        "iou": 0.9862
+      },
+      "265007 Comisión de Fomento Gualjaina": {
+        "km2_a": 56.2,
+        "km2_b": 56.2,
+        "sym_diff_km2": 0.03,
+        "iou": 0.9995
+      },
+      "268014 Comuna Rural Cushamen": {
+        "km2_a": 36.7,
+        "km2_b": 37.4,
+        "sym_diff_km2": 5.23,
+        "iou": 0.8682
+      },
+      "580028 Municipio Las Coloradas": {
+        "km2_a": 80.0,
+        "km2_b": 80.0,
+        "sym_diff_km2": 0.0,
+        "iou": 1.0
+      },
+      "580112 Municipio Junín De Los Andes": {
+        "km2_a": 1411.5,
+        "km2_b": 1416.4,
+        "sym_diff_km2": 12.43,
+        "iou": 0.9913
+      },
+      "580119 Municipio San Martín De Los Andes": {
+        "km2_a": 144.6,
+        "km2_b": 143.9,
+        "sym_diff_km2": 1.15,
+        "iou": 0.992
+      },
+      "580133 Municipio Villa La Angostura": {
+        "km2_a": 79.2,
+        "km2_b": 79.2,
+        "sym_diff_km2": 0.0,
+        "iou": 1.0
+      },
+      "585028 Comisión de Fomento Pilo Lil": {
+        "km2_a": 47.8,
+        "km2_b": 47.9,
+        "sym_diff_km2": 0.15,
+        "iou": 0.9968
+      },
+      "585070 Comisión de Fomento Villa Traful": {
+        "km2_a": 70.5,
+        "km2_b": 71.4,
+        "sym_diff_km2": 1.28,
+        "iou": 0.9821
+      },
+      "620070 Municipio El Bolson": {
+        "km2_a": 1374.6,
+        "km2_b": 1353.6,
+        "sym_diff_km2": 94.69,
+        "iou": 0.9329
+      },
+      "620077 Municipio San Carlos de Bariloche": {
+        "km2_a": 535.9,
+        "km2_b": 536.5,
+        "sym_diff_km2": 1.28,
+        "iou": 0.9976
+      },
+      "620203 Municipio Ñorquincó": {
+        "km2_a": 67.5,
+        "km2_b": 67.5,
+        "sym_diff_km2": 0.02,
+        "iou": 0.9997
+      },
+      "620224 Municipio Pilcaniyeu": {
+        "km2_a": 4446.6,
+        "km2_b": 4987.7,
+        "sym_diff_km2": 551.76,
+        "iou": 0.8895
+      },
+      "620273 Municipio Dina Huapi": {
+        "km2_a": 12.6,
+        "km2_b": 12.5,
+        "sym_diff_km2": 0.12,
+        "iou": 0.9903
+      }
+    }
+  },
+  "localities_indec_vs_bahra": {
+    "both": 37,
+    "point_inside_polygon": 36,
+    "farther_than_1km_m": {},
+    "only_indec": {
+      "26014005": "Arroyo El Pedregoso",
+      "26014037": "El Blanco",
+      "26014110": "Villa Lago Rivadavia",
+      "58021020": "Pilo Lil",
+      "58049020": "Villa Huechulafquen",
+      "58049030": "Villa Lolog",
+      "58056003": "Aeropuerto Chapelco",
+      "58056005": "Parque Diana",
+      "62021042": "Lago Moreno",
+      "62021044": "Las Cartas",
+      "62021045": "Los Repollos",
+      "62056005": "Estación Ñorquinco",
+      "62070015": "Corralito"
+    },
+    "only_bahra": {
+      "62021005": "Arelauquen",
+      "62021010": "Barrio El Pilar",
+      "62021100": "Villa Los Coihues"
+    }
+  },
+  "roads": {
+    "ign_vial_nacional_vs_osm": {
+      "km": 1367.6,
+      "pct_within_25m": 98.9,
+      "pct_within_50m": 99.4,
+      "pct_within_100m": 99.5
+    },
+    "ign_vial_provincial_vs_osm": {
+      "km": 1825.6,
+      "pct_within_25m": 99.6,
+      "pct_within_50m": 99.9,
+      "pct_within_100m": 99.9
+    },
+    "ign_vial_terciaria_vs_osm": {
+      "km": 4346.0,
+      "pct_within_25m": 53.1,
+      "pct_within_50m": 60.7,
+      "pct_within_100m": 71.7
+    },
+    "osm_main_vs_ign": {
+      "km": 3730.1,
+      "pct_within_25m": 88.5,
+      "pct_within_50m": 89.7,
+      "pct_within_100m": 91.2
+    }
+  },
+  "high_voltage": {
+    "energia_vs_energia_b": {
+      "km": 620.5,
+      "pct_within_100m": 65.1,
+      "pct_within_250m": 65.2,
+      "pct_within_500m": 65.3
+    },
+    "energia_b_vs_energia": {
+      "km": 406.2,
+      "pct_within_100m": 99.5,
+      "pct_within_250m": 99.7,
+      "pct_within_500m": 100.0
+    },
+    "energia_vs_ign": {
+      "km": 620.5,
+      "pct_within_100m": 75.4,
+      "pct_within_250m": 77.6,
+      "pct_within_500m": 78.9
+    },
+    "ign_km_total": 1031.4
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "indec_gobiernos_locales@2026-12-25#f6e9f8ea",
+  "layer_key": "indec_gobiernos_locales",
+  "catalog_id": "ADM-02",
+  "theme": "administrativo",
+  "role": "principal",
+  "schema": "territorial",
+  "source_agency": "INDEC",
+  "source_url": "https://geonode.indec.gob.ar/geoserver/ows",
+  "source_layer_name": "geonode:gobiernos_locales4",
+  "license_status": "ambiguous",
+  "license_text": "CC BY 4.0 en datos.gob.ar para radios censales; el WFS declara NONE",
+  "redistribution_allowed": null,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "La fuente no declara la fecha que representa.",
+  "retrieved_at_utc": "2026-12-25T15:04:07Z",
+  "osm_base": null,
+  "source_crs": 3857,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 33,
+  "retrieved_count": 33,
+  "counts": {
+    "read": 33,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 33,
+    "in_aoi": 26,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "complete",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/indec_gobiernos_locales/20261225T150407Z",
+  "raw_sha256": {
+    "page_000.json": "2f99f36b7043e9d7318035f014efe93aba7b8565bfd29def8c5e86b8326a64fd"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "Hay territorio sin gobierno local: la ausencia no es un hueco de la capa.",
+  "supersedes": null,
+  "content_sha256": "f6e9f8ea780fc5a86252ae944c57fa3fa8aa0b6356c19fcd350c0b7d8827729f",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 246130,
+    "sha256": "751b8aa0d7fe76c3906365d4f2f66b919ee35fad1c83615f6b88e1d015406e7e"
+  }
+}

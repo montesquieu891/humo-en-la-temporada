@@ -1,0 +1,32 @@
+{
+  "layer_version_id": "cobertura_argentina@2026-12-25#78e3025e",
+  "layer_key": "cobertura_argentina",
+  "theme": "cobertura",
+  "role": "derivada",
+  "schema": "territorial",
+  "derived_from": [
+    "indec_departamentos@2026-12-25#eabe16f8"
+  ],
+  "license_status": "ambiguous",
+  "license_text": "CC BY 4.0 en datos.gob.ar para radios censales; el WFS declara NONE",
+  "retrieved_at_utc": "2026-12-25T15:04:07Z",
+  "stored_crs": 4326,
+  "counts": {
+    "rows": 1
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "normalizer_version": "1.0.0",
+  "notes": "Unión de departamentos del INDEC recortada al área ampliada.",
+  "supersedes": null,
+  "content_sha256": "78e3025e0050026d020fe1e6f3425a19ab354df37f9cff4a818d46ec433df568",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 255970,
+    "sha256": "4fb19cd45ae178d9ae186213c2f424c380f8e81e3e68f54cbf00234b423d9e6d"
+  }
+}

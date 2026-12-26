@@ -62,6 +62,7 @@ def compare_with_legacy(
             "total_event_records": len(new_events),
             "canonical_non_merged_events": len(non_merged),
             "merged_child_events_preserved_in_lineage": merged_count,
+            "reading_note": "probable/suspected are thermal codes, not fires found: see humo_platform/engine/product_text.py",
             "events_by_evidence_tier": tier_counts,
             "recovered_probable_or_suspected_wildfires_lt50_detections": len(recovered_wildfires_lt50),
             "volcanic_or_persistent_source_events": len(static_isolated),

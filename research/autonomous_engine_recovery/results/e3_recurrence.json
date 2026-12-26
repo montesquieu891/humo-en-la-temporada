@@ -1,0 +1,339 @@
+{
+ "sweep_dev": {
+  "3": {
+   "k": 0,
+   "n": 54,
+   "p": 0.0,
+   "ci": [
+    0,
+    0.0664
+   ]
+  },
+  "4": {
+   "k": 0,
+   "n": 54,
+   "p": 0.0,
+   "ci": [
+    0,
+    0.0664
+   ]
+  },
+  "6": {
+   "k": 0,
+   "n": 54,
+   "p": 0.0,
+   "ci": [
+    0,
+    0.0664
+   ]
+  },
+  "9": {
+   "k": 0,
+   "n": 54,
+   "p": 0.0,
+   "ci": [
+    0,
+    0.0664
+   ]
+  }
+ },
+ "selected_K": 3,
+ "test_reference_fires_flagged": {
+  "k": 0,
+  "n": 30,
+  "p": 0.0,
+  "ci": [
+   0,
+   0.1135
+  ]
+ },
+ "other_events_flagged": {
+  "DEV": {
+   "k": 15,
+   "n": 166,
+   "p": 0.0904,
+   "ci": [
+    0.0555,
+    0.1437
+   ]
+  },
+  "TEST": {
+   "k": 37,
+   "n": 143,
+   "p": 0.2587,
+   "ci": [
+    0.1939,
+    0.3362
+   ]
+  }
+ },
+ "firms_type_static_or_volcano": {
+  "reference_fires": {
+   "k": 0,
+   "n": 84,
+   "p": 0.0,
+   "ci": [
+    0,
+    0.0437
+   ]
+  },
+  "all_events": {
+   "k": 225,
+   "n": 1922,
+   "p": 0.1171,
+   "ci": [
+    0.1035,
+    0.1322
+   ]
+  },
+  "recurrent_events_with_type": {
+   "k": 219,
+   "n": 416,
+   "p": 0.5264,
+   "ci": [
+    0.4784,
+    0.574
+   ]
+  },
+  "typed_events_that_are_recurrent": {
+   "k": 219,
+   "n": 225,
+   "p": 0.9733,
+   "ci": [
+    0.9431,
+    0.9877
+   ]
+  }
+ },
+ "volcano_catalogue_vs_recurrent": {
+  "k": 206,
+  "n": 416,
+  "p": 0.4952,
+  "ci": [
+   0.4474,
+   0.5431
+  ]
+ },
+ "recurrent_places": [
+  {
+   "lat": -39.4196,
+   "lon": -71.9414,
+   "months": 100,
+   "years": 11,
+   "n": 741,
+   "firms_nonveg_share": 0.72,
+   "frp_median": 2.8,
+   "volcano": "Volcán Villarrica"
+  },
+  {
+   "lat": -40.5213,
+   "lon": -72.1475,
+   "months": 36,
+   "years": 5,
+   "n": 447,
+   "firms_nonveg_share": 0.74,
+   "frp_median": 3.6,
+   "volcano": null
+  },
+  {
+   "lat": -41.1721,
+   "lon": -71.3539,
+   "months": 32,
+   "years": 9,
+   "n": 67,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 2.0,
+   "volcano": null
+  },
+  {
+   "lat": -38.9121,
+   "lon": -72.3844,
+   "months": 11,
+   "years": 8,
+   "n": 23,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 7.2,
+   "volcano": null
+  },
+  {
+   "lat": -41.1607,
+   "lon": -71.3191,
+   "months": 10,
+   "years": 7,
+   "n": 12,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 4.2,
+   "volcano": null
+  },
+  {
+   "lat": -38.9055,
+   "lon": -72.351,
+   "months": 10,
+   "years": 7,
+   "n": 17,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 4.7,
+   "volcano": null
+  },
+  {
+   "lat": -38.9667,
+   "lon": -72.3423,
+   "months": 10,
+   "years": 8,
+   "n": 18,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 13.4,
+   "volcano": null
+  },
+  {
+   "lat": -38.9329,
+   "lon": -72.2822,
+   "months": 10,
+   "years": 7,
+   "n": 16,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 8.4,
+   "volcano": null
+  },
+  {
+   "lat": -39.1381,
+   "lon": -72.325,
+   "months": 9,
+   "years": 8,
+   "n": 16,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 5.6,
+   "volcano": null
+  },
+  {
+   "lat": -39.119,
+   "lon": -72.3862,
+   "months": 8,
+   "years": 8,
+   "n": 11,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 5.2,
+   "volcano": null
+  },
+  {
+   "lat": -39.0335,
+   "lon": -72.2523,
+   "months": 8,
+   "years": 8,
+   "n": 26,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 18.0,
+   "volcano": null
+  },
+  {
+   "lat": -38.9575,
+   "lon": -72.3761,
+   "months": 8,
+   "years": 8,
+   "n": 14,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 10.4,
+   "volcano": null
+  },
+  {
+   "lat": -39.1555,
+   "lon": -72.372,
+   "months": 7,
+   "years": 6,
+   "n": 12,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 13.9,
+   "volcano": null
+  },
+  {
+   "lat": -38.9346,
+   "lon": -72.1919,
+   "months": 7,
+   "years": 6,
+   "n": 8,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 10.4,
+   "volcano": null
+  },
+  {
+   "lat": -38.9767,
+   "lon": -72.3051,
+   "months": 7,
+   "years": 6,
+   "n": 12,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 7.3,
+   "volcano": null
+  },
+  {
+   "lat": -38.932,
+   "lon": -72.0962,
+   "months": 7,
+   "years": 7,
+   "n": 10,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 10.6,
+   "volcano": null
+  },
+  {
+   "lat": -38.916,
+   "lon": -72.2255,
+   "months": 6,
+   "years": 6,
+   "n": 13,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 12.0,
+   "volcano": null
+  },
+  {
+   "lat": -38.9587,
+   "lon": -71.972,
+   "months": 6,
+   "years": 5,
+   "n": 13,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 16.5,
+   "volcano": null
+  },
+  {
+   "lat": -39.04,
+   "lon": -72.3224,
+   "months": 6,
+   "years": 5,
+   "n": 7,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 5.9,
+   "volcano": null
+  },
+  {
+   "lat": -38.9685,
+   "lon": -72.2503,
+   "months": 6,
+   "years": 3,
+   "n": 16,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 5.8,
+   "volcano": null
+  },
+  {
+   "lat": -40.1314,
+   "lon": -71.214,
+   "months": 6,
+   "years": 5,
+   "n": 8,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 2.9,
+   "volcano": null
+  },
+  {
+   "lat": -39.1021,
+   "lon": -72.3359,
+   "months": 6,
+   "years": 6,
+   "n": 12,
+   "firms_nonveg_share": 0.0,
+   "frp_median": 5.9,
+   "volcano": null
+  }
+ ]
+}
