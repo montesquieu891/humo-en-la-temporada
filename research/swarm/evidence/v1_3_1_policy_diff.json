@@ -1,0 +1,11 @@
+{
+  "events_compared": 78,
+  "records_total": 220,
+  "csv_mismatches_under_v1_3_1": [],
+  "changed_count_with_event_window": 0,
+  "changed_events_with_event_window": [],
+  "changed_count_with_zero_radius": 0,
+  "changed_events_with_zero_radius": [],
+  "changed_count_without_event_window": 0,
+  "changed_events_without_event_window": []
+}

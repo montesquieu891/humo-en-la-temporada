@@ -1,0 +1,522 @@
+{
+ "layers": {
+  "ambiente_areas_protegidas": {
+   "version": "ambiente_areas_protegidas@2026-12-25#8b6ee7d4",
+   "rows": 5,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -72.18,
+    -43.181,
+    -71.031,
+    -39.111
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": null,
+   "reference_date": null
+  },
+  "ign_area_protegida": {
+   "version": "ign_area_protegida@2026-12-25#950447ae",
+   "rows": 23,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -72.189,
+    -43.925,
+    -70.415,
+    -39.111
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "indec_departamentos": {
+   "version": "indec_departamentos@2026-12-25#eabe16f8",
+   "rows": 13,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 3857,
+   "bounds": [
+    -72.188,
+    -43.94,
+    -68.013,
+    -38.721
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": null,
+   "reference_date": null
+  },
+  "indec_gobiernos_locales": {
+   "version": "indec_gobiernos_locales@2026-12-25#f6e9f8ea",
+   "rows": 33,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 3857,
+   "bounds": [
+    -71.884,
+    -43.631,
+    -69.596,
+    -39.188
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": null,
+   "reference_date": null
+  },
+  "ign_provincia": {
+   "version": "ign_provincia@2026-12-25#1c8f3e92",
+   "rows": 3,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -72.189,
+    -46.0,
+    -62.79,
+    -36.11
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "ign_departamento": {
+   "version": "ign_departamento@2026-12-25#68884028",
+   "rows": 13,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -72.189,
+    -43.95,
+    -68.008,
+    -38.721
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "ign_municipio": {
+   "version": "ign_municipio@2026-12-25#d92bdefc",
+   "rows": 26,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -71.861,
+    -43.632,
+    -70.229,
+    -39.188
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "indec_localidades": {
+   "version": "indec_localidades@2026-12-25#92e8ad46",
+   "rows": 58,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 3857,
+   "bounds": [
+    -71.713,
+    -43.593,
+    -70.248,
+    -39.217
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": null,
+   "reference_date": null
+  },
+  "ign_localidad_bahra": {
+   "version": "ign_localidad_bahra@2026-12-25#a143ab58",
+   "rows": 46,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -71.642,
+    -43.539,
+    -70.269,
+    -39.238
+   ],
+   "beyond_requested_area": false,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "ign_vial_nacional": {
+   "version": "ign_vial_nacional@2026-12-25#6466305a",
+   "rows": 113,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -71.944,
+    -44.047,
+    -65.497,
+    -38.905
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "ign_vial_provincial": {
+   "version": "ign_vial_provincial@2026-12-25#ed616992",
+   "rows": 245,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -71.781,
+    -43.889,
+    -68.98,
+    -38.989
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "ign_vial_terciaria": {
+   "version": "ign_vial_terciaria@2026-12-25#f627e6e7",
+   "rows": 3636,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -72.0,
+    -43.805,
+    -70.13,
+    -39.19
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "osm_rutas": {
+   "version": "osm_rutas@2026-12-25#027fadea",
+   "rows": 38127,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -72.917,
+    -43.861,
+    -69.052,
+    -39.09
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "clear",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "energia_at_lineas": {
+   "version": "energia_at_lineas@2026-12-25#abef5aca",
+   "rows": 9,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -71.629,
+    -43.224,
+    -65.102,
+    -40.067
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "clear",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "energia_at_lineas_b": {
+   "version": "energia_at_lineas_b@2026-12-25#525a9219",
+   "rows": 10,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -71.63,
+    -43.224,
+    -65.103,
+    -40.164
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "clear",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "ign_lineas_energia": {
+   "version": "ign_lineas_energia@2026-12-25#e9faf3db",
+   "rows": 1781,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": 4326,
+   "bounds": [
+    -71.687,
+    -43.224,
+    -65.103,
+    -39.217
+   ],
+   "beyond_requested_area": true,
+   "repaired": 0,
+   "license": "ambiguous",
+   "redistribution_allowed": true,
+   "reference_date": null
+  },
+  "cobertura_argentina": {
+   "version": "cobertura_argentina@2026-12-25#78e3025e",
+   "rows": 1,
+   "rows_match": true,
+   "file_hash_ok": true,
+   "content_hash_ok": true,
+   "manifest_same_as_repo": true,
+   "all_valid": true,
+   "crs": 4326,
+   "source_crs": null,
+   "bounds": [
+    -72.188,
+    -43.58,
+    -70.25,
+    -39.22
+   ],
+   "beyond_requested_area": false,
+   "repaired": null,
+   "license": "ambiguous",
+   "redistribution_allowed": null,
+   "reference_date": null
+  }
+ },
+ "tessellation": {
+  "indec_departamentos": {
+   "overlap_pairs": 15,
+   "overlap_km2": 0.8358,
+   "worst": [
+    [
+     0.2366,
+     "Pilcaniyeu",
+     "Ñorquinco"
+    ],
+    [
+     0.1962,
+     "Futaleufú",
+     "Cushamen"
+    ],
+    [
+     0.1556,
+     "Collón Curá",
+     "Catán Lil"
+    ]
+   ],
+   "internal_gaps": 0,
+   "internal_gap_km2": 0,
+   "outside_coverage_km2": 0.0,
+   "coverage_not_filled_km2": 0.0
+  },
+  "ign_departamento": {
+   "overlap_pairs": 16,
+   "overlap_km2": 1.3425,
+   "worst": [
+    [
+     0.7805,
+     "Catán Lil",
+     "Collón Curá"
+    ],
+    [
+     0.2231,
+     "Cushamen",
+     "Ñorquinco"
+    ],
+    [
+     0.1621,
+     "Cushamen",
+     "Futaleufú"
+    ]
+   ],
+   "internal_gaps": 39,
+   "internal_gap_km2": 0.0316,
+   "outside_coverage_km2": 17.09,
+   "coverage_not_filled_km2": 9.54
+  },
+  "ign_provincia": {
+   "overlap_pairs": 2,
+   "overlap_km2": 0.3116,
+   "worst": [
+    [
+     0.3112,
+     "Río Negro",
+     "Chubut"
+    ],
+    [
+     0.0004,
+     "Río Negro",
+     "Neuquén"
+    ]
+   ],
+   "internal_gaps": 2,
+   "internal_gap_km2": 0.0,
+   "outside_coverage_km2": 17.1,
+   "coverage_not_filled_km2": 9.53
+  },
+  "indec_gobiernos_locales": {
+   "overlap_pairs": 14,
+   "overlap_km2": 0.2838,
+   "worst": [
+    [
+     0.1104,
+     "Comisión de Fomento Paso Flores",
+     "Municipio Comallo"
+    ],
+    [
+     0.1008,
+     "Municipio El Maitén",
+     "Municipio Epuyén"
+    ],
+    [
+     0.0204,
+     "Municipio El Bolson",
+     "Comisión de Fomento El Manso"
+    ]
+   ],
+   "internal_gaps": 15,
+   "internal_gap_km2": 16.1519,
+   "outside_coverage_km2": 6.53,
+   "coverage_not_filled_km2": 45037.4
+  },
+  "ign_municipio": {
+   "overlap_pairs": 8,
+   "overlap_km2": 0.1175,
+   "worst": [
+    [
+     0.0424,
+     "Trevelin",
+     "Esquel"
+    ],
+    [
+     0.0392,
+     "El Maitén",
+     "El Bolsón"
+    ],
+    [
+     0.0131,
+     "Lago Puelo",
+     "El Bolsón"
+    ]
+   ],
+   "internal_gaps": 1,
+   "internal_gap_km2": 159.5611,
+   "outside_coverage_km2": 2.05,
+   "coverage_not_filled_km2": 50074.72
+  },
+  "indec_localidades": {
+   "overlap_pairs": 2,
+   "overlap_km2": 0.0001,
+   "worst": [
+    [
+     0.0001,
+     "Dina Huapi",
+     "San Carlos de Bariloche"
+    ],
+    [
+     0.0,
+     "El Bolsón",
+     "Lago Puelo"
+    ]
+   ],
+   "internal_gaps": 0,
+   "internal_gap_km2": 0,
+   "outside_coverage_km2": 0.0,
+   "coverage_not_filled_km2": 63687.84
+  }
+ },
+ "argentina_indec_minus_ign_km2": 9.53,
+ "argentina_ign_minus_indec_km2": 17.1
+}

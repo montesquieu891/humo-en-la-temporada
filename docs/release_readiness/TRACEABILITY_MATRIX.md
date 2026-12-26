@@ -1,0 +1,19 @@
+# HUMO — Matriz de Trazabilidad (`swarm/release-readiness`)
+
+| Área / Requisito | Código / Ubicación | Tests que lo verifican | Última Ejecución | Estado |
+|---|---|---|---|---|
+| **Tolerancia espacial documental (`EP-01`)** | `humo_platform/engine/evidence_policy.py` (`MAX_LOCALITY_OFFSET_KM=15.0`, `MAX_STANDALONE_SPATIAL_KM=25.0`), `classifier.py` | `tests/test_evidence_audit_fixes.py`, `tests/redteam/test_independent_integration_redteam.py::test_ir07_*` | Local + Clean (`0 failed`) | `VERIFIED` |
+| **Ventanas temporales y evidencia tardía (`EP-02`, `EP-03`)** | `humo_platform/engine/evidence_policy.py` (`_check_temporal_consistency`) | `tests/test_evidence_audit_fixes.py`, `tests/test_v1_3_1_evidence_policy.py`, `test_ir06_*` | Local + Clean (`0 failed`) | `VERIFIED` |
+| **Coherencia hipótesis–etiqueta (`EP-04`)** | `humo_platform/engine/evidence_policy.py:145-155` | `tests/test_evidence_audit_fixes.py`, `tests/test_v1_3_1_evidence_policy.py`, `test_ir08_*` | Local + Clean (`0 failed`) | `VERIFIED` |
+| **Cadenas transitivas y ciclos de reemplazo (`EP-05`)** | `humo_platform/engine/evidence_policy.py:173-195` | `tests/test_evidence_audit_fixes.py`, `test_ir09_*` | Local + Clean (`0 failed`) | `VERIFIED` |
+| **Herencia documental en fusiones (`RT-01`, `EP-06`)** | `humo_platform/models/evidence_family.py`, `associator.py`, `repository.py` | `tests/test_data_rt01_rt02_repository.py`, `tests/test_perf_associator_equivalence_and_rt.py`, `test_ir01_*`, `test_ir02_*` | Local + Clean (`0 failed`) | `VERIFIED` |
+| **Rechazo de división y atomicidad de ingesta (`RT-02`, `EP-07`)** | `humo_platform/engine/associator.py` (`EventSplitCollisionError`), `repository.py` (`ReconciliationIntegrityError`), `pipeline.py` | `tests/test_data_rt01_rt02_repository.py`, `tests/test_perf_associator_equivalence_and_rt.py`, `test_ir03_*` | Local + Clean (`0 failed`) | `VERIFIED` |
+| **Compatibilidad sobre 78 eventos (`v1.3.1` vs `v1.3.3`)** | `research/swarm/evidence/compare_v1_3_1_78_events.py`, `v1_3_1_policy_diff.json` | Verificación directa (`0/78` cambios) | Ejecutado en Frente B | `VERIFIED` |
+| **Madurez de motor de procedencia (`EP-08`)** | `humo_platform/evidence/engine.py` | `tests/test_evidence_audit_fixes.py`, `tests/test_evidence_provenance.py` | Local + Clean (`0 failed`) | `VERIFIED` |
+| **Capas territoriales Phase 4.1 (`RR-C01`, `RR-D04`)** | `humo_platform/territory/{sources,checks,normalize}.py`, `tests/test_territory.py` | `tests/test_territory.py` (17/17), `tests/test_geospatial_audit.py` (40/40 controles) | Local (`HUMO_TERRITORY_DATA`) | `VERIFIED` |
+| **Geometría, CRS, Haversine y GeoParquet (`RR-D01..D05`)** | `humo_platform/engine/geo.py`, `humo_platform/storage/geoparquet.py` | `tests/test_geo_envelope.py` (21/21), `tests/test_geospatial_audit.py` (21/21), `test_ir10_*` | Local (`HUMO_TERRITORY_DATA`) | `VERIFIED` |
+| **Paridad ORM vs SQL y migraciones (`RR-C03`)** | `humo_platform/models/orm.py`, `migrations/001..004` | `tests/test_migrations_parity.py` (3/3), `test_ir10_*` | Local + Clean (`0 failed`) | `VERIFIED` |
+| **PostGIS runtime y constraints SQL (`RR-C02`, `RR-C05`)** | `.github/workflows/ci.yml` Job 2, `tests/test_v1_3_1_evidence_policy.py` | 9 tests `@PG` | Omitido localmente (Docker detenido) | `BLOCKED` (local) |
+| **Integridad de repositorio y barrera (`RT-18`)** | `scripts/check_repo.py`, `scripts/reserved.py`, `tests/conftest.py` | `tests/test_ops_barrier.py`, `tests/test_ops_repo_check.py`, `tests/redteam/test_redteam_rt01_to_rt20.py` | `repository check: ok` | `VERIFIED` |
+| **Separación arquitectónica y 0 ciclos** | `docs/architecture/measure.py`, `tests/test_module_contracts.py` | `tests/test_module_contracts.py` (23/23) | `cycles: []` | `VERIFIED` |
+| **Validación prospectiva (64 eventos reservados)** | Archivos bajo `RESERVED` en `scripts/reserved.py` | 4 tests en `RESERVED_TESTS` | No ejecutado (regla de integridad) | `NOT VERIFIED` |

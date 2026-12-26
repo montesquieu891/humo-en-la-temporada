@@ -1,0 +1,35 @@
+{
+ "events": 1922,
+ "default_sha256_base": "2a16cfbce7055234f4790644f467252b65fb167a7eac9c5d9f00dc713fc55abb",
+ "default_sha256_now": "2a16cfbce7055234f4790644f467252b65fb167a7eac9c5d9f00dc713fc55abb",
+ "default_unchanged": true,
+ "legacy_volcanic_label": 256,
+ "decided_by_proximity_only": 35,
+ "of_them_without_any_static_type": 22,
+ "proximity_only_by_volcano": {
+  "Volcán Villarrica": 35
+ },
+ "proximity_only_site_history": {
+  "recurrent": 30,
+  "insufficient_history": 5
+ },
+ "proximity_only_detections_per_event": {
+  "min": 1.0,
+  "50%": 2.0,
+  "max": 174.0
+ },
+ "new_label_of_proximity_only": {
+  "thermal_detection": 16,
+  "unclassified": 8,
+  "suspected_wildfire": 6,
+  "probable_wildfire": 5
+ },
+ "of_them_keep_a_proximity_flag": 35,
+ "all_label_changes": {
+  "unclassified -> probable_wildfire": 1,
+  "volcanic_or_persistent_source -> probable_wildfire": 5,
+  "volcanic_or_persistent_source -> suspected_wildfire": 6,
+  "volcanic_or_persistent_source -> thermal_detection": 16,
+  "volcanic_or_persistent_source -> unclassified": 8
+ }
+}

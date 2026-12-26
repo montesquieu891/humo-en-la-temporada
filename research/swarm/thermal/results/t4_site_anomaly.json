@@ -1,0 +1,433 @@
+{
+ "dry": false,
+ "status": "already-inspected development data, not validation",
+ "groups": {
+  "CHILE_DEV_to_2016": {
+   "events": 912,
+   "reference": 50,
+   "units": 93,
+   "units_with_reference": 13,
+   "rules": {
+    "exceeds_past_max": {
+     "alarm": [
+      173,
+      862,
+      0.201
+     ],
+     "alarm_ci": [
+      0.1172,
+      0.2602
+     ],
+     "hit": [
+      27,
+      50
+     ],
+     "hit_ci": [
+      0.3061,
+      0.8571
+     ]
+    },
+    "beyond_1km": {
+     "alarm": [
+      54,
+      862,
+      0.063
+     ],
+     "alarm_ci": [
+      0.0367,
+      0.0844
+     ],
+     "hit": [
+      19,
+      50
+     ],
+     "hit_ci": [
+      0.2895,
+      0.6316
+     ]
+    },
+    "count_ge_10": {
+     "alarm": [
+      153,
+      862,
+      0.177
+     ],
+     "alarm_ci": [
+      0.1066,
+      0.3038
+     ],
+     "hit": [
+      30,
+      50
+     ],
+     "hit_ci": [
+      0.4615,
+      0.7333
+     ]
+    }
+   },
+   "auc": {
+    "past_max_ratio": 0.769,
+    "raw_count": 0.808,
+    "beyond_km": 0.83
+   },
+   "auc_diff_beyond_minus": {
+    "past_max_ratio": {
+     "value": 0.061,
+     "unit": [
+      -0.0705,
+      0.1104
+     ],
+     "year": [
+      -0.0231,
+      0.0832
+     ],
+     "used": "unit",
+     "ci": [
+      -0.0705,
+      0.1104
+     ]
+    },
+    "raw_count": {
+     "value": 0.022,
+     "unit": [
+      -0.0711,
+      0.2264
+     ],
+     "year": [
+      0.0019,
+      0.1069
+     ],
+     "used": "unit",
+     "ci": [
+      -0.0711,
+      0.2264
+     ]
+    }
+   }
+  },
+  "CHILE_2017_2018": {
+   "events": 659,
+   "reference": 32,
+   "units": 70,
+   "units_with_reference": 4,
+   "rules": {
+    "exceeds_past_max": {
+     "alarm": [
+      141,
+      627,
+      0.225
+     ],
+     "alarm_ci": [
+      0.1284,
+      0.2857
+     ],
+     "hit": [
+      16,
+      32
+     ],
+     "hit_ci": [
+      0.0,
+      0.75
+     ]
+    },
+    "beyond_1km": {
+     "alarm": [
+      31,
+      627,
+      0.049
+     ],
+     "alarm_ci": [
+      0.0277,
+      0.0641
+     ],
+     "hit": [
+      7,
+      32
+     ],
+     "hit_ci": [
+      0.0,
+      0.3333
+     ]
+    },
+    "count_ge_10": {
+     "alarm": [
+      89,
+      627,
+      0.142
+     ],
+     "alarm_ci": [
+      0.1055,
+      0.1653
+     ],
+     "hit": [
+      17,
+      32
+     ],
+     "hit_ci": [
+      0.45,
+      0.75
+     ]
+    }
+   },
+   "auc": {
+    "past_max_ratio": 0.68,
+    "raw_count": 0.805,
+    "beyond_km": 0.745
+   },
+   "auc_diff_beyond_minus": {
+    "past_max_ratio": {
+     "value": 0.065,
+     "unit": [
+      -0.0992,
+      0.2129
+     ],
+     "year": null,
+     "used": "unit",
+     "ci": [
+      -0.0992,
+      0.2129
+     ]
+    },
+    "raw_count": {
+     "value": -0.06,
+     "unit": [
+      -0.1559,
+      0.1367
+     ],
+     "year": null,
+     "used": "unit",
+     "ci": [
+      -0.1559,
+      0.1367
+     ]
+    }
+   }
+  },
+  "ARG_DEV_to_2016": {
+   "events": 154,
+   "reference": 0,
+   "units": 15,
+   "units_with_reference": 0,
+   "rules": {
+    "exceeds_past_max": {
+     "alarm": [
+      11,
+      154,
+      0.071
+     ],
+     "alarm_ci": [
+      0.0288,
+      0.25
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    },
+    "beyond_1km": {
+     "alarm": [
+      4,
+      154,
+      0.026
+     ],
+     "alarm_ci": [
+      0.0,
+      0.0789
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    },
+    "count_ge_10": {
+     "alarm": [
+      22,
+      154,
+      0.143
+     ],
+     "alarm_ci": [
+      0.0455,
+      0.2085
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    }
+   }
+  },
+  "ARG_2017_2022": {
+   "events": 240,
+   "reference": 0,
+   "units": 16,
+   "units_with_reference": 0,
+   "rules": {
+    "exceeds_past_max": {
+     "alarm": [
+      24,
+      240,
+      0.1
+     ],
+     "alarm_ci": [
+      0.0286,
+      0.3929
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    },
+    "beyond_1km": {
+     "alarm": [
+      5,
+      240,
+      0.021
+     ],
+     "alarm_ci": [
+      0.0,
+      0.0921
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    },
+    "count_ge_10": {
+     "alarm": [
+      23,
+      240,
+      0.096
+     ],
+     "alarm_ci": [
+      0.0,
+      0.226
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    }
+   }
+  },
+  "ARG_2017_2022_not_FIRMS_static": {
+   "events": 100,
+   "reference": 0,
+   "units": 16,
+   "units_with_reference": 0,
+   "rules": {
+    "exceeds_past_max": {
+     "alarm": [
+      24,
+      100,
+      0.24
+     ],
+     "alarm_ci": [
+      0.123,
+      0.4211
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    },
+    "beyond_1km": {
+     "alarm": [
+      5,
+      100,
+      0.05
+     ],
+     "alarm_ci": [
+      0.0,
+      0.1045
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    },
+    "count_ge_10": {
+     "alarm": [
+      11,
+      100,
+      0.11
+     ],
+     "alarm_ci": [
+      0.0,
+      0.2427
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    }
+   }
+  },
+  "ARG_2017_2022_study_area": {
+   "events": 37,
+   "reference": 0,
+   "units": 4,
+   "units_with_reference": 0,
+   "rules": {
+    "exceeds_past_max": {
+     "alarm": [
+      5,
+      37,
+      0.135
+     ],
+     "alarm_ci": [
+      0.0455,
+      0.2046
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    },
+    "beyond_1km": {
+     "alarm": [
+      0,
+      37,
+      0.0
+     ],
+     "alarm_ci": [
+      0.0,
+      0.0
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    },
+    "count_ge_10": {
+     "alarm": [
+      0,
+      37,
+      0.0
+     ],
+     "alarm_ci": [
+      0.0,
+      0.0
+     ],
+     "hit": [
+      0,
+      0
+     ],
+     "hit_ci": null
+    }
+   }
+  }
+ },
+ "ADOPT": false
+}
