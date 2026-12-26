@@ -1,5 +1,7 @@
 # Arquitectura propuesta
 
+> **Sin validación científica independiente.** Son resultados de desarrollo, obtenidos por quien construyó el prototipo, con datos de 2012 a 2022. La auditoría independiente de Phase 1.3 sigue en **FAIL** y la de esta investigación no se hizo. No usar estas cifras como desempeño de HUMO.
+
 **Una frase:** HUMO deja de poner una etiqueta por evento y pasa a contestar cinco preguntas por separado, cada una con su evidencia, su incertidumbre y la posibilidad de decir "no sé".
 
 ```

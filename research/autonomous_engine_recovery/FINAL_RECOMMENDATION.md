@@ -1,6 +1,6 @@
 # Recomendación final
 
-**No es una aprobación científica.** Son resultados de desarrollo con datos de 2012 a 2022. El desempeño sobre el catálogo actual lo tiene que medir una instancia independiente.
+> **Sin validación científica independiente.** Son resultados de desarrollo, obtenidos por quien construyó el prototipo, con datos de 2012 a 2022. La auditoría independiente de Phase 1.3 sigue en **FAIL** y la de esta investigación no se hizo. No usar estas cifras como desempeño de HUMO.
 
 ## La recomendación
 

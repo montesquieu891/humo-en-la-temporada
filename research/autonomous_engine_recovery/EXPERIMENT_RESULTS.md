@@ -1,5 +1,7 @@
 # Resultados de los experimentos
 
+> **Sin validación científica independiente.** Son resultados de desarrollo, obtenidos por quien construyó el prototipo, con datos de 2012 a 2022. La auditoría independiente de Phase 1.3 sigue en **FAIL** y la de esta investigación no se hizo. No usar estas cifras como desempeño de HUMO.
+
 Diseño sellado en el commit `b08900b`, antes de cruzar datos. Todo es anterior al 01/07/2023. Los intervalos son del 95 %. Las cifras salen de [results/](results/).
 
 ## Resumen
