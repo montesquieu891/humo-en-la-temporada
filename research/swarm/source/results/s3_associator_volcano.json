@@ -1,0 +1,18 @@
+{
+ "events_with_anchor": 1922,
+ "events_without": 1918,
+ "events_with_anchor_that_change": 6,
+ "events_without_anchor_that_change": 2,
+ "detections_involved": 328,
+ "their_firms_types": {
+  "0": 256,
+  "1": 72
+ },
+ "their_bounds": [
+  -39.43883,
+  -39.39914,
+  -71.99226,
+  -71.89973
+ ],
+ "events_founded_within_2km_of_a_catalogue_volcano_by_a_vegetation_type_detection": 33
+}

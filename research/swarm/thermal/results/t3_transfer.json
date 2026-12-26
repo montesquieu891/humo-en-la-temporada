@@ -1,0 +1,515 @@
+{
+ "dry": false,
+ "status": "already-inspected development data, not validation",
+ "decomposition": {
+  "chile_all": {
+   "n": 9868,
+   "ref": 471,
+   "observed": 0.0477,
+   "expected_frozen": 0.1803,
+   "O/E": 0.265,
+   "logloss": {
+    "frozen": 0.2598,
+    "intercept": 0.1585,
+    "intercept_slope": 0.1575,
+    "isotonic": 0.155
+   },
+   "share_removed_by_intercept": 0.966,
+   "share_added_by_slope": 0.009,
+   "intercept_shift": -1.869,
+   "slope": 0.849
+  },
+  "chile_domain_of_use": {
+   "n": 8256,
+   "ref": 388,
+   "observed": 0.047,
+   "expected_frozen": 0.1673,
+   "O/E": 0.281,
+   "logloss": {
+    "frozen": 0.2387,
+    "intercept": 0.153,
+    "intercept_slope": 0.1528,
+    "isotonic": 0.1506
+   },
+   "share_removed_by_intercept": 0.973,
+   "share_added_by_slope": 0.002,
+   "intercept_shift": -1.732,
+   "slope": 0.93
+  },
+  "slope_ci": {
+   "unit": [
+    0.7269,
+    1.0219
+   ],
+   "year": [
+    0.7192,
+    0.9703
+   ],
+   "used": "unit",
+   "ci": [
+    0.7269,
+    1.0219
+   ]
+  },
+  "intercept_share_ci": {
+   "unit": [
+    0.938,
+    0.974
+   ],
+   "year": [
+    0.9219,
+    0.98
+   ],
+   "used": "year",
+   "ci": [
+    0.9219,
+    0.98
+   ]
+  }
+ },
+ "base_rate_odds_ratio_ARG/CHILE": 5.42,
+ "matching_rule": {
+  "argentina_polygon_rule": {
+   "base_rate": 0.2137,
+   "rate_n>=25": 0.886
+  },
+  "argentina_chile_rule": {
+   "base_rate_mean": 0.1814,
+   "range": [
+    0.173,
+    0.1959
+   ],
+   "rate_n>=25": 0.793
+  },
+  "chile": {
+   "rule": {
+    "base_rate": 0.0477,
+    "rate_n>=25": 0.366,
+    "chance_base_rate(+-1y)": 0.0025,
+    "chance_n>=25": 0.026
+   },
+   "+2km": {
+    "base_rate": 0.0517,
+    "rate_n>=25": 0.369,
+    "chance_base_rate(+-1y)": 0.0077,
+    "chance_n>=25": 0.062
+   },
+   "+5km": {
+    "base_rate": 0.0622,
+    "rate_n>=25": 0.389,
+    "chance_base_rate(+-1y)": 0.0188,
+    "chance_n>=25": 0.113
+   },
+   "+-7d": {
+    "base_rate": 0.0509,
+    "rate_n>=25": 0.373,
+    "chance_base_rate(+-1y)": 0.0066,
+    "chance_n>=25": 0.065
+   },
+   "+2km_+-7d": {
+    "base_rate": 0.0592,
+    "rate_n>=25": 0.382,
+    "chance_base_rate(+-1y)": 0.018,
+    "chance_n>=25": 0.113
+   }
+  }
+ },
+ "density": {
+  "events_within_10km_per_year": {
+   "argentina_p5_p50_p95": [
+    0.1,
+    1.35,
+    7.4
+   ],
+   "chile_p5_p50_p95": [
+    63.28,
+    224.06,
+    309.22
+   ]
+  },
+  "chile_by_quartile": {
+   "Q1": {
+    "n": 2468,
+    "ref": 122,
+    "observed": 0.0494,
+    "expected_frozen": 0.1665,
+    "O/E": 0.297,
+    "rate_n>=25": [
+     36,
+     70
+    ]
+   },
+   "Q2": {
+    "n": 2488,
+    "ref": 91,
+    "observed": 0.0366,
+    "expected_frozen": 0.1693,
+    "O/E": 0.216,
+    "rate_n>=25": [
+     18,
+     56
+    ]
+   },
+   "Q3": {
+    "n": 2455,
+    "ref": 138,
+    "observed": 0.0562,
+    "expected_frozen": 0.1693,
+    "O/E": 0.332,
+    "rate_n>=25": [
+     24,
+     47
+    ]
+   },
+   "Q4": {
+    "n": 2457,
+    "ref": 120,
+    "observed": 0.0488,
+    "expected_frozen": 0.2165,
+    "O/E": 0.226,
+    "rate_n>=25": [
+     34,
+     133
+    ]
+   }
+  },
+  "chile_in_argentine_density_range": {
+   "n": 35,
+   "ref": 4,
+   "observed": 0.1143,
+   "expected_frozen": 0.1323,
+   "O/E": 0.864,
+   "rate_n>=25": [
+    1,
+    1
+   ]
+  },
+  "chile_Mar-May": {
+   "n": 5763,
+   "ref": 137,
+   "observed": 0.0238,
+   "expected_frozen": 0.196,
+   "O/E": 0.121,
+   "rate_n>=25": [
+    30,
+    177
+   ]
+  },
+  "chile_Jun-Feb": {
+   "n": 4105,
+   "ref": 334,
+   "observed": 0.0814,
+   "expected_frozen": 0.1584,
+   "O/E": 0.514,
+   "rate_n>=25": [
+    82,
+    129
+   ]
+  },
+  "chile_argentine_density_and_Jun-Feb": {
+   "n": 25,
+   "ref": 3,
+   "observed": 0.12,
+   "expected_frozen": 0.1048,
+   "O/E": 1.145,
+   "rate_n>=25": [
+    0,
+    0
+   ]
+  },
+  "chile_domain_density_Jun-Feb": {
+   "n": 25,
+   "ref": 3,
+   "observed": 0.12,
+   "expected_frozen": 0.1048,
+   "O/E": 1.145,
+   "rate_n>=25": [
+    0,
+    0
+   ]
+  },
+  "argentina": {
+   "n": 393,
+   "ref": 84,
+   "observed": 0.2137,
+   "expected_frozen": 0.2128,
+   "O/E": 1.004,
+   "rate_n>=25": [
+    31,
+    35
+   ]
+  },
+  "argentina_Mar-May": {
+   "n": 90,
+   "ref": 18,
+   "observed": 0.2,
+   "expected_frozen": 0.2103,
+   "O/E": 0.951,
+   "rate_n>=25": [
+    6,
+    8
+   ]
+  },
+  "adding_density_and_season_to_intercept_slope": {
+   "logloss": 0.1439,
+   "coef_logit_n,log10_density,Mar-May": [
+    0.935,
+    0.009,
+    -1.77
+   ],
+   "note": "in sample"
+  }
+ },
+ "reference_fires_needed": {
+  "chile_as_population": {
+   "truth_p_at_25": 0.232,
+   "base_rate": 0.0477,
+   "m": {
+    "10": {
+     "events_needed_median": 729,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.34,
+      "P(|error at 25|<=0.10)": 0.5,
+      "P(both)": 0.34
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.3,
+      "P(|error at 25|<=0.10)": 0.36,
+      "P(both)": 0.28
+     }
+    },
+    "20": {
+     "events_needed_median": 757,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.45,
+      "P(|error at 25|<=0.10)": 0.62,
+      "P(both)": 0.44
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.41,
+      "P(|error at 25|<=0.10)": 0.49,
+      "P(both)": 0.39
+     }
+    },
+    "30": {
+     "events_needed_median": 900,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.41,
+      "P(|error at 25|<=0.10)": 0.63,
+      "P(both)": 0.4
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.41,
+      "P(|error at 25|<=0.10)": 0.49,
+      "P(both)": 0.37
+     }
+    },
+    "50": {
+     "events_needed_median": 1447,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.41,
+      "P(|error at 25|<=0.10)": 0.64,
+      "P(both)": 0.4
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.41,
+      "P(|error at 25|<=0.10)": 0.52,
+      "P(both)": 0.34
+     }
+    },
+    "75": {
+     "events_needed_median": 1891,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.5,
+      "P(|error at 25|<=0.10)": 0.7,
+      "P(both)": 0.49
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.53,
+      "P(|error at 25|<=0.10)": 0.66,
+      "P(both)": 0.5
+     }
+    },
+    "100": {
+     "events_needed_median": 2438,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.51,
+      "P(|error at 25|<=0.10)": 0.7,
+      "P(both)": 0.5
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.54,
+      "P(|error at 25|<=0.10)": 0.69,
+      "P(both)": 0.52
+     }
+    },
+    "150": {
+     "events_needed_median": 3487,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.65,
+      "P(|error at 25|<=0.10)": 0.81,
+      "P(both)": 0.64
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.68,
+      "P(|error at 25|<=0.10)": 0.81,
+      "P(both)": 0.66
+     }
+    },
+    "200": {
+     "events_needed_median": 4464,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.71,
+      "P(|error at 25|<=0.10)": 0.82,
+      "P(both)": 0.7
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.73,
+      "P(|error at 25|<=0.10)": 0.84,
+      "P(both)": 0.71
+     }
+    },
+    "300": {
+     "events_needed_median": 6746,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.81,
+      "P(|error at 25|<=0.10)": 0.92,
+      "P(both)": 0.8
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.84,
+      "P(|error at 25|<=0.10)": 0.94,
+      "P(both)": 0.83
+     }
+    }
+   },
+   "min_m_intercept": null,
+   "min_m_intercept_slope": null
+  },
+  "argentina_as_population": {
+   "truth_p_at_25": 0.728,
+   "base_rate": 0.2137,
+   "m": {
+    "10": {
+     "events_needed_median": 112,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.53,
+      "P(|error at 25|<=0.10)": 0.57,
+      "P(both)": 0.53
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.52,
+      "P(|error at 25|<=0.10)": 0.76,
+      "P(both)": 0.38
+     }
+    },
+    "20": {
+     "events_needed_median": 121,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.68,
+      "P(|error at 25|<=0.10)": 0.77,
+      "P(both)": 0.65
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.68,
+      "P(|error at 25|<=0.10)": 0.68,
+      "P(both)": 0.52
+     }
+    },
+    "30": {
+     "events_needed_median": 163,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.79,
+      "P(|error at 25|<=0.10)": 0.83,
+      "P(both)": 0.74
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.78,
+      "P(|error at 25|<=0.10)": 0.76,
+      "P(both)": 0.63
+     }
+    },
+    "50": {
+     "events_needed_median": 266,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.87,
+      "P(|error at 25|<=0.10)": 0.88,
+      "P(both)": 0.82
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.87,
+      "P(|error at 25|<=0.10)": 0.84,
+      "P(both)": 0.76
+     }
+    },
+    "75": {
+     "events_needed_median": 389,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.94,
+      "P(|error at 25|<=0.10)": 0.92,
+      "P(both)": 0.9
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.95,
+      "P(|error at 25|<=0.10)": 0.89,
+      "P(both)": 0.86
+     }
+    },
+    "100": {
+     "events_needed_median": 494,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.96,
+      "P(|error at 25|<=0.10)": 0.96,
+      "P(both)": 0.94
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.96,
+      "P(|error at 25|<=0.10)": 0.93,
+      "P(both)": 0.91
+     }
+    },
+    "150": {
+     "events_needed_median": 729,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 0.98,
+      "P(|error at 25|<=0.10)": 0.99,
+      "P(both)": 0.98
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 0.98,
+      "P(|error at 25|<=0.10)": 0.98,
+      "P(both)": 0.97
+     }
+    },
+    "200": {
+     "events_needed_median": 966,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 1.0,
+      "P(|error at 25|<=0.10)": 0.99,
+      "P(both)": 0.99
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 1.0,
+      "P(|error at 25|<=0.10)": 1.0,
+      "P(both)": 0.99
+     }
+    },
+    "300": {
+     "events_needed_median": 1428,
+     "intercept": {
+      "P(O/E in 0.8-1.25)": 1.0,
+      "P(|error at 25|<=0.10)": 1.0,
+      "P(both)": 1.0
+     },
+     "intercept_slope": {
+      "P(O/E in 0.8-1.25)": 1.0,
+      "P(|error at 25|<=0.10)": 1.0,
+      "P(both)": 1.0
+     }
+    }
+   },
+   "min_m_intercept": 75,
+   "min_m_intercept_slope": 100
+  }
+ }
+}
