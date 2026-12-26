@@ -1,5 +1,7 @@
 # Investigación y referencias
 
+> **Sin validación científica independiente.** Son resultados de desarrollo, obtenidos por quien construyó el prototipo, con datos de 2012 a 2022. La auditoría independiente de Phase 1.3 sigue en **FAIL** y la de esta investigación no se hizo. No usar estas cifras como desempeño de HUMO.
+
 Se distingue: **[M]** medido en esta investigación, **[L]** leído en la fuente o en su resumen, **[G]** conocimiento general no verificado acá.
 
 ## 1. Referencias independientes encontradas

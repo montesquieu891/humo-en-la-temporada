@@ -1,5 +1,7 @@
 # Comparación de algoritmos
 
+> **Sin validación científica independiente.** Son resultados de desarrollo, obtenidos por quien construyó el prototipo, con datos de 2012 a 2022. La auditoría independiente de Phase 1.3 sigue en **FAIL** y la de esta investigación no se hizo. No usar estas cifras como desempeño de HUMO.
+
 Datos: 2012–2022, VIIRS S-NPP, contra perímetros Landsat independientes ([diseño](EXPERIMENT_DESIGN.md)). Los parámetros se eligieron en DEV (2012–2016). TEST es 2017–2022.
 
 ## 1. Asociación de detecciones en eventos

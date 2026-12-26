@@ -10,6 +10,7 @@ from pathlib import Path
 import geopandas as gpd
 import numpy as np
 import pandas as pd
+import pytest
 from hypothesis import given, settings as hyp_settings, strategies as st
 from pyproj import Transformer
 from shapely import transform as shapely_transform, wkt as shapely_wkt
@@ -65,6 +66,8 @@ def _det(
 
 # 1 & 2. Villarrica NRT and SP coherence (AUD-001)
 def test_villarrica_nrt_and_sp_both_volcanic_never_confirmed_wildfire():
+    if not Path("data/raw/firms_crudo_sp_norte2.csv").exists():
+        pytest.skip("data/raw/firms_crudo_sp_norte2.csv is not in Git: restore it with src/respaldo_datos.py (docs/platform/OPERATIONS.md)")
     df_vil = pd.read_csv("data/raw/firms_crudo_sp_norte2.csv")
     vil_raw = df_vil[df_vil["type"] == 1].head(10).copy()
 
@@ -262,6 +265,8 @@ def test_modis_confidence_and_viirs_nadir_footprint_accuracy():
 # 12 & 13. Real multisensor pilot CSVs + deterministic content_sha256 & zero snapshot bloat (AUD-011)
 def test_multisensor_pilot_and_deterministic_content_sha256(tmp_path: Path):
     pilot_files = sorted(glob.glob("data/platform/raw/multisensor_pilot_2025/*.csv"))
+    if not pilot_files:
+        pytest.skip("multisensor_pilot_2025 is not in Git: restore it with src/respaldo_datos.py (docs/platform/OPERATIONS.md)")
     assert len(pilot_files) == 4
     recs = []
     for p in pilot_files:

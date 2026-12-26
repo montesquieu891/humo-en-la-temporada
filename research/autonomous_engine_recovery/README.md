@@ -1,5 +1,7 @@
 # Laboratorio de recuperación del motor
 
+> **Sin validación científica independiente.** Son resultados de desarrollo, obtenidos por quien construyó el prototipo, con datos de 2012 a 2022. La auditoría independiente de Phase 1.3 sigue en **FAIL** y la de esta investigación no se hizo. No usar estas cifras como desempeño de HUMO.
+
 Investigación aislada: no importa ni modifica producción más que para **medirla**. Empezar por [FINAL_RECOMMENDATION.md](FINAL_RECOMMENDATION.md).
 
 | Documento | Contenido |

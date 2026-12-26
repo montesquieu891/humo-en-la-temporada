@@ -1,5 +1,7 @@
 # Evaluación de fuentes
 
+> **Sin validación científica independiente.** Son resultados de desarrollo, obtenidos por quien construyó el prototipo, con datos de 2012 a 2022. La auditoría independiente de Phase 1.3 sigue en **FAIL** y la de esta investigación no se hizo. No usar estas cifras como desempeño de HUMO.
+
 "Utilidad" responde a los experimentos cuando dice **[M]** (medido). Latencias y resoluciones son las nominales de cada producto, no medidas acá.
 
 ## 1. Decisión por fuente

@@ -1,5 +1,7 @@
 # Auditoría del estado actual (motor v1.3.1)
 
+> **Sin validación científica independiente.** Son resultados de desarrollo, obtenidos por quien construyó el prototipo, con datos de 2012 a 2022. La auditoría independiente de Phase 1.3 sigue en **FAIL** y la de esta investigación no se hizo. No usar estas cifras como desempeño de HUMO.
+
 **Fecha:** 25/12/2026. **Base:** commit `0794711`. Se separa lo que dice la documentación del proyecto, lo que se verificó en el código y lo que se midió en esta investigación con datos anteriores al 01/07/2023.
 
 ## 1. Estado declarado por el proyecto

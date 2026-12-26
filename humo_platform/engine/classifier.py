@@ -8,7 +8,7 @@ import numpy as np
 
 from humo_platform.engine.evidence_policy import EvidenceAssessment, assess_external_evidence
 from humo_platform.engine.geo import circular_mean_lon, haversine_km
-from humo_platform.engine.reference_sources import match_reference_volcano
+from humo_platform.engine.reference_sources import match_emission_point, match_reference_volcano
 from humo_platform.models.domain import (
     EvidenceTier,
     ExternalConfirmationStatus,
@@ -91,12 +91,14 @@ def classify_event_evidence(
     detections: Iterable[object],
     external_evidence: Optional[list[ExternalEvidenceRecord]] = None,
     overpass_gap_minutes: float = 30.0,
+    site_history: Optional[dict] = None,
 ) -> ClassificationResult:
     """
     Classify an event separating:
     1) Thermal persistence tier (sensor/overpass evidence only)
     2) Semantic phenomenon tier (requires external evidence for 'externally_confirmed_wildfire')
     3) Volcanic/persistent source detection via FIRMS type OR cataloged volcano edifice match
+    `site_history` and known emission points only add flags and rationale: they never change a tier.
     """
     dets = [d for d in detections if getattr(d, "superseded_by", None) is None]
     if not dets:
@@ -241,6 +243,12 @@ def classify_event_evidence(
     )
     if any_det_near_volcano and tier != "volcanic_or_persistent_source":
         uncertainty_flags.append("proximity_to_cataloged_volcano_requires_verification")
+    emission_hits = [h for h in (match_emission_point(float(d.latitude), float(d.longitude)) for d in dets) if h]
+    emission_point = min(emission_hits, key=lambda h: h[1]) if emission_hits else None
+    if emission_point and tier != "volcanic_or_persistent_source":
+        uncertainty_flags.append("proximity_to_known_emission_point_requires_verification")
+    if site_history and site_history["status"] == "recurrent":
+        uncertainty_flags.append("recurrent_heat_site_requires_verification")
 
     times = sorted(d.acq_datetime_utc for d in dets)
     if len(times) >= 2:
@@ -291,6 +299,10 @@ def classify_event_evidence(
         "external_evidence_count": len(ext_records),
         "external_evidence_assessment": assessment.as_dict(),
     }
+    if emission_point:
+        rationale["known_emission_point"] = {"source_id": emission_point[0].source_id, "name": emission_point[0].name, "distance_km": emission_point[1], "effect": "annotation_only"}
+    if site_history:
+        rationale["site_history"] = site_history
 
     return ClassificationResult(
         evidence_tier=tier,

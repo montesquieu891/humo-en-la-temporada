@@ -15,6 +15,7 @@ from sqlalchemy.orm import sessionmaker
 
 from humo_platform.engine.classifier import classify_event_evidence, tier_from_assessment
 from humo_platform.engine.evidence_policy import assess_external_evidence
+from humo_platform.engine.product_text import COVERAGE_NOTE_ES, LABELS_ES, describe_event
 from humo_platform.models.domain import (
     DetectionRecord,
     EventDetectionLinkRecord,
@@ -351,7 +352,9 @@ class EventRepository:
             if dets:
                 active_dets = [d for d in dets if d.superseded_by is None]
                 eval_dets = active_dets if active_dets else dets
-                cls = classify_event_evidence(eval_dets, external_evidence=all_ext, overpass_gap_minutes=overpass_gap_minutes)
+                # Site history needs the whole archive: keep the one computed when the event was associated.
+                site_history = json.loads(ev.classification_rationale_json or "{}").get("site_history")
+                cls = classify_event_evidence(eval_dets, external_evidence=all_ext, overpass_gap_minutes=overpass_gap_minutes, site_history=site_history)
                 ev.evidence_tier = cls.evidence_tier
                 ev.external_confirmation_status = cls.external_confirmation_status
                 ev.uncertainty_flags_json = json.dumps(cls.uncertainty_flags)
@@ -495,6 +498,8 @@ class EventRepository:
                 "event_merges_total": int(n_merges),
                 "events_by_evidence_tier_canonical": by_tier,
                 "events_by_lifecycle_status": by_status,
+                "tier_labels_es": LABELS_ES,
+                "coverage_note_es": COVERAGE_NOTE_ES,
             }
 
     def explain_event(self, event_id: str) -> Optional[dict]:
@@ -531,6 +536,14 @@ class EventRepository:
             return {
                 "event_id": ev.event_id,
                 "event_uuid": ev.event_uuid,
+                "plain_language_es": describe_event(
+                    ev.evidence_tier,
+                    json.loads(ev.uncertainty_flags_json),
+                    json.loads(ev.external_evidence_json),
+                    json.loads(ev.classification_rationale_json).get("site_history"),
+                )
+                if ev.lifecycle_status != "merged"
+                else {"label": "Evento unido a otro: ver canonical_event_id"},
                 "lifecycle_status": ev.lifecycle_status,
                 "evidence_tier": ev.evidence_tier,
                 "thermal_persistence_tier": ev.thermal_persistence_tier,
@@ -561,6 +574,7 @@ class EventRepository:
                     "centroid_lat": round(ev.centroid_lat, 5),
                     "centroid_lon": round(ev.centroid_lon, 5),
                     "thermal_envelope_km2": round(ev.thermal_envelope_km2, 4),
+                    "thermal_envelope_note": "Extent of satellite detections. NOT burned area; do not convert to hectares.",
                     "area_projection_epsg": ev.area_projection_epsg,
                     "geometry_semantics": ev.geometry_semantics,
                     "geometry_representation": ev.geometry_representation,

@@ -32,6 +32,24 @@ REFERENCE_VOLCANO_CATALOG: tuple[ReferenceThermalSource, ...] = (
 )
 
 
+# Annotation only. NOT part of REFERENCE_VOLCANO_CATALOG on purpose: that catalogue changes labels and grouping, and
+# proximity alone must not discard a fire. Position = VIIRS S-NPP detections 2012-2023 (36 distinct months), not an official
+# coordinate; it lies 8.1 km from the catalogue point GVP-357150, outside its 6 km caution radius.
+KNOWN_EMISSION_POINTS: tuple[ReferenceThermalSource, ...] = (
+    ReferenceThermalSource("HUMO-EP-001", "Cordón Caulle (punto emisor observado)", "volcanic_emission_point", -40.5213, -72.1475, 0.0, 4.0, "HUMO E3 (VIIRS 2012-2023)"),
+)
+
+
+def match_emission_point(lat: float, lon: float) -> Optional[tuple[ReferenceThermalSource, float]]:
+    """Closest known emission point within its caution radius. Callers may only annotate with it."""
+    hits = [(src, haversine_km(lat, lon, src.latitude, src.longitude)) for src in KNOWN_EMISSION_POINTS]
+    hits = [h for h in hits if h[1] <= h[0].caution_radius_km]
+    if not hits:
+        return None
+    src, d = min(hits, key=lambda h: h[1])
+    return src, round(d, 4)
+
+
 def match_reference_volcano(lat: float, lon: float) -> Optional[tuple[ReferenceThermalSource, float]]:
     """Return the closest cataloged volcano if within its caution_radius_km, else None."""
     best_src: Optional[ReferenceThermalSource] = None
