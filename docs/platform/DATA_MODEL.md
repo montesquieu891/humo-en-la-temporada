@@ -30,4 +30,8 @@
   - `suspected_wildfire`: `nominal_high >= 2` o `n >= 3` en `>= 2` pasadas.
   - `thermal_detection`: 1 sola detección activa (conservada, nunca eliminada).
   - `other_thermal_anomaly`: mayoría `type=3` (agua/borde), `>= 2` detecciones de baja confianza sin nominal/high, o refutado externamente.
+  - **Cómo mostrarlos (v1.3.2):** `probable_wildfire` y `suspected_wildfire` son códigos internos de persistencia térmica y **no se muestran como "incendio probable"**. El texto para personas sale de `engine/product_text.py` y aparece en `explain-event` como `plain_language_es`.
   - `unclassified`: resto de anomalías no resueltas, incluyendo señales mixtas volcánicas/vegetación (`R3B_MIXED_VOLCANIC_AND_NON_VOLCANIC_AMBIGUOUS`).
+- **Marcas de contexto (v1.3.2), en `uncertainty_flags_json` y `classification_rationale_json`.** Anotan; nunca cambian `evidence_tier` ni el agrupamiento:
+  - `recurrent_heat_site_requires_verification` y `site_history`: meses distintos con detecciones a 1 km o menos, en los 36 meses que terminan 30 días antes del evento. Marca con 3 o más. `status` es `recurrent`, `not_recurrent` o `insufficient_history`. Este último significa que el archivo ingerido no cubre 36 meses, no que el sitio esté limpio.
+  - `proximity_to_known_emission_point_requires_verification` y `known_emission_point`: detección a 4 km o menos de un punto de `KNOWN_EMISSION_POINTS`.

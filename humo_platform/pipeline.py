@@ -211,7 +211,7 @@ class HumoPipeline:
     def reconstruct_history(
         self,
         raw_glob: str = "data/raw/firms_crudo_sp*.csv",
-        export_version: Optional[str] = "1.3.1",
+        export_version: Optional[str] = "1.3.2",
         overwrite_export: bool = False,
     ) -> dict:
         """Read-only ingestion of historical FIRMS CSVs into persistent PostGIS/SQLite + GeoParquet."""

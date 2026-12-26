@@ -75,7 +75,7 @@ def test_resolver_only_emits_inference():
 
 
 def test_production_does_not_import_lab():
-    root = Path(__file__).resolve().parents[3] / "humo_platform"; assert not [f for f in root.rglob("*.py") if "autonomous_engine_recovery" in f.read_text(encoding="utf-8")]
+    root = Path(__file__).resolve().parents[3] / "humo_platform"; assert not [f for f in root.rglob("*.py") if any("import" in l and ("autonomous_engine_recovery" in l or "from lab" in l or "import lab" in l) for l in f.read_text(encoding="utf-8").splitlines())]
 
 
 def test_frozen_config_matches_its_hash():

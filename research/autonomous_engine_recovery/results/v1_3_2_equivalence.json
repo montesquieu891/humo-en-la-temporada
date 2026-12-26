@@ -1,0 +1,15 @@
+{
+ "version": "1.3.2",
+ "events": 2008,
+ "differing_columns": [],
+ "history_status": {
+  "not_recurrent": 970,
+  "insufficient_history": 536,
+  "recurrent": 416
+ },
+ "months_equal_to_lab_E3": "1920/1922",
+ "flag_disagreements_with_lab_E3": 2,
+ "reference_fire_events_flagged_recurrent": "0/88",
+ "emission_point_flag": 17,
+ "reference_fire_events_flagged_emission_point": 0
+}
