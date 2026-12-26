@@ -9,7 +9,7 @@ from pydantic import BaseModel, Field, field_validator, model_validator
 from humo_platform.time_utils import ensure_utc
 
 ProcessingTier = Literal["SP", "NRT"]
-ConfidenceTier = Literal["low", "nominal", "high"]
+ConfidenceTier = Literal["low", "nominal", "high", "unknown"]
 SourceClass = Literal[
     "presumed_vegetation",
     "active_volcano",
@@ -167,10 +167,10 @@ class DetectionRecord(BaseModel):
     acq_datetime_local: str
     brightness_primary_k: Optional[float] = None
     brightness_secondary_k: Optional[float] = None
-    frp_mw: float = Field(ge=0.0)
+    frp_mw: Optional[float] = Field(default=None, ge=0.0, allow_inf_nan=False)  # None: not reported or impossible, never 0
     scan_km: Optional[float] = None
     track_km: Optional[float] = None
-    footprint_radius_km: float = Field(gt=0.0)
+    footprint_radius_km: float = Field(gt=0.0, allow_inf_nan=False)
     daynight: str
     confidence_raw: str
     confidence_tier: ConfidenceTier

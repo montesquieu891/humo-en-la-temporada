@@ -1,11 +1,12 @@
 """Loaders. Coordinates are projected to UTM 19S metres; every loader goes through the reserved-data guard."""
 from functools import lru_cache
+import os
 from pathlib import Path
 import geopandas as gpd, numpy as np, pandas as pd, shapely
 from .guard import DEV_END, assert_dev
 
-DATA = Path(__file__).resolve().parents[1] / "data"
-RESULTS = DATA.parent / "results"
+DATA = Path(os.environ.get("HUMO_LAB_DATA") or Path(__file__).resolve().parents[1] / "data")
+RESULTS = Path(__file__).resolve().parents[1] / "results"
 UTM = 32719
 SEED = 20261225
 VIIRS_START = pd.Timestamp("2012-01-20", tz="UTC")

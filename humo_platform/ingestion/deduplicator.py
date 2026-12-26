@@ -19,9 +19,12 @@ class DeduplicationResult:
     exact_duplicates_dropped: int
     nrt_superseded_pairs: list[tuple[str, str]]  # (nrt_uid, sp_uid)
     provider_updates: list[DetectionRecord] = field(default_factory=list)
+    conflicting_duplicates: int = 0  # same detection, different values, inside one batch
 
 
 def _attributes_differ(incoming: DetectionRecord, existing: object) -> bool:
+    if canonicalize_satellite(incoming.satellite) != canonicalize_satellite(existing.satellite):
+        return True
     for attr in ("frp_mw", "confidence_raw", "confidence_tier", "firms_type", "source_class", "version"):
         if getattr(incoming, attr) != getattr(existing, attr):
             return True
@@ -55,22 +58,27 @@ def deduplicate_and_reconcile(
        - Never supersedes multiple NRT pixels from a single SP pixel.
        - Cross-satellite observations (e.g. SNPP + NOAA-20) are NEVER dropped.
     """
-    seen: set[str] = set(existing_uids)
     existing_records_by_uid = existing_records_by_uid or {}
     unique_new: list[DetectionRecord] = []
     provider_updates: list[DetectionRecord] = []
     exact_dups = 0
 
+    # One decision per detection. With several versions in a batch the last one read counts, always: reading the same files
+    # again changes nothing, and a corrected file applies while the old one is still there.
+    versions: dict[str, list[DetectionRecord]] = {}
     for rec in incoming:
-        if rec.detection_uid in seen:
-            ex = existing_records_by_uid.get(rec.detection_uid)
-            if ex is not None and _attributes_differ(rec, ex):
-                provider_updates.append(rec)
-            else:
-                exact_dups += 1
-            continue
-        seen.add(rec.detection_uid)
-        unique_new.append(rec)
+        versions.setdefault(rec.detection_uid, []).append(rec)
+    conflicting = 0
+    for uid, recs in versions.items():
+        exact_dups += len(recs) - 1
+        conflicting += any(_attributes_differ(r, recs[0]) for r in recs[1:])
+        ex = existing_records_by_uid.get(uid)
+        if uid not in existing_uids:
+            unique_new.append(recs[-1])
+        elif ex is None or not _attributes_differ(recs[-1], ex):
+            exact_dups += 1
+        else:
+            provider_updates.append(recs[-1])
 
     # Pool all active NRT and SP records (existing + incoming)
     nrt_by_uid: dict[str, object] = {}
@@ -81,9 +89,12 @@ def deduplicate_and_reconcile(
         if r.processing_tier == "NRT" and r.superseded_by is None:
             nrt_by_uid[r.detection_uid] = r
 
+    # A standard pixel that already replaced an NRT one is taken: it cannot replace another in a later batch.
+    taken = {r.superseded_by for r in existing_records_by_uid.values() if getattr(r, "superseded_by", None)}
     sp_by_uid: dict[str, object] = {}
     for r in active_sp_existing:
-        sp_by_uid[r.detection_uid] = r
+        if r.detection_uid not in taken:
+            sp_by_uid[r.detection_uid] = r
     for r in unique_new:
         if r.processing_tier == "SP":
             sp_by_uid[r.detection_uid] = r
@@ -137,4 +148,5 @@ def deduplicate_and_reconcile(
         exact_duplicates_dropped=exact_dups,
         nrt_superseded_pairs=superseded_pairs,
         provider_updates=provider_updates,
+        conflicting_duplicates=conflicting,
     )

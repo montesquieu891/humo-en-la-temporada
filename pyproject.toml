@@ -5,7 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "humo-platform"
 version = "1.3.2"
-description = "HUMO Wildfire Intelligence Platform — Phase 1.1.1: Data Foundation & Fire Detection Engine"
+description = "HUMO wildfire intelligence platform: thermal detections, events and evidence for the Patagonian Andes"
+readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "pandas>=2.2",
@@ -13,6 +14,7 @@ dependencies = [
     "scipy>=1.12",
     "shapely>=2.0",
     "geopandas>=1.0",
+    "pyproj>=3.6",
     "pyarrow>=16.0",
     "sqlalchemy>=2.0",
     "geoalchemy2>=0.15",
@@ -25,11 +27,22 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = [
-    "pytest>=8.0",
-]
+# Satellite readers (humo_platform/validation/{s2_dnbr,mcd64a1}.py). The engine and the CLI do not need them.
 validation = [
     "rasterio>=1.3",
+]
+# research/autonomous_engine_recovery
+research = [
+    "scikit-learn>=1.5",
+    "openpyxl>=3.1",
+]
+dev = [
+    "humo-platform[validation,research]",
+    "pytest>=8.0",
+    "hypothesis>=6.100",
+    "ruff>=0.15",
+    "pyyaml>=6.0",
+    "jsonschema>=4.21",
 ]
 
 [project.scripts]
@@ -42,3 +55,21 @@ include = ["humo_platform*"]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
 addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+extend-exclude = ["audit", "notebooks"]
+
+# Only rules that find defects: syntax, undefined names, unused or repeated definitions. No style rules.
+[tool.ruff.lint]
+select = ["E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+# Closed studies and sealed experiments: kept as they were run.
+"src/**" = ["F401"]
+"research/autonomous_engine_recovery/**" = ["F401", "F403", "F405"]
+# Unused imports that already existed. Remove each line when its owner cleans the file.
+"humo_platform/pipeline.py" = ["F401"]
+"tests/test_remediation_v1_1.py" = ["F401"]
+"tests/test_storage_geoparquet.py" = ["F401"]
+"tests/test_v1_3_1_evidence_policy.py" = ["F401"]

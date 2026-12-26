@@ -3,12 +3,13 @@ from __future__ import annotations
 
 import hashlib
 import json
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 
 from geoalchemy2 import WKTElement
-from sqlalchemy import create_engine, func, select, text
+from sqlalchemy import create_engine, delete, func, select, text
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.dialects.sqlite import insert as sqlite_insert
 from sqlalchemy.orm import sessionmaker
@@ -24,6 +25,16 @@ from humo_platform.models.domain import (
     FireEventRecord,
     IngestionRunRecord,
 )
+from humo_platform.models.evidence_family import (
+    INHERITED_EVIDENCE_FLAG,
+    SPLIT_FLAG,
+    SPLIT_KEY,
+    annotate_inherited,
+    annotate_split,
+    compute_evidence_id,
+    family_of,
+    merge_family_evidence,
+)
 from humo_platform.models.orm import (
     Base,
     DetectionORM,
@@ -38,6 +49,7 @@ from humo_platform.models.orm import (
 from humo_platform.time_utils import ensure_utc
 
 TRACKED_PROVIDER_FIELDS: tuple[str, ...] = (
+    "satellite",
     "frp_mw",
     "confidence_raw",
     "confidence_tier",
@@ -49,17 +61,16 @@ TRACKED_PROVIDER_FIELDS: tuple[str, ...] = (
 )
 
 
+class ReconciliationIntegrityError(ValueError):
+    """Raised when a reconciliation batch violates event/link/merge integrity before any DB write."""
+
+
 def _evidence_record(row: ExternalEvidenceORM) -> ExternalEvidenceRecord:
     values = {name: getattr(row, name) for name in ExternalEvidenceRecord.model_fields}
     for name in ("verified_at_utc", "consulted_at_utc"):
         if values[name] is not None:
             values[name] = ensure_utc(values[name])
     return ExternalEvidenceRecord(**values)
-
-
-def compute_evidence_id(event_id: str, source_agency: str, record_id: str, evidence_type: str) -> str:
-    key = f"{event_id.strip()}|{source_agency.strip()}|{record_id.strip()}|{evidence_type.strip()}"
-    return hashlib.sha256(key.encode("utf-8")).hexdigest()[:24]
 
 
 def reconstruct_detection_state(raw_metadata_json: str, revision_index: int = 0) -> dict:
@@ -162,9 +173,25 @@ class EventRepository:
             )
             return list(session.scalars(stmt).all())
 
+    def _allow_missing_frp(self, detections: list[DetectionRecord]) -> None:
+        """SQLite files created before migration 005 refuse an absent fire power. Changed only when a row needs it."""
+        if self.is_postgres or all(d.frp_mw is not None for d in detections):
+            return
+        with self.engine.begin() as conn:
+            required = {c[1]: bool(c[3]) for c in conn.execute(text("PRAGMA table_info(detections)"))}
+            # Every step commits on its own in SQLite: an interrupted change goes on from where it stopped.
+            if required.get("frp_mw"):
+                if "frp_mw_new" not in required:
+                    conn.execute(text("ALTER TABLE detections ADD COLUMN frp_mw_new FLOAT"))
+                conn.execute(text("UPDATE detections SET frp_mw_new = frp_mw"))
+                conn.execute(text("ALTER TABLE detections DROP COLUMN frp_mw"))
+            if required.get("frp_mw") or "frp_mw" not in required:
+                conn.execute(text("ALTER TABLE detections RENAME COLUMN frp_mw_new TO frp_mw"))
+
     def insert_detections_idempotent(self, detections: list[DetectionRecord]) -> int:
         if not detections:
             return 0
+        self._allow_missing_frp(detections)
         batch_size = 500
         with self.SessionLocal.begin() as session:
             before_count = session.scalar(select(func.count()).select_from(DetectionORM)) or 0
@@ -185,6 +212,7 @@ class EventRepository:
         """Apply controlled provider attribute corrections preserving full revision_history in raw_metadata_json."""
         if not updates:
             return 0
+        self._allow_missing_frp(updates)
         count = 0
         with self.SessionLocal.begin() as session:
             for rec in updates:
@@ -233,6 +261,9 @@ class EventRepository:
                 merged_meta["original_state"] = old_meta["original_state"]
                 merged_meta["revision_history"] = history
 
+                if "satellite" in changes:
+                    row.source_product = rec.source_product
+                row.satellite = rec.satellite
                 row.frp_mw = rec.frp_mw
                 row.confidence_raw = rec.confidence_raw
                 row.confidence_tier = rec.confidence_tier
@@ -284,6 +315,12 @@ class EventRepository:
                 session.scalars(select(EventMergeORM).order_by(EventMergeORM.merged_at_utc.asc())).all()
             )
 
+    def has_live_ingestion(self) -> bool:
+        """Some run already used the present as its clock: a historical file read later must not turn it back."""
+        with self.SessionLocal() as session:
+            stmt = select(IngestionRunORM.run_id).where(IngestionRunORM.mode != "historical_backfill", IngestionRunORM.status == "completed").limit(1)
+            return session.scalar(stmt) is not None
+
     def has_any_snapshots(self) -> bool:
         with self.SessionLocal() as session:
             cnt = session.scalar(select(func.count()).select_from(EventSnapshotORM)) or 0
@@ -292,7 +329,7 @@ class EventRepository:
     # ------------------------------------------------------------------ external evidence
     def load_external_evidence_by_event(self) -> dict[str, list[ExternalEvidenceRecord]]:
         with self.SessionLocal() as session:
-            rows = session.scalars(select(ExternalEvidenceORM).order_by(ExternalEvidenceORM.verified_at_utc.asc())).all()
+            rows = session.scalars(select(ExternalEvidenceORM).order_by(ExternalEvidenceORM.verified_at_utc.asc(), ExternalEvidenceORM.evidence_id.asc())).all()
             out: dict[str, list[ExternalEvidenceRecord]] = {}
             for r in rows:
                 out.setdefault(r.event_id, []).append(_evidence_record(r))
@@ -332,16 +369,29 @@ class EventRepository:
                 )
                 session.execute(hstmt.on_conflict_do_nothing(index_elements=["history_id"]))
 
+            canonical_by_event = {
+                e.event_id: e.canonical_event_id for e in session.scalars(select(FireEventORM)).all()
+            }
+            canon_id, merged_ids = family_of(event_id, canonical_by_event)
+            family_ids = [canon_id, *merged_ids]
+
             all_ext_rows = session.scalars(
                 select(ExternalEvidenceORM)
-                .where(ExternalEvidenceORM.event_id == event_id)
+                .where(ExternalEvidenceORM.event_id.in_(family_ids))
                 .order_by(ExternalEvidenceORM.verified_at_utc.asc(), ExternalEvidenceORM.evidence_id.asc())
                 .execution_options(populate_existing=True)
             ).all()
-            all_ext = [_evidence_record(r) for r in all_ext_rows]
+            by_event: dict[str, list[ExternalEvidenceRecord]] = {}
+            for r in all_ext_rows:
+                by_event.setdefault(r.event_id, []).append(_evidence_record(r))
+            family_ext, inherited = merge_family_evidence(canon_id, merged_ids, by_event)
+
+            canon_ev = session.get(FireEventORM, canon_id)
+            if canon_ev is None:
+                raise KeyError(f"Canonical event not found: {canon_id}")
 
             links = session.scalars(
-                select(EventDetectionLinkORM).where(EventDetectionLinkORM.current_event_id == event_id)
+                select(EventDetectionLinkORM).where(EventDetectionLinkORM.current_event_id == canon_id)
             ).all()
             uids = [l.detection_uid for l in links]
             dets = (
@@ -353,35 +403,155 @@ class EventRepository:
                 active_dets = [d for d in dets if d.superseded_by is None]
                 eval_dets = active_dets if active_dets else dets
                 # Site history needs the whole archive: keep the one computed when the event was associated.
-                site_history = json.loads(ev.classification_rationale_json or "{}").get("site_history")
-                cls = classify_event_evidence(eval_dets, external_evidence=all_ext, overpass_gap_minutes=overpass_gap_minutes, site_history=site_history)
-                ev.evidence_tier = cls.evidence_tier
-                ev.external_confirmation_status = cls.external_confirmation_status
-                ev.uncertainty_flags_json = json.dumps(cls.uncertainty_flags)
-                ev.corroboration_flags_json = json.dumps(cls.corroboration_flags)
-                ev.classification_rationale_json = json.dumps(cls.classification_rationale)
+                stored = json.loads(canon_ev.classification_rationale_json or "{}")
+                site_history = stored.get("site_history")
+                cls = classify_event_evidence(
+                    eval_dets,
+                    external_evidence=family_ext,
+                    overpass_gap_minutes=overpass_gap_minutes,
+                    site_history=site_history,
+                )
+                flags, rationale = annotate_inherited(cls.uncertainty_flags, cls.classification_rationale, inherited)
+                flags, rationale = annotate_split(flags, rationale, stored.get(SPLIT_KEY, ()))
+                canon_ev.evidence_tier = cls.evidence_tier
+                canon_ev.external_confirmation_status = cls.external_confirmation_status
+                canon_ev.uncertainty_flags_json = json.dumps(flags)
+                canon_ev.corroboration_flags_json = json.dumps(cls.corroboration_flags)
+                canon_ev.classification_rationale_json = json.dumps(rationale)
             else:
                 # Event without its detections: same policy as the classifier, no separate rule.
-                assessment = assess_external_evidence(all_ext)
-                ev.external_confirmation_status = assessment.status
-                ev.evidence_tier = tier_from_assessment(assessment) or ev.evidence_tier
-                rationale = json.loads(ev.classification_rationale_json or "{}")
+                ev_window = (ensure_utc(canon_ev.first_seen_utc), ensure_utc(canon_ev.last_seen_utc))
+                assessment = assess_external_evidence(family_ext, event_window=ev_window)
+                canon_ev.external_confirmation_status = assessment.status
+                imposed = tier_from_assessment(assessment)
+                if imposed is not None:
+                    canon_ev.evidence_tier = imposed
+                elif assessment.status == "conflicting" and canon_ev.evidence_tier == "externally_confirmed_wildfire":
+                    canon_ev.evidence_tier = "unclassified"
+                rationale = json.loads(canon_ev.classification_rationale_json or "{}")
                 rationale["external_evidence_assessment"] = assessment.as_dict()
-                ev.classification_rationale_json = json.dumps(rationale)
+                existing_flags = json.loads(canon_ev.uncertainty_flags_json or "[]")
+                flags, rationale = annotate_inherited(existing_flags, rationale, inherited)
+                canon_ev.uncertainty_flags_json = json.dumps(flags)
+                canon_ev.classification_rationale_json = json.dumps(rationale)
             for hist in session.scalars(
                 select(ExternalEvidenceHistoryORM).where(
-                    ExternalEvidenceHistoryORM.history_id.in_(history_ids), ExternalEvidenceHistoryORM.resulting_status.is_(None)
+                    ExternalEvidenceHistoryORM.history_id.in_(history_ids),
+                    ExternalEvidenceHistoryORM.resulting_status.is_(None),
                 )
             ):
-                hist.resulting_status = ev.external_confirmation_status
-            ev.external_evidence_json = json.dumps([e.model_dump(mode="json") for e in all_ext])
-            ev.updated_at_utc = now
+                hist.resulting_status = canon_ev.external_confirmation_status
+            canon_ev.external_evidence_json = json.dumps([e.model_dump(mode="json") for e in family_ext])
+            canon_ev.updated_at_utc = now
             return {
                 "event_id": event_id,
-                "evidence_count": len(all_ext),
-                "evidence_tier": ev.evidence_tier,
-                "external_confirmation_status": ev.external_confirmation_status,
+                "canonical_event_id": canon_id,
+                "evidence_count": len(family_ext),
+                "evidence_tier": canon_ev.evidence_tier,
+                "external_confirmation_status": canon_ev.external_confirmation_status,
             }
+
+    def validate_reconciliation_batch(
+        self,
+        events: list[FireEventRecord],
+        links: list[EventDetectionLinkRecord],
+    ) -> None:
+        """RT-02 refusal-to-write: validate event/link/merge integrity before any DB mutation."""
+        with self.SessionLocal() as session:
+            self._validate_reconciliation_batch(session, events, links)
+
+    def _validate_reconciliation_batch(
+        self,
+        session,
+        events: list[FireEventRecord],
+        links: list[EventDetectionLinkRecord],
+    ) -> None:
+        """RT-02 refusal-to-write: validate event/link/merge integrity before any DB mutation."""
+        events_by_id: dict[str, FireEventRecord] = {}
+        for ev in events:
+            if ev.event_id in events_by_id:
+                raise ReconciliationIntegrityError(f"Duplicate event_id in reconciliation batch: {ev.event_id}")
+            events_by_id[ev.event_id] = ev
+
+        db_events = session.scalars(select(FireEventORM)).all()
+        db_status = {r.event_id: r.lifecycle_status for r in db_events}
+        db_canonical = {r.event_id: r.canonical_event_id for r in db_events}
+
+        if links:
+            if events_by_id:
+                for l in links:
+                    target = events_by_id.get(l.current_event_id)
+                    if target is None:
+                        raise ReconciliationIntegrityError(
+                            f"Link {l.detection_uid} references missing current_event_id={l.current_event_id}"
+                        )
+                    if target.lifecycle_status == "merged":
+                        raise ReconciliationIntegrityError(
+                            f"Link {l.detection_uid} targets merged event {l.current_event_id}"
+                        )
+                link_counts = Counter(l.current_event_id for l in links)
+                for ev in events:
+                    if ev.lifecycle_status != "merged":
+                        actual = link_counts.get(ev.event_id, 0)
+                        if ev.detection_count != actual:
+                            raise ReconciliationIntegrityError(
+                                f"Event {ev.event_id} has detection_count={ev.detection_count} but {actual} links"
+                            )
+            else:
+                for l in links:
+                    if l.current_event_id not in db_status:
+                        raise ReconciliationIntegrityError(
+                            f"Link {l.detection_uid} references missing current_event_id={l.current_event_id}"
+                        )
+                    if db_status[l.current_event_id] == "merged":
+                        raise ReconciliationIntegrityError(
+                            f"Link {l.detection_uid} targets merged event {l.current_event_id}"
+                        )
+
+        if events or links:
+            effective_canonical = {**db_canonical, **{ev.event_id: ev.canonical_event_id for ev in events}}
+            declared = {r.event_id for r in db_events if SPLIT_FLAG in (r.uncertainty_flags_json or "")} - set(events_by_id)
+            declared |= {e.event_id for e in events if SPLIT_FLAG in e.uncertainty_flags_json}
+            effective_status = {**db_status, **{ev.event_id: ev.lifecycle_status for ev in events}}
+            db_links = session.scalars(select(EventDetectionLinkORM)).all()
+            effective_links: dict[str, tuple[str, str]] = {
+                r.detection_uid: (r.initial_event_id, r.current_event_id) for r in db_links
+            }
+            for l in links:
+                init_id = effective_links[l.detection_uid][0] if l.detection_uid in effective_links else l.initial_event_id
+                effective_links[l.detection_uid] = (init_id, l.current_event_id)
+
+            by_initial: dict[str, set[str]] = {}
+            for init_id, cur_id in effective_links.values():
+                by_initial.setdefault(init_id, set()).add(cur_id)
+
+            def _root(eid: str) -> str:
+                seen = {eid}
+                cur = eid
+                while nxt := effective_canonical.get(cur):
+                    if nxt in seen:
+                        raise ReconciliationIntegrityError(f"Cycle in canonical_event_id at {nxt}")
+                    seen.add(nxt)
+                    cur = nxt
+                return cur
+
+            for init_id, cur_ids in by_initial.items():
+                roots = {_root(cid) for cid in cur_ids}
+                if effective_status.get(init_id) not in (None, "merged") and init_id in declared:
+                    roots.add(init_id)
+                if len(roots) > 1 and not roots <= declared:  # every part must say that it is one
+                    raise ReconciliationIntegrityError(
+                        f"Split lineage for initial_event_id={init_id}: multiple canonical roots {sorted(roots)}"
+                    )
+                if (
+                    init_id in db_status
+                    and db_status[init_id] != "merged"
+                    and effective_status.get(init_id) != "merged"
+                    and init_id not in roots
+                ):
+                    raise ReconciliationIntegrityError(
+                        f"Existing non-merged event {init_id} has links pointing to {sorted(roots)} without merge lineage"
+                    )
 
     # ------------------------------------------------------------------ transactional reconciliation
     def reconcile_events_transactional(
@@ -395,6 +565,7 @@ class EventRepository:
         """Persist events, detection links, merges, and optional snapshots atomically in one transaction."""
         now = datetime.now(timezone.utc)
         with self.SessionLocal.begin() as session:
+            self._validate_reconciliation_batch(session, events, links)
             for ev in events:
                 payload = ev.model_dump()
                 wkt_poly = payload.pop("thermal_envelope_wkt")
@@ -426,6 +597,18 @@ class EventRepository:
                 stmt = self._upsert_stmt(EventMergeORM.__table__).values(rows)
                 stmt = stmt.on_conflict_do_nothing(index_elements=["merge_id"])
                 session.execute(stmt)
+
+            # This table holds the current lineage only: an event that is separate again has no merge. Its snapshots keep the status
+            # it had in each run, but not which event it was merged into.
+            live = [e.event_id for e in events if e.lifecycle_status != "merged"]
+            for i in range(0, len(live), 500):
+                session.execute(delete(EventMergeORM).where(EventMergeORM.merged_event_id.in_(live[i : i + 500])))
+            # Nor does an event count as merged into one that is separate now and does not hold it any more.
+            into = {e.event_id: e.canonical_event_id for e in events if e.lifecycle_status == "merged"}
+            live_ids = set(live)
+            for m in session.scalars(select(EventMergeORM)).all():
+                if m.canonical_event_id in live_ids and into.get(m.merged_event_id, m.canonical_event_id) != m.canonical_event_id:
+                    session.delete(m)
 
             if write_snapshots and events:
                 snap_rows = [
@@ -533,6 +716,7 @@ class EventRepository:
                 select(EventMergeORM).where(EventMergeORM.merged_event_id == event_id)
             ).all()
 
+            rationale = json.loads(ev.classification_rationale_json or "{}")
             return {
                 "event_id": ev.event_id,
                 "event_uuid": ev.event_uuid,
@@ -540,7 +724,11 @@ class EventRepository:
                     ev.evidence_tier,
                     json.loads(ev.uncertainty_flags_json),
                     json.loads(ev.external_evidence_json),
-                    json.loads(ev.classification_rationale_json).get("site_history"),
+                    rationale.get("site_history"),
+                    external_status=ev.external_confirmation_status,
+                    lifecycle_status=ev.lifecycle_status,
+                    first_seen_utc=ensure_utc(ev.first_seen_utc),
+                    last_seen_utc=ensure_utc(ev.last_seen_utc),
                 )
                 if ev.lifecycle_status != "merged"
                 else {"label": "Evento unido a otro: ver canonical_event_id"},
@@ -549,6 +737,7 @@ class EventRepository:
                 "thermal_persistence_tier": ev.thermal_persistence_tier,
                 "external_confirmation_status": ev.external_confirmation_status,
                 "external_evidence": json.loads(ev.external_evidence_json),
+                "inherited_external_evidence": rationale.get("inherited_external_evidence", []),
                 "canonical_event_id": ev.canonical_event_id,
                 "timeline_utc": {
                     "first_seen": ev.first_seen_utc.isoformat(),
@@ -584,7 +773,7 @@ class EventRepository:
                     else None,
                     "locality_proximity_note": "Geometric distance to reference center only; NOT smoke exposure or burned area.",
                 },
-                "classification_rationale": json.loads(ev.classification_rationale_json),
+                "classification_rationale": rationale,
                 "corroboration_flags": json.loads(ev.corroboration_flags_json),
                 "what_remains_uncertain": json.loads(ev.uncertainty_flags_json),
                 "how_it_was_linked": {

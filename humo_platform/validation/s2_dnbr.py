@@ -8,6 +8,7 @@ Protocol: audit/phase_1_3_1/REMEDIATION_PLAN.md section 3. What this module can 
 from __future__ import annotations
 
 import math
+import re
 import time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -27,7 +28,7 @@ from shapely.geometry import MultiPoint, box
 from shapely.geometry.base import BaseGeometry
 from shapely.ops import transform as shp_transform
 
-from humo_platform.validation.s2_radiometry import infer_offset_state, nbr
+from humo_platform.validation.s2_radiometry import infer_offset_state, nbr, resolve_offset_state
 
 EARTH_SEARCH_URL = "https://earth-search.aws.element84.com/v1/search"
 GDAL_ENV = {
@@ -98,16 +99,24 @@ def search_items(bbox: Sequence[float], start: datetime, end: datetime) -> list[
         "collections": ["sentinel-2-l2a"], "bbox": list(bbox), "limit": 200,
         "datetime": f"{start:%Y-%m-%dT00:00:00Z}/{end:%Y-%m-%dT23:59:59Z}",
     }
-    for attempt in range(4):
-        try:
-            r = requests.post(EARTH_SEARCH_URL, json=payload, timeout=40)
-            r.raise_for_status()
-            return r.json().get("features", [])
-        except requests.RequestException:
-            if attempt == 3:
-                raise
-            time.sleep(1.5 * (attempt + 1))
-    return []
+    out: list[dict[str, Any]] = []
+    url = EARTH_SEARCH_URL
+    while url:
+        for attempt in range(4):
+            try:
+                r = requests.post(url, json=payload, timeout=40)
+                r.raise_for_status()
+                page = r.json()
+                break
+            except requests.RequestException:
+                if attempt == 3:
+                    raise
+                time.sleep(1.5 * (attempt + 1))
+        out += page.get("features", [])
+        # A truncated list would silently drop scenes, so follow the next page.
+        link = next((k for k in page.get("links", []) if k.get("rel") == "next" and page.get("features")), None)
+        url, payload = (link["href"], payload | (link.get("body") or {})) if link else ("", payload)
+    return out
 
 
 class Grid:
@@ -179,7 +188,8 @@ def _offset_state(item_id: str, href: str) -> tuple[str, float]:
 def _load_scene(day: str, items: list[dict[str, Any]], scl: np.ndarray, grid: Grid) -> dict[str, Any]:
     used, states = [], {}
     for it in items:
-        state, share = _offset_state(it["id"], it["assets"]["swir22"]["href"])
+        inferred, share = _offset_state(it["id"], it["assets"]["swir22"]["href"])
+        state = resolve_offset_state(it["properties"].get("s2:processing_baseline"), lambda: inferred)
         states[it["id"]] = {
             "state": state, "share_b12_dn_lt_900": round(share, 5) if share == share else None,
             "stac_flag": it["properties"].get("earthsearch:boa_offset_applied"),
@@ -210,18 +220,19 @@ def _select_scenes(
     for day, its in _same_day_groups(items, grid, ref):
         if len(out) >= want:
             break
+        entry: dict[str, Any] = {"day": day}
+        log.append(entry)
         try:
             scl = grid.read(its, "scl")
             clear = np.isin(scl, SCL_PRIMARY)
             v_env, v_ring = float(clear[env].mean()), float(clear[ring].mean()) if ring.any() else 0.0
-            entry = {"day": day, "clear_env": round(v_env, 3), "clear_ring": round(v_ring, 3)}
-            log.append(entry)
+            entry |= {"clear_env": round(v_env, 3), "clear_ring": round(v_ring, 3)}
             if v_env < MIN_VALID_ENVELOPE or v_ring < MIN_VALID_RING:
                 entry["result"] = "too_cloudy_or_masked"
                 continue
             scene = _load_scene(day, its, scl, grid)
         except SceneAccessError as exc:
-            log.append({"day": day, "result": "access_error", "error": str(exc)[:200]})
+            entry |= {"result": "access_error", "error": str(exc)[:200]}
             continue
         if scene.get("radiometry_unresolved"):
             entry["result"] = "radiometry_unresolved"
@@ -330,11 +341,12 @@ def verify_event_s2_dnbr(
     posts = _select_scenes(post_items, grid, last_seen_utc, env, ring, 2, log["post"])
     if not pres or not posts:
         reasons = Counter(e.get("result") for side, got in (("pre", pres), ("post", posts)) if not got for e in log[side])
-        only_access = bool(reasons) and set(reasons) == {"access_error"}
-        only_radio = bool(reasons) and set(reasons) == {"radiometry_unresolved"}
+        # One scene that could not be read may have been the clear one: that is a failure, not cloud cover.
+        status = next((s for s in ("access_error", "radiometry_unresolved") if reasons[s]), "insufficient_clear_observations")
         return base | {
-            "status": "access_error" if only_access else "radiometry_unresolved" if only_radio else "insufficient_clear_observations",
+            "status": status,
             "missing_side": [s for s, got in (("pre", pres), ("post", posts)) if not got], "scene_log": log,
+            "unreadable_scenes": reasons["access_error"],
         }
 
     def run(pre: dict[str, Any], post: dict[str, Any], scl: Sequence[int] = SCL_PRIMARY, e: np.ndarray = env) -> dict[str, Any]:
@@ -343,7 +355,8 @@ def verify_event_s2_dnbr(
         blocked = grid.points_buffer(between.longitude, between.latitude, DETECTION_EXCLUSION_M) | e
         o = between[between.event_id != event_id]
         other = grid.points_buffer(o.longitude, o.latitude, OTHER_EVENT_M)
-        seed = int(event_id.split("-")[-1], 16) % 2**32 if event_id.split("-")[-1].isalnum() and len(event_id.split("-")[-1]) == 8 else 131
+        tail = event_id.split("-")[-1]
+        seed = int(tail, 16) if re.fullmatch(r"[0-9a-fA-F]{8}", tail) else 131
         return _measure(pre, post, e, ring & ~blocked, blocked, other, scl, seed)
 
     pre, post = pres[0], posts[0]

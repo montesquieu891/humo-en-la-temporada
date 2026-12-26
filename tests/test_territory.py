@@ -4,6 +4,7 @@ from __future__ import annotations
 import ast
 import hashlib
 import json
+import os
 from dataclasses import replace
 from pathlib import Path
 
@@ -19,7 +20,7 @@ from humo_platform.territory.checks import length_near, run_controls
 from humo_platform.territory.sources import AOI_BUFFERED, BY_KEY, LAYERS, VILLARRICA
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data" / "platform"
+DATA = Path(os.getenv("HUMO_TERRITORY_DATA") or (ROOT / "data" / "platform"))
 DEPTOS = BY_KEY["indec_departamentos"]
 SQUARE = box(-71.5, -42.0, -71.4, -41.9)
 

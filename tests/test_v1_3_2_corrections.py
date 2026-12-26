@@ -74,8 +74,11 @@ def test_every_tier_has_wording_and_unconfirmed_ones_do_not_claim_a_fire():
 
 
 def test_hectares_only_from_valid_supporting_sources():
-    s2 = {"stance": "supports", "s2_scar_observed": True, "observation_status": "burn_scar_detected", "s2_burned_area_ha": 12.0, "evidence_domain": "satellite"}
-    doc = {"stance": "supports", "evidence_domain": "documentary", "reported_burned_ha": 40.0, "source_agency": "SNMF"}
+    # Complete records since swarm RT-17: the first version of this test accepted a document nobody had verified.
+    base = {"record_id": "r", "source_agency": "SNMF", "verified_at_utc": T0, "source_url": "https://example.org/r"}
+    s2 = base | {"evidence_type": "sentinel2_dnbr", "stance": "supports", "s2_scar_observed": True, "observation_status": "burn_scar_detected", "s2_burned_area_ha": 12.0, "evidence_domain": "satellite"}
+    doc = base | {"evidence_type": "report", "stance": "supports", "evidence_domain": "documentary", "phenomenon_label": "wildfire", "reported_burned_ha": 40.0, "verification_class": "verified_primary_source",
+                  "archive_sha256": "a" * 64, "temporal_match": True, "spatial_match": True}
     area = lambda *e: describe_event("probable_wildfire", [], e)["burned_area"]
     assert area() == area(s2 | {"observation_status": None}) == area(doc | {"stance": "unverified"}) == area(s2 | {"superseded_by_record_id": "x"}) == [NO_AREA_ES]
     assert "12.0 ha" in area(s2, doc)[0] and "SNMF" in area(s2, doc)[1]
