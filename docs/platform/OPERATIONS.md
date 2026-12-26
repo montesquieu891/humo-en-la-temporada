@@ -23,9 +23,9 @@ docker compose run --rm humo-engine status
 ```
 
 ## 4. Comandos CLI (`humo-engine` / `python -X utf8 -m humo_platform.cli`)
-- **Reconstrucción histórica v1.1.1 (read-only sobre `data/raw/firms_crudo_sp*.csv`):**
+- **Reconstrucción histórica (read-only sobre `data/raw/firms_crudo_sp*.csv`):**
 ```powershell
-python -X utf8 -m humo_platform.cli reconstruct-history --export-version 1.1.1
+python -X utf8 -m humo_platform.cli reconstruct-history --export-version 1.3.2
 ```
 - **Ingesta incremental multisensor desde NASA FIRMS API:**
 ```powershell
@@ -49,3 +49,14 @@ python -X utf8 -m humo_platform.cli status
 $env:HUMO_TEST_POSTGIS_URL='postgresql+psycopg://humo:humo_dev_password@localhost:5433/humo_v1_1_1'
 python -X utf8 -m pytest -v
 ```
+
+## 6. Respaldo de los datos que Git no guarda
+Un respaldo nunca se pisa: usar una carpeta nueva cada vez, en otro disco. Repetirlo después de cada descarga.
+```powershell
+python -X utf8 src/respaldo_datos.py crear --destino E:/respaldos/AAAA-MM-DD
+python -X utf8 src/respaldo_datos.py verificar --destino E:/respaldos/AAAA-MM-DD
+python -X utf8 src/respaldo_datos.py restaurar --destino E:/respaldos/AAAA-MM-DD --solo "data/raw/firms_crudo_sp*"
+```
+- **Primer respaldo:** 25/12/2026, 266 archivos y 433,7 MB. SHA-256 de su `MANIFIESTO.json`: `6b8a5ae2a4047e3a9ed860c5b5d7736cc58f813a7a46c2e5633b7706a466417b`. El manifiesto lista archivos locales y no se publica.
+- **No incluye** `.env` (secretos) ni la base PostGIS de Docker.
+- **Falta una copia fuera de esta computadora.**

@@ -327,6 +327,8 @@ def test_ver006_known_limitations_documented_without_arbitrary_threshold_tuning(
 # --------------------------------------------------------------------------- VER-007
 def test_ver007_multisensor_pilot_speed_and_consistency():
     pilot_files = sorted(glob.glob("data/platform/raw/multisensor_pilot_2025/*.csv"))
+    if not pilot_files:
+        pytest.skip("multisensor_pilot_2025 is not in Git: restore it with src/respaldo_datos.py (docs/platform/OPERATIONS.md)")
     assert len(pilot_files) == 4
     recs = []
     for p in pilot_files:

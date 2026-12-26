@@ -1,10 +1,11 @@
-"""v1.3.2: honest wording, Cordón Caulle emission point, site history."""
+"""v1.3.2: honest wording, Cordón Caulle emission point, site history, raw-data backup."""
 from __future__ import annotations
 
 import json
 from datetime import datetime, timedelta, timezone
 
 import pandas as pd
+import pytest
 
 from humo_platform.config import Settings
 from humo_platform.engine.associator import associate_detections
@@ -15,6 +16,7 @@ from humo_platform.engine.site_history import SiteHistory
 from humo_platform.ingestion.normalizer import normalize_firms_dataframe
 from humo_platform.models.domain import EvidenceTier, ExternalEvidenceRecord
 from humo_platform.pipeline import HumoPipeline
+from src.respaldo_datos import crear, restaurar, verificar
 
 T0 = datetime(2020, 1, 15, 5, 0, tzinfo=timezone.utc)
 CAULLE = (-40.5213, -72.1475)
@@ -90,3 +92,27 @@ def test_event_card_end_to_end_and_history_survives_new_evidence(tmp_path):
     after = pipe.repo.explain_event(eid)
     assert after["classification_rationale"]["site_history"]["status"] == "recurrent" and after["plain_language_es"]["warnings"] == card["warnings"]
     assert "43 de 118" in pipe.repo.get_status_summary()["coverage_note_es"]
+
+
+# ---------------------------------------------------------------- backup
+def test_backup_round_trip_never_overwrites(tmp_path):
+    src, dst, new = tmp_path / "src", tmp_path / "bk", tmp_path / "new"
+    (src / "data/raw").mkdir(parents=True)
+    (src / "data/raw/ñandú.csv").write_text("a", encoding="utf-8")
+    (src / "data/in_git.csv").write_text("b")
+    (src / "data/.env").write_text("SECRET")
+    m = crear(src, dst, en_git={"data/in_git.csv"})
+    assert list(m["archivos"]) == ["data/raw/ñandú.csv"] and verificar(dst) == []
+    with pytest.raises(FileExistsError):
+        crear(src, dst, en_git=set())
+    assert restaurar(dst, new) == (1, 0) and restaurar(dst, new) == (0, 1)
+    with pytest.raises(ValueError):
+        crear(src, src / "copia", en_git=set())
+    bad = json.loads((dst / "MANIFIESTO.json").read_text(encoding="utf-8"))
+    for r in ("../fuera.txt", "data/../../fuera.txt", str(tmp_path / "fuera.txt"), ".env"):
+        (dst / "malo").mkdir(exist_ok=True)
+        (dst / "malo/MANIFIESTO.json").write_text(json.dumps(bad | {"archivos": {r: {"bytes": 1, "sha256": "x"}}}), encoding="utf-8")
+        with pytest.raises(ValueError):
+            restaurar(dst / "malo", new)
+    (dst / "data/raw/ñandú.csv").write_text("changed", encoding="utf-8")
+    assert verificar(dst) == ["alterado: data/raw/ñandú.csv"]
