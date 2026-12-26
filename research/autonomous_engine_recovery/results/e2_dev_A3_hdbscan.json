@@ -1,0 +1,170 @@
+[
+ {
+  "params": {
+   "km_per_day": 0.25,
+   "min_cluster_size": 5
+  },
+  "f1": 0.8659,
+  "se": 0.0341,
+  "p": 0.9756,
+  "r": 0.8409,
+  "events_per_complex": 6.714,
+  "merged": 4,
+  "n": 42,
+  "sec": 1.87
+ },
+ {
+  "params": {
+   "km_per_day": 0.25,
+   "min_cluster_size": 3
+  },
+  "f1": 0.835,
+  "se": 0.042,
+  "p": 0.9762,
+  "r": 0.8109,
+  "events_per_complex": 41.0,
+  "merged": 2,
+  "n": 42,
+  "sec": 2.08
+ },
+ {
+  "params": {
+   "km_per_day": 0.5,
+   "min_cluster_size": 3
+  },
+  "f1": 0.8172,
+  "se": 0.0409,
+  "p": 0.9762,
+  "r": 0.7814,
+  "events_per_complex": 29.143,
+  "merged": 2,
+  "n": 42,
+  "sec": 1.86
+ },
+ {
+  "params": {
+   "km_per_day": 0.5,
+   "min_cluster_size": 5
+  },
+  "f1": 0.8171,
+  "se": 0.0418,
+  "p": 0.9642,
+  "r": 0.7884,
+  "events_per_complex": 25.071,
+  "merged": 6,
+  "n": 42,
+  "sec": 1.44
+ },
+ {
+  "params": {
+   "km_per_day": 1,
+   "min_cluster_size": 5
+  },
+  "f1": 0.7827,
+  "se": 0.0435,
+  "p": 0.9403,
+  "r": 0.7679,
+  "events_per_complex": 13.19,
+  "merged": 8,
+  "n": 42,
+  "sec": 1.4
+ },
+ {
+  "params": {
+   "km_per_day": 1,
+   "min_cluster_size": 3
+  },
+  "f1": 0.7619,
+  "se": 0.0504,
+  "p": 0.9524,
+  "r": 0.7553,
+  "events_per_complex": 21.071,
+  "merged": 4,
+  "n": 42,
+  "sec": 1.68
+ },
+ {
+  "params": {
+   "km_per_day": 2,
+   "min_cluster_size": 5
+  },
+  "f1": 0.6902,
+  "se": 0.0539,
+  "p": 0.9062,
+  "r": 0.7142,
+  "events_per_complex": 29.262,
+  "merged": 11,
+  "n": 42,
+  "sec": 1.41
+ },
+ {
+  "params": {
+   "km_per_day": 2,
+   "min_cluster_size": 3
+  },
+  "f1": 0.5765,
+  "se": 0.0589,
+  "p": 0.9524,
+  "r": 0.5586,
+  "events_per_complex": 28.69,
+  "merged": 4,
+  "n": 42,
+  "sec": 1.61
+ },
+ {
+  "params": {
+   "km_per_day": 0.5,
+   "min_cluster_size": 2
+  },
+  "f1": 0.487,
+  "se": 0.064,
+  "p": 0.9762,
+  "r": 0.4572,
+  "events_per_complex": 81.833,
+  "merged": 2,
+  "n": 42,
+  "sec": 2.82
+ },
+ {
+  "params": {
+   "km_per_day": 0.25,
+   "min_cluster_size": 2
+  },
+  "f1": 0.4546,
+  "se": 0.0647,
+  "p": 0.9762,
+  "r": 0.4314,
+  "events_per_complex": 84.119,
+  "merged": 2,
+  "n": 42,
+  "sec": 5.5
+ },
+ {
+  "params": {
+   "km_per_day": 1,
+   "min_cluster_size": 2
+  },
+  "f1": 0.4437,
+  "se": 0.0616,
+  "p": 0.9762,
+  "r": 0.4091,
+  "events_per_complex": 77.429,
+  "merged": 2,
+  "n": 42,
+  "sec": 2.1
+ },
+ {
+  "params": {
+   "km_per_day": 2,
+   "min_cluster_size": 2
+  },
+  "f1": 0.4257,
+  "se": 0.0562,
+  "p": 1.0,
+  "r": 0.3539,
+  "events_per_complex": 64.167,
+  "merged": 0,
+  "n": 42,
+  "sec": 2.11
+ }
+]

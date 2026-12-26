@@ -1,0 +1,68 @@
+{
+ "n": {
+  "DEV": 39,
+  "TEST": 19
+ },
+ "envelope_over_area": {
+  "DEV": {
+   "p10": 0.88,
+   "p50": 2.26,
+   "p90": 3.9
+  },
+  "TEST": {
+   "p10": 0.38,
+   "p50": 1.74,
+   "p90": 7.39
+  }
+ },
+ "models": {
+  "n": {
+   "coef": [
+    0.912,
+    0.943
+   ],
+   "loo_rmse_log10": 0.302,
+   "test_rmse_log10": 0.535,
+   "test_median_factor": 1.68,
+   "interval90_factor": 3.18,
+   "test_coverage90": [
+    13,
+    19
+   ]
+  },
+  "envelope": {
+   "coef": [
+    -0.59,
+    1.114
+   ],
+   "loo_rmse_log10": 0.27,
+   "test_rmse_log10": 0.503,
+   "test_median_factor": 1.66,
+   "interval90_factor": 2.99,
+   "test_coverage90": [
+    13,
+    19
+   ]
+  },
+  "n+envelope": {
+   "coef": [
+    -0.387,
+    0.135,
+    0.96
+   ],
+   "loo_rmse_log10": 0.273,
+   "test_rmse_log10": 0.504,
+   "test_median_factor": 1.64,
+   "interval90_factor": 2.99,
+   "test_coverage90": [
+    13,
+    19
+   ]
+  },
+  "envelope_as_area (current)": {
+   "test_rmse_log10": 0.526,
+   "test_median_factor": 2.06
+  }
+ },
+ "selected": "envelope"
+}

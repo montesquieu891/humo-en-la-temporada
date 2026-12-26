@@ -1,0 +1,425 @@
+{
+ "https://download.pangaea.de/dataset/941127/files/FireScar_CL_Summary_1985-2018.xlsx": {
+  "bytes": 2379123,
+  "sha256": "05ef27ede080e6829770e4c7d2f9921a46bffeff50685244229ea1e54ef6fc1e",
+  "url": "https://download.pangaea.de/dataset/941127/files/FireScar_CL_Summary_1985-2018.xlsx"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2012/modis_2012_Argentina.csv": {
+  "bytes": 4903703,
+  "rows_country": 61883,
+  "rows_kept": 403,
+  "sha256": "d2d0c9a8af8aedebfc6dddbd813072be81e879291ba70990d931e91c1195a5f3",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2012/modis_2012_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2012/modis_2012_Chile.csv": {
+  "bytes": 586878,
+  "rows_country": 7411,
+  "rows_kept": 2940,
+  "sha256": "8ef73f85e4f81191ddc82c12c29f8569b126e98186f4e83f3b0629d8a7851f44",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2012/modis_2012_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2013/modis_2013_Argentina.csv": {
+  "bytes": 5280563,
+  "rows_country": 66549,
+  "rows_kept": 196,
+  "sha256": "ce5650fc3939a750ea5c4ce1a00a0b8f76878743bc0fe6818154a3805b90df0c",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2013/modis_2013_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2013/modis_2013_Chile.csv": {
+  "bytes": 529441,
+  "rows_country": 6713,
+  "rows_kept": 2631,
+  "sha256": "1427ffc32505176703811a7e8e914f93e666e82fa4956c926d9db8363de78725",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2013/modis_2013_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2014/modis_2014_Argentina.csv": {
+  "bytes": 2921271,
+  "rows_country": 36816,
+  "rows_kept": 213,
+  "sha256": "2ae44f8ccee2d7206a32b4088d4fc5b799c7896b30226939d8405e64655d16cf",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2014/modis_2014_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2014/modis_2014_Chile.csv": {
+  "bytes": 566674,
+  "rows_country": 7147,
+  "rows_kept": 2478,
+  "sha256": "c53edb3a3310bcf28c5ef8eff16eca5d42bf5e3a7105f07a8707ea25b9d5dd50",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2014/modis_2014_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2015/modis_2015_Argentina.csv": {
+  "bytes": 3572980,
+  "rows_country": 45133,
+  "rows_kept": 1679,
+  "sha256": "cc3f70d1834553afa533ada41dbda6b5c94c2827fd00b78b150c52140171f320",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2015/modis_2015_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2015/modis_2015_Chile.csv": {
+  "bytes": 756992,
+  "rows_country": 9559,
+  "rows_kept": 4554,
+  "sha256": "30fe437e28ea7289f7f25c827f08006432df1b3236babc6a78ae0476310e3cfa",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2015/modis_2015_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2016/modis_2016_Argentina.csv": {
+  "bytes": 4397743,
+  "rows_country": 55402,
+  "rows_kept": 636,
+  "sha256": "3fffbd2eeb8a1888d8770ea6fac05a608bb3a51cf128126659797d256cf9a580",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2016/modis_2016_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2016/modis_2016_Chile.csv": {
+  "bytes": 558505,
+  "rows_country": 7069,
+  "rows_kept": 2859,
+  "sha256": "14e3c5bb212d4c8f4846e77becec475d6e5b73ff3e2c89a2a1da87101e27a40b",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2016/modis_2016_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2017/modis_2017_Argentina.csv": {
+  "bytes": 4788746,
+  "rows_country": 60280,
+  "rows_kept": 204,
+  "sha256": "5240365806bb8161b9afa5421c5020f492c8602973ff1db3d84726f8341375d0",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2017/modis_2017_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2017/modis_2017_Chile.csv": {
+  "bytes": 1315453,
+  "rows_country": 16504,
+  "rows_kept": 3034,
+  "sha256": "386b8fbb1934d5b0981549d27ebc10df8f273ac6542492b282371aa25e9a53cc",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2017/modis_2017_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2018/modis_2018_Argentina.csv": {
+  "bytes": 4443653,
+  "rows_country": 55399,
+  "rows_kept": 237,
+  "sha256": "d0dd7be6b8b323854d7540499c6089937d086e113d98407b4901967a52ab45ff",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2018/modis_2018_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2018/modis_2018_Chile.csv": {
+  "bytes": 573150,
+  "rows_country": 7172,
+  "rows_kept": 2749,
+  "sha256": "12ad07011b09def899da75dd793e5a954a11a82d32ca59299a53f862c697db8a",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2018/modis_2018_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2019/modis_2019_Argentina.csv": {
+  "bytes": 4043829,
+  "rows_country": 50370,
+  "rows_kept": 603,
+  "sha256": "bcb2bf07943e312f6d61ccd69008a40a09e22216ede34867d59ce88dc56d11d2",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2019/modis_2019_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2019/modis_2019_Chile.csv": {
+  "bytes": 611853,
+  "rows_country": 7635,
+  "rows_kept": 2995,
+  "sha256": "725a48a8531514edeb619351b10496ecbf883a4dc604e21c10b816536f40f5b7",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2019/modis_2019_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2020/modis_2020_Argentina.csv": {
+  "bytes": 9972297,
+  "rows_country": 124094,
+  "rows_kept": 669,
+  "sha256": "59d485a2c6a4acc088d90c481d71d34901d1e2b3a5a16d57689865c76aa3a1cf",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2020/modis_2020_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2020/modis_2020_Chile.csv": {
+  "bytes": 677635,
+  "rows_country": 8456,
+  "rows_kept": 3316,
+  "sha256": "a64eae582638e4b646a56962e4d496401e061d7d0e0afe98406ab062250b42a8",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2020/modis_2020_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2021/modis_2021_Argentina.csv": {
+  "bytes": 4566299,
+  "rows_country": 56867,
+  "rows_kept": 933,
+  "sha256": "04cc5b10dfacea4775c1b8bc0a9d1fa7721a21a84c3d396dfca0ac0608d1d857",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2021/modis_2021_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2021/modis_2021_Chile.csv": {
+  "bytes": 605538,
+  "rows_country": 7564,
+  "rows_kept": 3086,
+  "sha256": "4f223ff2e3a181246ed618227a4a6961d58c96a46eec5e47b6ab758ad93f0643",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2021/modis_2021_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2022/modis_2022_Argentina.csv": {
+  "bytes": 6231134,
+  "rows_country": 77521,
+  "rows_kept": 145,
+  "sha256": "6c5ad252fda14943060fd37f04358bd482b6f107940981cdb1d6bd9be63c4627",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2022/modis_2022_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2022/modis_2022_Chile.csv": {
+  "bytes": 605800,
+  "rows_country": 7552,
+  "rows_kept": 3132,
+  "sha256": "189a11be2cf269fe6de0eb14c297cb60ba3bc9d1ebd658ccb87a499fb4d380ea",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2022/modis_2022_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2018/viirs-jpss1_2018_Argentina.csv": {
+  "bytes": 10703977,
+  "rows_country": 130089,
+  "rows_kept": 399,
+  "sha256": "57a59b01925e7354fa657e752b4cae8102d21e73dedd282b330599d5d1a4ed3f",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2018/viirs-jpss1_2018_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2018/viirs-jpss1_2018_Chile.csv": {
+  "bytes": 1070908,
+  "rows_country": 13009,
+  "rows_kept": 2169,
+  "sha256": "e4fe8198fdd96757faa73c09a80bfed2f2004150fc7e4f62ae4cd4766d05d47c",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2018/viirs-jpss1_2018_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2019/viirs-jpss1_2019_Argentina.csv": {
+  "bytes": 13216364,
+  "rows_country": 160664,
+  "rows_kept": 1977,
+  "sha256": "9e5781a47a8b532084d57febdf803b33dca0f5db0b0a23a03a644c80910e44fb",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2019/viirs-jpss1_2019_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2019/viirs-jpss1_2019_Chile.csv": {
+  "bytes": 2022884,
+  "rows_country": 24579,
+  "rows_kept": 6982,
+  "sha256": "3360a3f3b39dc60595508cf1ce7b308aca3e53cc86dc6ce9f91549ece70f9579",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2019/viirs-jpss1_2019_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2020/viirs-jpss1_2020_Argentina.csv": {
+  "bytes": 35781778,
+  "rows_country": 434775,
+  "rows_kept": 1847,
+  "sha256": "e7eed9444abba6dfe8aa9452f3e9a56967215014e3235ba53dce896d3ca663cc",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2020/viirs-jpss1_2020_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2020/viirs-jpss1_2020_Chile.csv": {
+  "bytes": 2204998,
+  "rows_country": 26798,
+  "rows_kept": 8555,
+  "sha256": "6c7102cb48be4feae3633b3d7449b65574e8b3d3cf1a3d4c16a333b900a3dbcb",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2020/viirs-jpss1_2020_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2021/viirs-jpss1_2021_Argentina.csv": {
+  "bytes": 16369735,
+  "rows_country": 198976,
+  "rows_kept": 3486,
+  "sha256": "8a2960d54581dce5927709c30db248eb31c30e712ec6e961455859336ada800b",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2021/viirs-jpss1_2021_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2021/viirs-jpss1_2021_Chile.csv": {
+  "bytes": 2034314,
+  "rows_country": 24713,
+  "rows_kept": 7995,
+  "sha256": "8315c76db8dc5e81c4c27e1e74c6b0924e9ebf6c70757cda3a4505f7cffb6752",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2021/viirs-jpss1_2021_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2022/viirs-jpss1_2022_Argentina.csv": {
+  "bytes": 25714477,
+  "rows_country": 312448,
+  "rows_kept": 619,
+  "sha256": "6bcc3e3be9461ecc92d8a2bb87950d97ef7620e7c2ec68f317692ea1a3d35e98",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2022/viirs-jpss1_2022_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2022/viirs-jpss1_2022_Chile.csv": {
+  "bytes": 2300860,
+  "rows_country": 27967,
+  "rows_kept": 9430,
+  "sha256": "6b92a7a9020f5a25085da65a82093ad036a28305f9b5ebc625d81dd64369f4ea",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2022/viirs-jpss1_2022_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2012/viirs-snpp_2012_Argentina.csv": {
+  "bytes": 15235582,
+  "rows_country": 189787,
+  "rows_kept": 383,
+  "sha256": "d685afc4b16b4fd654d504c1ce103be4494e64a07e522ca0d0ece68671e0707d",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2012/viirs-snpp_2012_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2012/viirs-snpp_2012_Chile.csv": {
+  "bytes": 1737573,
+  "rows_country": 21642,
+  "rows_kept": 8450,
+  "sha256": "60e8d51b189a89c6aa8f4f46e2e8b7d280a0a8cfdab9562174af7cf53626b138",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2012/viirs-snpp_2012_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2013/viirs-snpp_2013_Argentina.csv": {
+  "bytes": 19061532,
+  "rows_country": 237553,
+  "rows_kept": 576,
+  "sha256": "a45be3200412b4bbd7e6f78db57a1f4c2f81b7c55a2d0db1aeefd797a93dad68",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2013/viirs-snpp_2013_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2013/viirs-snpp_2013_Chile.csv": {
+  "bytes": 1907758,
+  "rows_country": 23764,
+  "rows_kept": 8386,
+  "sha256": "59ca55abd316aaf13202affd64ac33fbc25bd7a5038c3d213e1c21c0883c5957",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2013/viirs-snpp_2013_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2014/viirs-snpp_2014_Argentina.csv": {
+  "bytes": 10138373,
+  "rows_country": 126346,
+  "rows_kept": 852,
+  "sha256": "9caaa6cf0e690cad118511dfef83b50e2c73ddeeb1c3294960968f14488fdba3",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2014/viirs-snpp_2014_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2014/viirs-snpp_2014_Chile.csv": {
+  "bytes": 2009133,
+  "rows_country": 25021,
+  "rows_kept": 7373,
+  "sha256": "129ff951cc85afd8e9de7e1d8b68d146f991dc462ff8ea6167d44b653cb0cbc8",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2014/viirs-snpp_2014_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2015/viirs-snpp_2015_Argentina.csv": {
+  "bytes": 12124867,
+  "rows_country": 151071,
+  "rows_kept": 7385,
+  "sha256": "ba4514b7188785c6fb805a3263115ae6e704a0edaaa2f7960c2427dd94902a68",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2015/viirs-snpp_2015_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2015/viirs-snpp_2015_Chile.csv": {
+  "bytes": 2766725,
+  "rows_country": 34469,
+  "rows_kept": 16140,
+  "sha256": "d9a2923f7eaa5ab65d7fea38c5001356023ae6e29cabdd15961de1b7b50f4190",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2015/viirs-snpp_2015_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2016/viirs-snpp_2016_Argentina.csv": {
+  "bytes": 14556663,
+  "rows_country": 181421,
+  "rows_kept": 2849,
+  "sha256": "85c3d5f233762ba3f6b26d956d3b48590292e619fe0bce57cc514ff62a417515",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2016/viirs-snpp_2016_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2016/viirs-snpp_2016_Chile.csv": {
+  "bytes": 2004658,
+  "rows_country": 24967,
+  "rows_kept": 8739,
+  "sha256": "1189f8b200217b8cdbbbf14008b561242ef39c2fc56ece8eed663f4e3693dcde",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2016/viirs-snpp_2016_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2017/viirs-snpp_2017_Argentina.csv": {
+  "bytes": 16182697,
+  "rows_country": 201664,
+  "rows_kept": 714,
+  "sha256": "192ce79b159d9c0110ea97916ea339571301b3f12108ec7784ff70a599b03cfc",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2017/viirs-snpp_2017_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2017/viirs-snpp_2017_Chile.csv": {
+  "bytes": 4398957,
+  "rows_country": 54842,
+  "rows_kept": 8359,
+  "sha256": "3241722a7abd3e230ec6745eda70476e5707d488e621d2da9d39b6274b86a5bc",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2017/viirs-snpp_2017_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2018/viirs-snpp_2018_Argentina.csv": {
+  "bytes": 14836152,
+  "rows_country": 184924,
+  "rows_kept": 729,
+  "sha256": "9c236f96a58d65f11c7364d89e3c705a6812649aaf9f73080078ab0b76294e9e",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2018/viirs-snpp_2018_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2018/viirs-snpp_2018_Chile.csv": {
+  "bytes": 1849971,
+  "rows_country": 23042,
+  "rows_kept": 6996,
+  "sha256": "adbe875112d2cc6e51696133098c4c443806db755ca5682dbd9aff307f383b6f",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2018/viirs-snpp_2018_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2019/viirs-snpp_2019_Argentina.csv": {
+  "bytes": 12976401,
+  "rows_country": 161688,
+  "rows_kept": 1971,
+  "sha256": "b32417ae0437c0de9d5cca73c1214921fcd03e0575869bea6466d8056de9b26a",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2019/viirs-snpp_2019_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2019/viirs-snpp_2019_Chile.csv": {
+  "bytes": 1990774,
+  "rows_country": 24791,
+  "rows_kept": 7213,
+  "sha256": "249d99a517ec826c81972e249869c654af0de39d65f084700b3ed35f8e0c9758",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2019/viirs-snpp_2019_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2020/viirs-snpp_2020_Argentina.csv": {
+  "bytes": 35993088,
+  "rows_country": 448313,
+  "rows_kept": 1848,
+  "sha256": "48ca3db0721d41aa6f0457fc649ef5bf69141b13da964dac73ee1b708cf466f4",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2020/viirs-snpp_2020_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2020/viirs-snpp_2020_Chile.csv": {
+  "bytes": 2224611,
+  "rows_country": 27707,
+  "rows_kept": 8463,
+  "sha256": "b7fa9a8730acbedcbdac3afd9d92c5690004ff28e29ec3e3f3130147ac25304b",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2020/viirs-snpp_2020_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2021/viirs-snpp_2021_Argentina.csv": {
+  "bytes": 15895377,
+  "rows_country": 198060,
+  "rows_kept": 3808,
+  "sha256": "915bcb6794ab0c11663d9a3c71f4d9ff53bd5700d00ed4deda05ee101938a37c",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2021/viirs-snpp_2021_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2021/viirs-snpp_2021_Chile.csv": {
+  "bytes": 1980639,
+  "rows_country": 24669,
+  "rows_kept": 7679,
+  "sha256": "6b6354496f5317eef183226dcc8ac01517f5e58c94e8d926a05c07ec3406185a",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2021/viirs-snpp_2021_Chile.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2022/viirs-snpp_2022_Argentina.csv": {
+  "bytes": 25114506,
+  "rows_country": 312925,
+  "rows_kept": 629,
+  "sha256": "c441a07213b84debd04623dde97cc38ac7ebc7286c864f236a0140a6ede7911c",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2022/viirs-snpp_2022_Argentina.csv"
+ },
+ "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2022/viirs-snpp_2022_Chile.csv": {
+  "bytes": 2360998,
+  "rows_country": 29420,
+  "rows_kept": 9982,
+  "sha256": "6b5255b0f5f2cae3cb3a9fd4c71b2ea16b48b025f1352622c44ded794ab5f453",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2022/viirs-snpp_2022_Chile.csv"
+ },
+ "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/patagonian_fires/patagonian_fires.dbf": {
+  "bytes": 117546,
+  "sha256": "4c3e8c638a0bfb606aed9633a57a0238d42532db2e5b6601e9a22acef567d83f",
+  "url": "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/patagonian_fires/patagonian_fires.dbf"
+ },
+ "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/patagonian_fires/patagonian_fires.prj": {
+  "bytes": 145,
+  "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+  "url": "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/patagonian_fires/patagonian_fires.prj"
+ },
+ "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/patagonian_fires/patagonian_fires.shp": {
+  "bytes": 5560292,
+  "sha256": "1f7378814297a30ce79fc7247923136e209e276c8f744aedbe03fd1815e5ccb1",
+  "url": "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/patagonian_fires/patagonian_fires.shp"
+ },
+ "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/patagonian_fires/patagonian_fires.shx": {
+  "bytes": 2004,
+  "sha256": "a2051ff7d57c040d36165827390d52fdd0a63350d7836f511359d77c7dfb13ab",
+  "url": "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/patagonian_fires/patagonian_fires.shx"
+ },
+ "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/study_area/study_area.dbf": {
+  "bytes": 34,
+  "sha256": "06f7428ca6f3f8dbc06abe0a15a74c755de651040bf8db2d7099ca433c820fa7",
+  "url": "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/study_area/study_area.dbf"
+ },
+ "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/study_area/study_area.prj": {
+  "bytes": 335,
+  "sha256": "de5c1395a1ffc517ee2112b217c89595d01a7944eb65374c06547d4771b29167",
+  "url": "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/study_area/study_area.prj"
+ },
+ "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/study_area/study_area.shp": {
+  "bytes": 276120,
+  "sha256": "dad4a9b3d9bcd12eacc546bc5f5c32a94e8628d7cf225ec3bf9076b3fb784a5e",
+  "url": "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/study_area/study_area.shp"
+ },
+ "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/study_area/study_area.shx": {
+  "bytes": 108,
+  "sha256": "8f23ec298def8192933e1cd7383350b1dfdb902f07f723c0533dabacf2a82646",
+  "url": "https://raw.githubusercontent.com/barberaivan/patagonian_fires/9cde0334d532797707e4b0cca6af58c349612d33/study_area/study_area.shx"
+ }
+}
