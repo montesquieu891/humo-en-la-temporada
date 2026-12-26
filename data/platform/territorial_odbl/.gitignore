@@ -1,0 +1,3 @@
+# Los crudos y los GeoParquet no se versionan; los manifiestos sí.
+raw/
+*.parquet

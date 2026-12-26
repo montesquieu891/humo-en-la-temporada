@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "ign_vial_nacional@2026-12-25#6466305a",
+  "layer_key": "ign_vial_nacional",
+  "catalog_id": "INF-04",
+  "theme": "rutas",
+  "role": "principal",
+  "schema": "territorial",
+  "source_agency": "IGN, con datos de Vialidad Nacional",
+  "source_url": "https://wms.ign.gob.ar/geoserver/ign/ows",
+  "source_layer_name": "ign:vial_nacional",
+  "license_status": "ambiguous",
+  "license_text": "Libre uso de la información, cumpliendo con la cita adecuada (texto propio del IGN)",
+  "redistribution_allowed": true,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "Metadato del IGN: 24/10/2021. Es la fecha del metadato, no necesariamente la de cada tramo.",
+  "retrieved_at_utc": "2026-12-25T15:04:10Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 113,
+  "retrieved_count": 113,
+  "counts": {
+    "read": 113,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 113,
+    "in_aoi": 111,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "unknown",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/ign_vial_nacional/20261225T150410Z",
+  "raw_sha256": {
+    "page_000.json": "26568d03e58e8b145801de81caadcd5bcd766ddd83fb611f9db2bf8848ed9cf2"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "",
+  "supersedes": null,
+  "content_sha256": "6466305ae4232f4a96eb9f5c9564e174d63657c48674a10523ba3cebf4e1165a",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 337773,
+    "sha256": "fa984bd379362261401843c31e2068f0fca74f324ea6470a1d98651898b12dfb"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "indec_departamentos@2026-12-25#eabe16f8",
+  "layer_key": "indec_departamentos",
+  "catalog_id": "ADM-02",
+  "theme": "administrativo",
+  "role": "principal",
+  "schema": "territorial",
+  "source_agency": "INDEC",
+  "source_url": "https://geonode.indec.gob.ar/geoserver/ows",
+  "source_layer_name": "geonode:departamentos",
+  "license_status": "ambiguous",
+  "license_text": "CC BY 4.0 en datos.gob.ar para radios censales; el WFS declara NONE",
+  "redistribution_allowed": null,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "La fuente no declara la fecha que representa.",
+  "retrieved_at_utc": "2026-12-25T15:04:07Z",
+  "osm_base": null,
+  "source_crs": 3857,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 14,
+  "retrieved_count": 14,
+  "counts": {
+    "read": 14,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 1,
+    "repeated_uid": 0,
+    "rows": 13,
+    "in_aoi": 12,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "complete",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/indec_departamentos/20261225T150407Z",
+  "raw_sha256": {
+    "page_000.json": "b3748f4fd44a686f1e3ac721b5060008c133ff80beaf81fdb82d1e106bce37fb"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "",
+  "supersedes": null,
+  "content_sha256": "eabe16f859ee0189547b2c0b2946097107fcc0cd5336d51b9908979cfb8d597b",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 760764,
+    "sha256": "1b2c9a3345a7b1bd3ffc095e1951219ab871cf259c5be312d7d2701d1e6c156f"
+  }
+}

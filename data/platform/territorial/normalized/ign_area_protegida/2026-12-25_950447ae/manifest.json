@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "ign_area_protegida@2026-12-25#950447ae",
+  "layer_key": "ign_area_protegida",
+  "catalog_id": "AP-02",
+  "theme": "areas_protegidas",
+  "role": "principal",
+  "schema": "territorial",
+  "source_agency": "IGN",
+  "source_url": "https://wms.ign.gob.ar/geoserver/ign/ows",
+  "source_layer_name": "ign:area_protegida",
+  "license_status": "ambiguous",
+  "license_text": "Libre uso de la información, cumpliendo con la cita adecuada (texto propio del IGN)",
+  "redistribution_allowed": true,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "Metadato del IGN: 26/04/2019. Cada polígono cita su norma o fuente.",
+  "retrieved_at_utc": "2026-12-25T15:04:06Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 23,
+  "retrieved_count": 23,
+  "counts": {
+    "read": 23,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 23,
+    "in_aoi": 21,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "unknown",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/ign_area_protegida/20261225T150406Z",
+  "raw_sha256": {
+    "page_000.json": "675af057b4776b5eaa9ac4b9fe43a30bf38b477e1b4b077e6409674840b202ac"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "Principal para unidades provinciales; contraste para las nacionales. Hay categorías superpuestas (parque, reserva, biosfera): no sumar superficies.",
+  "supersedes": null,
+  "content_sha256": "950447ae7871661d53c4dd136e1ac3674bfc7b15a1f126ac4199a08f46bba874",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 924845,
+    "sha256": "c0b4ad4dc8c89511977b65931d06db21adf8129996d4e624865279b352e8beb0"
+  }
+}

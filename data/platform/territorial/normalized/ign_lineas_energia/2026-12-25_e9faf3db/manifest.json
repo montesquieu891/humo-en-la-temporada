@@ -1,0 +1,57 @@
+{
+  "layer_version_id": "ign_lineas_energia@2026-12-25#e9faf3db",
+  "layer_key": "ign_lineas_energia",
+  "catalog_id": "INF-08",
+  "theme": "alta_tension",
+  "role": "contraste",
+  "schema": "territorial",
+  "source_agency": "IGN",
+  "source_url": "https://wms.ign.gob.ar/geoserver/ign/ows",
+  "source_layer_name": "ign:lineas_de_energia_AT030",
+  "license_status": "ambiguous",
+  "license_text": "Libre uso de la información, cumpliendo con la cita adecuada (texto propio del IGN)",
+  "redistribution_allowed": true,
+  "commercial_allowed": null,
+  "reference_date": null,
+  "reference_note": "La fuente no declara la fecha que representa.",
+  "retrieved_at_utc": "2026-12-25T15:04:13Z",
+  "osm_base": null,
+  "source_crs": 4326,
+  "stored_crs": 4326,
+  "nominal_scale": null,
+  "positional_uncertainty_m": null,
+  "expected_count": 1781,
+  "retrieved_count": 1781,
+  "counts": {
+    "read": 1781,
+    "null_geometry": 0,
+    "degenerate_dropped": 0,
+    "outside_area_dropped": 0,
+    "repeated_uid": 0,
+    "rows": 1781,
+    "in_aoi": 1734,
+    "repaired": 0,
+    "repair_needs_review": 0
+  },
+  "area_requested": [
+    -72.55,
+    -43.58,
+    -70.25,
+    -39.22
+  ],
+  "coverage_status": "unknown",
+  "thematic_accuracy": null,
+  "raw_dir": "territorial/raw/ign_lineas_energia/20261225T150413Z",
+  "raw_sha256": {
+    "page_000.json": "3a6628eac8a0c5a14ac64f686d71906fc2b054f91f2b7f7c0213ac259942de2d"
+  },
+  "normalizer_version": "1.0.0",
+  "notes": "No distingue bien la tensión y puede tener tramos obsoletos.",
+  "supersedes": null,
+  "content_sha256": "e9faf3db60241930045f6cc16cd48b822d0250c9e1a190dbb39c78e1374d3214",
+  "file": {
+    "name": "layer.parquet",
+    "bytes": 292289,
+    "sha256": "07bb084bd891ad2d8a6535e80443731363af9e124f71aaaed1013d98af33c1a1"
+  }
+}
