@@ -1,0 +1,88 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-integrity:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package and dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Check repository integrity
+        run: python scripts/check_repo.py
+
+      - name: Measure architecture metrics
+        run: python docs/architecture/measure.py
+
+      - name: Run pytest suite (clean clone, no reserved audit)
+        env:
+          PYTHONPATH: .
+        run: python -m pytest -q --tb=short
+
+  postgis-migrations:
+    runs-on: ubuntu-latest
+    services:
+      postgis:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_USER: humo
+          POSTGRES_PASSWORD: humo_dev_password
+          POSTGRES_DB: humo
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PostgreSQL client and package
+        run: |
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends postgresql-client
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Apply SQL migrations twice (idempotency check)
+        env:
+          PGPASSWORD: humo_dev_password
+        run: |
+          for pass in 1 2; do
+            echo "Migration pass $pass"
+            for f in \
+              migrations/001_init_postgis.sql \
+              migrations/002_v1_1_0_hardening.sql \
+              migrations/003_external_evidence.sql \
+              migrations/004_v1_3_1_evidence_governance.sql \
+              migrations/005_missing_values.sql; do
+              psql -h localhost -U humo -d humo -v ON_ERROR_STOP=1 -f "$f"
+            done
+          done
+
+      - name: Run PostGIS integration tests
+        env:
+          PYTHONPATH: .
+          HUMO_TEST_POSTGIS_URL: postgresql+psycopg://humo:humo_dev_password@localhost:5432/humo
+        run: python -m pytest -m "postgis and not catalogue_db" -q --tb=short

@@ -17,6 +17,12 @@ from humo_platform.models.domain import (
 )
 
 
+# "legacy_v1_3": a catalogued volcano nearby can decide the tier (rules R3 and R3B). Default; published labels depend on it.
+# "proximity_free_v1": only the FIRMS `type` of the detections or external evidence can; distance to a volcano is a flag.
+# FIRMS computes `type` with its own inventories, so this policy removes HUMO's proximity rule, not the provider's.
+CLASSIFICATION_POLICIES = ("legacy_v1_3", "proximity_free_v1")
+
+
 @dataclass
 class ClassificationResult:
     evidence_tier: EvidenceTier
@@ -72,7 +78,7 @@ def count_independent_overpasses(
                     "start_utc": cur[0].acq_datetime_utc.isoformat(),
                     "end_utc": cur[-1].acq_datetime_utc.isoformat(),
                     "detection_count": len(cur),
-                    "frp_sum_mw": round(sum(float(x.frp_mw) for x in cur), 3),
+                    "frp_sum_mw": round(sum(float(x.frp_mw) for x in cur if x.frp_mw is not None), 3),
                 })
                 cur = [d]
         overpasses.append({
@@ -81,7 +87,7 @@ def count_independent_overpasses(
             "start_utc": cur[0].acq_datetime_utc.isoformat(),
             "end_utc": cur[-1].acq_datetime_utc.isoformat(),
             "detection_count": len(cur),
-            "frp_sum_mw": round(sum(float(x.frp_mw) for x in cur), 3),
+            "frp_sum_mw": round(sum(float(x.frp_mw) for x in cur if x.frp_mw is not None), 3),
         })
 
     return len(overpasses), overpasses
@@ -92,6 +98,7 @@ def classify_event_evidence(
     external_evidence: Optional[list[ExternalEvidenceRecord]] = None,
     overpass_gap_minutes: float = 30.0,
     site_history: Optional[dict] = None,
+    classification_policy: str = "legacy_v1_3",
 ) -> ClassificationResult:
     """
     Classify an event separating:
@@ -99,7 +106,11 @@ def classify_event_evidence(
     2) Semantic phenomenon tier (requires external evidence for 'externally_confirmed_wildfire')
     3) Volcanic/persistent source detection via FIRMS type OR cataloged volcano edifice match
     `site_history` and known emission points only add flags and rationale: they never change a tier.
+    `classification_policy`: see CLASSIFICATION_POLICIES. The default reproduces the published labels.
     """
+    if classification_policy not in CLASSIFICATION_POLICIES:
+        raise ValueError(f"unknown classification_policy: {classification_policy!r}")
+    proximity_decides = classification_policy == "legacy_v1_3"
     dets = [d for d in detections if getattr(d, "superseded_by", None) is None]
     if not dets:
         dets = list(detections)
@@ -112,7 +123,7 @@ def classify_event_evidence(
 
     nom_high = sum(1 for d in dets if d.confidence_tier in {"nominal", "high"})
     low_only = sum(1 for d in dets if d.confidence_tier == "low")
-    frp_max = max(float(d.frp_mw) for d in dets)
+    frp_max = max((float(d.frp_mw) for d in dets if d.frp_mw is not None), default=0.0)
 
     n_overpasses, overpass_summaries = count_independent_overpasses(dets, overpass_gap_minutes=overpass_gap_minutes)
     frp_max_op_sum = max((o["frp_sum_mw"] for o in overpass_summaries), default=0.0)
@@ -156,6 +167,9 @@ def classify_event_evidence(
         and outside_edifice_non_volcanic >= 2
         and (max_dist_to_volcano > volcano_match[0].caution_radius_km or static_count / n <= 0.5)
     )
+    if not proximity_decides:
+        # Mixed means the provider typed some detections as volcanic and at least two as something else, wherever they are.
+        is_mixed_volcanic_ambiguous = volcano_type_count > 0 and static_count / n <= 0.5 and n - static_count >= 2
 
     # 1. Thermal persistence tier (strictly observational)
     if len(sensors) > 1:
@@ -171,7 +185,12 @@ def classify_event_evidence(
 
     # 2. External confirmation status
     ext_records = external_evidence or []
-    assessment = assess_external_evidence(ext_records)
+    event_window = (min(d.acq_datetime_utc for d in dets), max(d.acq_datetime_utc for d in dets))
+    assessment = assess_external_evidence(
+        ext_records,
+        event_window=event_window,
+        event_radius_km=max_radius_from_centroid_km,
+    )
     ext_status: ExternalConfirmationStatus = assessment.status
     imposed_tier = tier_from_assessment(assessment)
 
@@ -186,7 +205,7 @@ def classify_event_evidence(
     elif is_mixed_volcanic_ambiguous:
         tier = "unclassified"
         rule_id = "R3B_MIXED_VOLCANIC_AND_NON_VOLCANIC_AMBIGUOUS"
-    elif static_share > 0.5 or within_volcano_edifice:
+    elif static_share > 0.5 or (proximity_decides and within_volcano_edifice):
         tier = "volcanic_or_persistent_source"
         rule_id = "R3_VOLCANIC_OR_STATIC_SOURCE"
     elif water_count > n / 2.0 or (nom_high == 0 and low_only >= 2):
@@ -212,7 +231,8 @@ def classify_event_evidence(
     # Sentinel-2: the "no validation" flag is only true when there is no usable observation.
     # Records without observation_status predate v1.3.1 (wrong radiometry) and cannot set any Sentinel-2 flag.
     s2_records = [e for e in ext_records if e.evidence_type == "sentinel2_dnbr" and e.observation_status and not e.superseded_by_record_id]
-    s2_scar = any(e.stance == "supports" and e.s2_scar_observed for e in s2_records)
+    counted = set(assessment.favourable)  # a record the policy rejects corroborates nothing
+    s2_scar = any(e.record_id in counted and e.s2_scar_observed for e in s2_records)
     s2_no_scar = any(e.s2_scar_observed is False for e in s2_records)
     s2_unattributed = any(e.observation_status in {"burn_scar_ambiguous_attribution", "scar_signal_not_robust"} for e in s2_records)
     if not (s2_scar or s2_no_scar or s2_unattributed):
@@ -236,6 +256,10 @@ def classify_event_evidence(
         uncertainty_flags.append("contains_type3_water_edge_detections")
     if low_only > 0 and low_only / n >= 0.3:
         uncertainty_flags.append("high_share_low_confidence_detections")
+    if any(d.frp_mw is None for d in dets):
+        uncertainty_flags.append("fire_power_not_reported")
+    if any(d.confidence_tier == "unknown" for d in dets):
+        uncertainty_flags.append("unknown_detection_confidence")
     if is_mixed_volcanic_ambiguous:
         uncertainty_flags.append("mixed_volcanic_and_vegetation_thermal_signal")
     any_det_near_volcano = volcano_match is not None or any(
@@ -243,6 +267,8 @@ def classify_event_evidence(
     )
     if any_det_near_volcano and tier != "volcanic_or_persistent_source":
         uncertainty_flags.append("proximity_to_cataloged_volcano_requires_verification")
+    if rule_id == "R3_VOLCANIC_OR_STATIC_SOURCE" and static_share <= 0.5:
+        uncertainty_flags.append("source_label_by_proximity_only")
     emission_hits = [h for h in (match_emission_point(float(d.latitude), float(d.longitude)) for d in dets) if h]
     emission_point = min(emission_hits, key=lambda h: h[1]) if emission_hits else None
     if emission_point and tier != "volcanic_or_persistent_source":
@@ -276,7 +302,7 @@ def classify_event_evidence(
         corroboration_flags.append("cataloged_volcano_proximity")
     if s2_scar:
         corroboration_flags.append("sentinel2_burned_surface_detected")
-    if any(e.evidence_type == "modis_mcd64a1" and e.stance == "supports" for e in ext_records):
+    if any(e.evidence_type == "modis_mcd64a1" and e.record_id in counted for e in ext_records):
         corroboration_flags.append("mcd64a1_burned_surface_detected")
 
     rationale = {
@@ -299,6 +325,8 @@ def classify_event_evidence(
         "external_evidence_count": len(ext_records),
         "external_evidence_assessment": assessment.as_dict(),
     }
+    if not proximity_decides:
+        rationale["classification_policy"] = classification_policy
     if emission_point:
         rationale["known_emission_point"] = {"source_id": emission_point[0].source_id, "name": emission_point[0].name, "distance_km": emission_point[1], "effect": "annotation_only"}
     if site_history:

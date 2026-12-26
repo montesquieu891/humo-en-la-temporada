@@ -179,6 +179,64 @@ def test_phase_1_3_bundle_confirms_nothing_under_v131_policy():
     assert {assess_external_evidence(v).status for v in by.values()} == {"unverified"}
 
 
+# ---------------------------------------------------------------- v1.3.3 red-team confirmation defects
+@pytest.mark.parametrize("bad_sha", ["TODO", "a" * 63, "g" * 64, "not_a_hash"])
+def test_defect_a_invalid_archive_sha256_rejected(bad_sha):
+    rec = doc(archive_sha256=bad_sha)
+    st, why = effective_stance(rec)
+    assert st == "unverified" and why == "invalid_archive_sha256"
+    assert assess_external_evidence([rec]).status == "unverified"
+
+
+@pytest.mark.parametrize("change,expected_why", [
+    ({"spatial_distance_km": 400.0}, "spatial_distance_exceeds_tolerance"),
+    ({"spatial_distance_km": -1.0}, "spatial_distance_exceeds_tolerance"),
+    ({"source_url": "ftp://example.org/doc.pdf"}, "invalid_source_url"),
+    ({"source_url": "not-a-url"}, "invalid_source_url"),
+    ({"source_url": "https:///no-host"}, "invalid_source_url"),
+])
+def test_defect_b_spatial_distance_and_url_validated(change, expected_why):
+    rec = doc(**change)
+    st, why = effective_stance(rec)
+    assert st == "unverified" and why == expected_why
+    assert assess_external_evidence([rec]).status == "unverified"
+
+
+def test_defect_c_temporal_date_inconsistency_rejected():
+    ev_win = (datetime(2025, 2, 20, 4, 0, tzinfo=timezone.utc), datetime(2025, 2, 22, 18, 0, tzinfo=timezone.utc))
+    # Without event_window: pre-2000, future, unreadable, or published before the fire it reports. Age alone is not a defect.
+    assert effective_stance(doc(event_date_reported="1999-01-01")) == ("unverified", "temporal_date_inconsistent")
+    assert effective_stance(doc(published_date="not-a-date")) == ("unverified", "temporal_date_inconsistent")
+    assert effective_stance(doc(published_date="2010-01-01", event_date_reported="2025-02-20")) == ("unverified", "temporal_date_inconsistent")
+    assert effective_stance(doc(published_date="2010-01-01"))[0] == "supports"
+    assert effective_stance(doc(published_date="2027-01-01")) == ("unverified", "temporal_date_inconsistent")
+    # With event_window: >30 days outside window or published more than 30 days before it starts
+    assert effective_stance(doc(event_date_reported="2024-12-01"), event_window=ev_win) == ("unverified", "temporal_date_inconsistent")
+    assert effective_stance(doc(event_date_reported="2025-04-15"), event_window=ev_win) == ("unverified", "temporal_date_inconsistent")
+    assert effective_stance(doc(published_date="2025-01-18"), event_window=ev_win) == ("unverified", "temporal_date_inconsistent")
+    # Valid historical 2014 event with matching event_window should pass
+    hist_win = (datetime(2014, 1, 10, 0, 0, tzinfo=timezone.utc), datetime(2014, 1, 12, 0, 0, tzinfo=timezone.utc))
+    assert effective_stance(doc(event_date_reported="2014-01-10", published_date="2014-01-11"), event_window=hist_win)[0] == "supports"
+
+
+@pytest.mark.parametrize("label,expected_why", [
+    ("agricultural_or_controlled_burn", "controlled_burn_cannot_confirm_wildfire"),
+    ("volcanic", "phenomenon_label_contradicts_wildfire_hypothesis"),
+    ("landfill_urban", "phenomenon_label_contradicts_wildfire_hypothesis"),
+    ("false_positive", "phenomenon_label_contradicts_wildfire_hypothesis"),
+])
+def test_defect_d_non_wildfire_label_cannot_confirm_wildfire(label, expected_why):
+    rec = doc(hypothesis="vegetation_fire", stance="supports", phenomenon_label=label)
+    assert effective_stance(rec) == ("unverified", expected_why)
+    assert assess_external_evidence([rec]).status == "unverified"
+
+
+def test_defect_d_controlled_burn_on_non_wildfire_origin_still_refutes():
+    rec = doc(hypothesis="non_wildfire_origin", stance="supports", phenomenon_label="agricultural_or_controlled_burn")
+    assert effective_stance(rec)[0] == "supports"
+    assert assess_external_evidence([rec]).status == "externally_refuted"
+
+
 # ---------------------------------------------------------------- PostGIS
 PG = pytest.mark.skipif(not os.getenv("HUMO_TEST_POSTGIS_URL"), reason="HUMO_TEST_POSTGIS_URL not set")
 
@@ -202,7 +260,9 @@ def test_postgis_every_confirmed_event_has_a_traceable_document():
     with eng.connect() as conn:
         orphans = conn.execute(text("""
             SELECT count(*) FROM fire_events f WHERE f.external_confirmation_status = 'externally_confirmed' AND NOT EXISTS (
-              SELECT 1 FROM external_evidence e WHERE e.event_id = f.event_id AND e.evidence_domain = 'documentary' AND e.stance = 'supports'
+              SELECT 1 FROM external_evidence e
+               WHERE (e.event_id = f.event_id OR e.event_id IN (SELECT m.event_id FROM fire_events m WHERE m.canonical_event_id = f.event_id))
+                 AND e.evidence_domain = 'documentary' AND e.stance = 'supports'
                  AND e.verification_class IN ('verified_primary_source','verified_secondary_source') AND e.temporal_match AND e.spatial_match)""")).scalar_one()
         assert orphans == 0
     eng.dispose()

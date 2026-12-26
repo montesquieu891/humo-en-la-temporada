@@ -61,7 +61,7 @@ class DetectionORM(Base):
     acq_datetime_local: Mapped[str] = mapped_column(String, nullable=False)
     brightness_primary_k: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     brightness_secondary_k: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
-    frp_mw: Mapped[float] = mapped_column(Float, nullable=False)
+    frp_mw: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     scan_km: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     track_km: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     footprint_radius_km: Mapped[float] = mapped_column(Float, nullable=False)

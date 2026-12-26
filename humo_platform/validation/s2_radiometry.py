@@ -8,7 +8,7 @@ audit/phase_1_3_1/outputs/s2_boa_offset_empirical_check.json.
 """
 from __future__ import annotations
 
-from typing import Literal
+from typing import Callable, Literal, Optional
 
 import numpy as np
 
@@ -35,6 +35,25 @@ def infer_offset_state(swir_dn: np.ndarray) -> tuple[OffsetState, float]:
     if share <= _MAX_SHARE_NOT_APPLIED:
         return "not_applied", share
     return "unresolved", share
+
+
+def baseline_has_offset(baseline: Optional[str]) -> Optional[bool]:
+    """ESA introduced the offset with processing baseline 04.00. None when the baseline is missing or unreadable."""
+    try:
+        return float(baseline) >= 4.0  # type: ignore[arg-type]
+    except (TypeError, ValueError):
+        return None
+
+
+def resolve_offset_state(baseline: Optional[str], from_pixels: Callable[[], OffsetState | tuple[OffsetState, float]]) -> OffsetState:
+    """Before 04.00 the stored DN never carried an offset, so there is nothing to subtract, however bright the scene is.
+
+    From 04.00 on, metadata have proved wrong and the pixels decide.
+    """
+    if baseline_has_offset(baseline) is False:
+        return "already_applied"
+    r = from_pixels()
+    return r[0] if isinstance(r, tuple) else r
 
 
 def to_reflectance(dn: np.ndarray, state: OffsetState) -> np.ndarray:

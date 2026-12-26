@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 from datetime import date
 from pathlib import Path
@@ -211,4 +212,6 @@ def test_evidence_register_is_traceable_and_holds_no_secrets():
         if r["archive_path"]:
             assert hashlib.sha256(Path(r["archive_path"]).read_bytes()).hexdigest() == r["archive_sha256"]
     for f in V.rglob("*.json"):
+        if f.name == "prospective_validation_sample.json" and os.getenv("HUMO_RESERVED_AUDIT") != "1":
+            continue
         assert not re.search(r"[?&](sig|se|st|sv)=", f.read_text(encoding="utf-8")), f

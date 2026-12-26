@@ -112,8 +112,14 @@ def read_item(item: dict[str, Any], geom_wgs84: BaseGeometry, signer: Callable[[
 
 def summarise(
     reads: list[tuple[str, int, dict[str, Any]]], failures: list[str], n_items: int, first: date, last: date,
+    months_read: Optional[set[tuple[int, int]]] = None, strict_negative: bool = True,
 ) -> dict[str, Any]:
-    """Combine monthly reads. Pixels are keyed by (tile, row, col): two tiles can share local indices."""
+    """Combine monthly reads. Pixels are keyed by (tile, row, col): two tiles can share local indices.
+
+    The product is monthly and appears about two months late: a window can include a month that is not there yet.
+    ``strict_negative`` (the default; False reproduces the published runs) refuses to say "no burned area" when a
+    month is missing or when most pixels are water or unmapped.
+    """
     burned: dict[tuple[str, int, int], str] = {}
     other_dates: set[tuple[str, int, int]] = set()
     n_px = n_missing = 0
@@ -131,6 +137,9 @@ def summarise(
                     burned[key] = d.isoformat()
                 else:
                     other_dates.add(key)
+    months = {(y, m) for y in range(lo.year, hi.year + 1) for m in range(1, 13) if (lo.year, lo.month) <= (y, m) <= (hi.year, hi.month)}
+    absent = sorted(months - months_read) if months_read is not None else []
+    n_unusable = n_missing + sum(int((r["values"] == -2).sum()) for _, _, r in reads)
     if burned:
         status = "burn_area_detected"
     elif n_items == 0:
@@ -138,6 +147,8 @@ def summarise(
     elif failures:
         status = next(s for s in _FAILURES if s in failures)
     elif n_px == 0 or n_missing / n_px > MAX_MISSING_SHARE:
+        status = "inconclusive"
+    elif strict_negative and (absent or n_unusable / n_px > MAX_MISSING_SHARE):
         status = "inconclusive"
     else:
         status = "no_burned_area_detected"
@@ -149,12 +160,13 @@ def summarise(
         "burn_dates": [dates[0], dates[-1]] if dates else None,
         "burned_pixels_outside_time_window": len(other_dates - burned.keys()),
         "pixel_months_read": n_px, "pixel_months_missing": n_missing, "partial_failures": sorted(set(failures)),
+        "months_without_product": [f"{y}-{m:02d}" for y, m in absent],
     }
 
 
 def verify_event_mcd64a1(
     event_id: str, event_geom_wgs84: BaseGeometry, centroid_lat: float, first_seen_utc: datetime, last_seen_utc: datetime,
-    signer: Callable[[str], str] = sign_href,
+    signer: Callable[[str], str] = sign_href, strict_negative: bool = True,
 ) -> dict[str, Any]:
     base: dict[str, Any] = {
         "event_id": event_id, "evidence_type": "modis_mcd64a1", "hypothesis": "burned_surface", "product_doi": PRODUCT_DOI, "collection": COLLECTION,
@@ -174,16 +186,20 @@ def verify_event_mcd64a1(
         return base | {"status": classify_failure(exc), "detail": f"stac_search: {type(exc).__name__}"}
 
     reads, failures, log = [], [], []
+    months: set[tuple[int, int]] = set()
     for it in sorted(items, key=lambda i: i["id"]):
         href = it.get("assets", {}).get("Burn_Date", {}).get("href")
         entry = {"item_id": it["id"], "asset": "Burn_Date", "source_url": href, "start": it["properties"].get("start_datetime"), "end": it["properties"].get("end_datetime")}
         try:
             r = read_item(it, geom, signer)
             tile = tile_of(it["id"])
-            reads.append((tile, int(it["properties"]["start_datetime"][:4]), r))
+            start = it["properties"]["start_datetime"]
+            reads.append((tile, int(start[:4]), r))
+            if len(r["values"]):
+                months.add((int(start[:4]), int(start[5:7])))
             entry |= {"read": "ok", "tile": tile, "pixels": len(r["values"]), "burned_any_date": int((r["values"] > 0).sum())}
         except Exception as exc:
             failures.append(classify_failure(exc))
             entry |= {"read": failures[-1], "error": type(exc).__name__}
         log.append(entry)
-    return base | summarise(reads, failures, len(items), first_seen_utc.date(), last_seen_utc.date()) | {"items": log}
+    return base | summarise(reads, failures, len(items), first_seen_utc.date(), last_seen_utc.date(), months, strict_negative) | {"items": log}

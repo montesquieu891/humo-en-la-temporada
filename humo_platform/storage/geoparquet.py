@@ -3,6 +3,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
+import shutil
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -49,14 +52,54 @@ def export_versioned_geoparquet(
     config_hash: str,
     overwrite: bool = False,
 ) -> Path:
-    """Write versioned GeoParquet 1.1 datasets + manifest.json with file and deterministic content SHA-256."""
-    out_dir = base_derived_dir / f"v{version_tag}"
-    if out_dir.exists() and not overwrite:
-        raise FileExistsError(
-            f"Version directory {out_dir} already exists. Use a new version tag or pass overwrite=True explicitly."
-        )
-    out_dir.mkdir(parents=True, exist_ok=True)
+    """Write versioned GeoParquet 1.1 datasets + manifest.json with file and deterministic content SHA-256.
 
+    Everything is written to a temporary folder next to the final one and moved at the end, so an interruption leaves the
+    previous version as it was.
+    """
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._+-]*", version_tag) or ".." in version_tag:
+        raise ValueError(f"invalid version tag: {version_tag!r}. Use only letters, digits, dot, dash and underscore")
+    final_dir = base_derived_dir / f"v{version_tag}"
+    if final_dir.exists() and not overwrite:
+        raise FileExistsError(
+            f"Version directory {final_dir} already exists. Use a new version tag or pass overwrite=True explicitly."
+        )
+    out_dir = base_derived_dir / f".v{version_tag}.{uuid.uuid4().hex[:8]}.tmp"
+    out_dir.mkdir(parents=True)
+    try:
+        _write_dataset(out_dir, version_tag, detections, events, links, merges, engine_version, config_hash)
+        _replace_dir(out_dir, final_dir)
+    except BaseException:
+        shutil.rmtree(out_dir, ignore_errors=True)
+        raise
+    return final_dir
+
+
+def _replace_dir(new: Path, final: Path) -> None:
+    """Folders cannot be replaced in one step: the old one steps aside and comes back if the new one cannot take its place."""
+    if not final.exists():
+        new.rename(final)
+        return
+    old = final.with_name(f".{final.name}.{uuid.uuid4().hex[:8]}.old")
+    final.rename(old)
+    try:
+        new.rename(final)
+    except BaseException:
+        old.rename(final)
+        raise
+    shutil.rmtree(old, ignore_errors=True)
+
+
+def _write_dataset(
+    out_dir: Path,
+    version_tag: str,
+    detections: list[DetectionRecord],
+    events: list[FireEventRecord],
+    links: list[EventDetectionLinkRecord],
+    merges: list[EventMergeRecord],
+    engine_version: str,
+    config_hash: str,
+) -> None:
     # 1. Detections GeoParquet
     det_rows = [d.model_dump() for d in sorted(detections, key=lambda x: (x.acq_datetime_utc, x.detection_uid))]
     det_df = pd.DataFrame(det_rows)
@@ -133,4 +176,3 @@ def export_versioned_geoparquet(
         "files": files_meta,
     }
     (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
-    return out_dir

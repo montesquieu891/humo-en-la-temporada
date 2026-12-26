@@ -107,7 +107,7 @@ def test_external_confirmation_required_for_externally_confirmed_wildfire():
     assert res_claim.events[0].external_confirmation_status == "unverified"
     ext = ext.model_copy(update=dict(
         verification_class="verified_primary_source", source_url="https://example.org/parte-042.pdf",
-        archive_sha256="0" * 64, temporal_match=True, spatial_match=True,
+        archive_sha256="0" * 64, temporal_match=True, spatial_match=True, phenomenon_label="wildfire",
     ))
     res_verified = associate_detections(dets, external_evidence_by_event={ev.event_id: [ext]})
     assert res_verified.events[0].evidence_tier == "externally_confirmed_wildfire"
