@@ -92,3 +92,7 @@
 - **Verificación:** sobre 2012–2022, los 2.008 registros de eventos son iguales a los de `1.3.1` salvo por las marcas nuevas, y ninguno de los 88 eventos con incendio de referencia quedó marcado ([resultado](../../research/autonomous_engine_recovery/results/v1_3_2_equivalence.json)).
 - **Límites:** la posición sale de detecciones, no de una coordenada oficial. El umbral se midió solo con VIIRS S-NPP. El catálogo de HUMO empieza en noviembre de 2023, así que muchos eventos van a dar `insufficient_history`.
 - **Alcance:** el catálogo publicado `v1.3.1` no se reprocesó. Las marcas aparecen en corridas nuevas.
+
+## ADR-022: Respaldo verificable de los datos sin versionar
+- **Decisión:** `src/respaldo_datos.py` copia fuera del repositorio lo que Git no guarda y verifica cada archivo con SHA-256. El manifiesto queda con el respaldo y en Git solo su hash, porque lista archivos locales. Los tests que necesitan esos datos se omiten con un aviso si faltan.
+- **Motivo:** sin esos archivos fallaban 3 tests y el catálogo no se podía reconstruir.
