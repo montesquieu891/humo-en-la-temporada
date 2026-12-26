@@ -80,3 +80,15 @@
 - **Decisión (Phase 1.3):** Crear tabla `external_evidence` (`003_external_evidence.sql`), módulo `humo_platform/validation/` (Sentinel-2 L2A Earth Search STAC, MCD64A1, loader JSON y métricas Wilson 95%) y subcomando CLI `attach-external-evidence`, re-evaluando `fire_events` transaccionalmente sin perder la evidencia en corridas incrementales posteriores.
 - **Motivo:** Contraste externo sobre 38 eventos. Resultados informados entonces: `92,11%` verificables; `H1=100%`, `H2=100%`; detección del Vertedero Municipal de Bariloche como fuente de `5` anomalías `landfill_urban`.
 - **Estado de esa evidencia (25/12/2026):** **No validada.** La auditoría independiente dictaminó [`FAIL`](../../audit/phase_1_3_independent/FINAL_VERDICT.md), y H1 y H2 quedaron como [exploratorias](../../audit/phase_1_3_1/STATISTICAL_REMEDIATION.md). La remediación `1.3.1` está implementada y es reproducible, en estado [`READY_FOR_INDEPENDENT_AUDIT`](../../audit/phase_1_3_status/FINAL_STATUS.md), no aprobada.
+
+## ADR-020: Texto para personas separado de los códigos internos (v1.3.2)
+- **Decisión:** `evidence_tier` conserva sus valores, por compatibilidad. Lo que lee una persona sale de `engine/product_text.py`: "anomalía térmica persistente, sin confirmar como incendio". Las hectáreas se muestran solo si las da una imagen o un documento que apoya el evento, con su fuente. La ficha y `status` informan qué incendios no ve HUMO.
+- **Motivo:** [E1, E4 y E5](../../research/autonomous_engine_recovery/EXPERIMENT_RESULTS.md).
+- **Estado de esa evidencia:** resultados de desarrollo, **sin validación científica independiente**. Vale también para `ADR-021`.
+
+## ADR-021: Historial del sitio y punto emisor de Cordón Caulle como marcas (v1.3.2)
+- **Decisión:** `engine/site_history.py` y `KNOWN_EMISSION_POINTS` agregan marcas y no cambian etiquetas ni agrupamiento. El punto de Cordón Caulle **no** entra en `REFERENCE_VOLCANO_CATALOG`, porque ese catálogo sí reclasifica y la cercanía no puede descartar un incendio.
+- **Motivo:** [E3](../../research/autonomous_engine_recovery/EXPERIMENT_RESULTS.md). El catálogo ubica el volcán a 8,1 km de donde se observan los focos.
+- **Verificación:** sobre 2012–2022, los 2.008 registros de eventos son iguales a los de `1.3.1` salvo por las marcas nuevas, y ninguno de los 88 eventos con incendio de referencia quedó marcado ([resultado](../../research/autonomous_engine_recovery/results/v1_3_2_equivalence.json)).
+- **Límites:** la posición sale de detecciones, no de una coordenada oficial. El umbral se midió solo con VIIRS S-NPP. El catálogo de HUMO empieza en noviembre de 2023, así que muchos eventos van a dar `insufficient_history`.
+- **Alcance:** el catálogo publicado `v1.3.1` no se reprocesó. Las marcas aparecen en corridas nuevas.

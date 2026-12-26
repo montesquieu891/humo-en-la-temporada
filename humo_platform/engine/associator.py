@@ -19,6 +19,7 @@ from humo_platform.engine.geo import (
     nearest_reference_locality,
 )
 from humo_platform.engine.reference_sources import match_reference_volcano
+from humo_platform.engine.site_history import SiteHistory
 from humo_platform.models.domain import (
     GEOMETRY_REPRESENTATION_UNION,
     GEOMETRY_SEMANTICS_ENVELOPE,
@@ -178,7 +179,7 @@ def associate_detections(
     overpass_gap_minutes: float = 30.0,
     cooling_hours: float = 24.0,
     close_hours: float = 168.0,
-    engine_version: str = "1.3.1",
+    engine_version: str = "1.3.2",
     reference_now_utc: Optional[datetime] = None,
 ) -> AssociationOutput:
     """
@@ -437,6 +438,7 @@ def associate_detections(
     # Materialize FireEventRecords
     now_utc = datetime.now(timezone.utc)
     out_events: list[FireEventRecord] = []
+    history = SiteHistory(dets)
     for eid, ev in sorted(events_by_id.items(), key=lambda kv: (kv[1].first_seen_utc, kv[0])):
         status = _lifecycle_status(ev, ref_now, cooling_hours, close_hours)
 
@@ -502,14 +504,15 @@ def associate_detections(
         eval_dets = active_dets if active_dets else ev.detections
 
         ext_ev = external_evidence_by_event.get(ev.event_id, [])
+        c_lat = float(np.mean([float(d.latitude) for d in eval_dets]))
+        c_lon = circular_mean_lon([float(d.longitude) for d in eval_dets])
         cls = classify_event_evidence(
             eval_dets,
             external_evidence=ext_ev,
             overpass_gap_minutes=overpass_gap_minutes,
+            site_history=history.at(c_lat, c_lon, ev.first_seen_utc),
         )
 
-        c_lat = float(np.mean([float(d.latitude) for d in eval_dets]))
-        c_lon = circular_mean_lon([float(d.longitude) for d in eval_dets])
         wkt_poly, area_km2, proj_epsg = compute_thermal_envelope(
             [(float(d.latitude), float(d.longitude), float(d.footprint_radius_km)) for d in eval_dets]
         )

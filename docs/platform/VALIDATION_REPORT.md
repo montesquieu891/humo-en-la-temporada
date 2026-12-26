@@ -4,6 +4,10 @@
 **Versión del motor:** `1.0.0`  
 **Base de verificación:** PostgreSQL 16 + PostGIS 3.4 (`humo_postgis`) y GeoParquet 1.1 (`data/platform/derived/v1.0.0/` y `v1.0.0-multisensor-pilot/`).
 
+> **Corrección del 25/12/2026.** Este informe describe la versión `1.0.0` y se conserva como registro histórico. Dos lecturas suyas no son válidas:
+> - **"Incendios reales" e "incendios recuperados" (sección 2) son eventos térmicos, no incendios comprobados.** En datos de 2016 a 2022, solo 18 de 38 eventos `probable_wildfire` coincidieron con un incendio mapeado de 10 ha o más ([resultados](../../research/autonomous_engine_recovery/EXPERIMENT_RESULTS.md), de desarrollo y sin validación independiente).
+> - **Los km² de envolvente térmica no son superficie quemada.** En esos mismos años fueron de 0,4 a 7,4 veces el área mapeada.
+
 ---
 
 ## 1. Reconstrucción Histórica de Patagonia e Idempotencia en PostGIS
